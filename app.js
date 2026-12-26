@@ -12,12 +12,12 @@ en: { name:'Decamirari', loc:'en-US', today:'Today', saved:'Saved', earlier:'Ear
   save:'Save this story', unsave:'Remove from saved', savedMsg:'Saved for later', unsavedMsg:'Removed from saved', noSavedT:'Nothing saved yet', noSaved:'Tap the bookmark on any story to keep it here for later.',
   askT:'Do you still want to keep this?', ask:n=>`You saved it ${n} days ago.`, keep:'Keep it', drop:'Remove it', dropped:'Removed from saved.', undo:'Undo',
   lvT:'Your level', lv:'Tell the app how hard each story felt. It then picks stories one step above your level.', youAt:'You', next:'Next picks', easy:'Easy', hardest:'Hard',
-  likesT:'What you like', likes:'Sorted from most liked to least. Open a subject to see its parts, and switch off anything you do not want. Stars count most. Opening a story to read it counts a little too.', d:'Dislikes', l:'Likes',
-  desc:(l,d,n,o)=> n || o ? `likes ${l}, dislikes ${d}, from ${n} rated and ${o} opened` : 'nothing yet', show:n=>`Show ${n} in my daily stories`,
+  likesT:'What you like', likes:'Sorted from most liked to least. Open a subject to see its parts, and switch off anything you do not want. Stars count most. Opening or saving a story counts a little too.', d:'Dislikes', l:'Likes',
+  desc:(l,d,n,o,k)=> n || o || k ? `likes ${l}, dislikes ${d}, from ${n} rated, ${o} opened and ${k} saved` : 'nothing yet', show:n=>`Show ${n} in my daily stories`,
   meT:'Search with my own Claude', me:'The shared stories suit many people. With your own Claude, a search is made just for you, using your likes and your level. Three of your ten still come from outside your usual subjects.',
   meKey:'Claude API key', meGet:'Get a key from the Claude Console', meNote:'You pay Anthropic for each search. API use is billed separately from a Claude subscription. The key stays in this browser and is sent only to Anthropic. Use a key with a low spending limit, and do not save one on a shared device.',
   meModel:'Model', models:{'claude-opus-5-6':'most capable, costs most','claude-sonnet-5-6':'half the price','claude-haiku-5-5':'cheapest'}, meSave:'Save key', meDrop:'Remove key', meSaved:'Key saved', meDropped:'Key removed', meBad:'A Claude API key starts with sk-ant-',
-  meAuto:'Search by itself the first time I open the app each day', meOffer:'Want stories searched just for you?', meSet:'Set up my own Claude', meGo:'Find stories for me', meStop:'Stop', meHint:'Replaces the stories below that you have not rated or opened.', meRun:'Your Claude is searching. This can take a few minutes, so keep the app open.', meStep:(s,f)=>`${s} searches, ${f} pages read`,
+  meAuto:'Search by itself the first time I open the app each day', meOffer:'Want stories searched just for you?', meSet:'Set up my own Claude', meGo:'Find stories for me', meStop:'Stop', meHint:'Replaces the stories below that you have not rated, opened or saved.', meRun:'Your Claude is searching. This can take a few minutes, so keep the app open.', meStep:(s,f)=>`${s} searches, ${f} pages read`,
   meDone:(n,c)=>`${n} stories found for you. This search cost about ${c}.`, meSpent:c=>`It cost about ${c}.`, mine:'Found for you',
   meErr:{key:'Anthropic did not accept that key. Check it in My profile.', busy:'Your Claude account has hit its rate limit. Try again in a few minutes.', net:'The connection dropped before the search finished. Try again.', credit:'Your Claude Console account is out of credit.', stopped:'Search stopped. Anthropic may still charge for the part that ran.', empty:'The search finished without usable stories. Try again.', other:'Anthropic reported a problem:'},
   dataT:'Your data', data:'Your ratings stay on this device. To move them to another one, copy a backup here and paste it there.', copy:'Copy backup', restore:'Restore backup', paste:'Paste a backup here', copied:'Backup copied', restored:'Backup restored', bad:'That is not a valid backup', copyFail:'Copy it from the box' },
@@ -34,12 +34,12 @@ es: { name:'Decamirari', loc:'es-MX', today:'Hoy', saved:'Guardadas', earlier:'A
   save:'Guardar esta historia', unsave:'Quitar de guardadas', savedMsg:'Guardada para después', unsavedMsg:'Quitada de guardadas', noSavedT:'Aún no hay nada guardado', noSaved:'Toca el marcador de cualquier historia para tenerla aquí después.',
   askT:'¿Todavía quieres conservarla?', ask:n=>`La guardaste hace ${n} días.`, keep:'Conservar', drop:'Quitar', dropped:'Quitada de guardadas.', undo:'Deshacer',
   lvT:'Tu nivel', lv:'Dile a la app qué tan difícil te resultó cada historia. Así elige historias un paso por encima de tu nivel.', youAt:'Tú', next:'Próximas', easy:'Fácil', hardest:'Difícil',
-  likesT:'Lo que te gusta', likes:'Ordenado de lo que más te gusta a lo que menos. Abre un tema para ver sus partes y apaga lo que no quieras. Las estrellas son lo que más cuenta. Abrir una historia para leerla también cuenta un poco.', d:'No me gusta', l:'Me gusta',
-  desc:(l,d,n,o)=> n || o ? `me gusta ${l}, no me gusta ${d}, de ${n} calificadas y ${o} abiertas` : 'nada todavía', show:n=>`Mostrar ${n} en mis historias diarias`,
+  likesT:'Lo que te gusta', likes:'Ordenado de lo que más te gusta a lo que menos. Abre un tema para ver sus partes y apaga lo que no quieras. Las estrellas son lo que más cuenta. Abrir o guardar una historia también cuenta un poco.', d:'No me gusta', l:'Me gusta',
+  desc:(l,d,n,o,k)=> n || o || k ? `me gusta ${l}, no me gusta ${d}, de ${n} calificadas, ${o} abiertas y ${k} guardadas` : 'nada todavía', show:n=>`Mostrar ${n} en mis historias diarias`,
   meT:'Buscar con mi propio Claude', me:'Las historias compartidas sirven para muchas personas. Con tu propio Claude, la búsqueda se hace solo para ti, según tus gustos y tu nivel. Tres de tus diez historias seguirán siendo de fuera de tus temas habituales.',
   meKey:'Clave de API de Claude', meGet:'Obtén una clave en Claude Console', meNote:'Le pagas a Anthropic por cada búsqueda. El uso de la API se cobra aparte de la suscripción a Claude. La clave se queda en este navegador y solo se envía a Anthropic. Usa una clave con un límite de gasto bajo y no la guardes en un dispositivo compartido.',
   meModel:'Modelo', models:{'claude-opus-5-6':'el más capaz y el más caro','claude-sonnet-5-6':'a mitad de precio','claude-haiku-5-5':'el más barato'}, meSave:'Guardar clave', meDrop:'Quitar clave', meSaved:'Clave guardada', meDropped:'Clave eliminada', meBad:'Las claves de API de Claude empiezan con sk-ant-',
-  meAuto:'Buscar automáticamente la primera vez que abra la app cada día', meOffer:'¿Quieres historias buscadas solo para ti?', meSet:'Configurar mi propio Claude', meGo:'Buscar historias para mí', meStop:'Detener', meHint:'Reemplaza las historias de abajo que no has calificado ni abierto.', meRun:'Tu Claude está buscando. Puede tardar unos minutos, así que deja la app abierta.', meStep:(s,f)=>`${s} búsquedas, ${f} páginas leídas`,
+  meAuto:'Buscar automáticamente la primera vez que abra la app cada día', meOffer:'¿Quieres historias buscadas solo para ti?', meSet:'Configurar mi propio Claude', meGo:'Buscar historias para mí', meStop:'Detener', meHint:'Reemplaza las historias de abajo que no has calificado, abierto ni guardado.', meRun:'Tu Claude está buscando. Puede tardar unos minutos, así que deja la app abierta.', meStep:(s,f)=>`${s} búsquedas, ${f} páginas leídas`,
   meDone:(n,c)=>`${n} historias encontradas para ti. Esta búsqueda costó cerca de ${c}.`, meSpent:c=>`Costó cerca de ${c}.`, mine:'Encontrada para ti',
   meErr:{key:'Anthropic no aceptó esa clave. Revísala en Mi perfil.', busy:'Tu cuenta de Claude llegó a su límite de uso. Inténtalo en unos minutos.', net:'La conexión se cortó antes de terminar la búsqueda. Inténtalo de nuevo.', credit:'Tu cuenta de Claude Console no tiene saldo.', stopped:'Búsqueda detenida. Es posible que Anthropic cobre la parte que ya se hizo.', empty:'La búsqueda terminó sin historias útiles. Inténtalo de nuevo.', other:'Anthropic informó un problema:'},
   dataT:'Tus datos', data:'Tus calificaciones se quedan en este dispositivo. Para pasarlas a otro, copia un respaldo aquí y pégalo allá.', copy:'Copiar respaldo', restore:'Restaurar respaldo', paste:'Pega aquí un respaldo', copied:'Respaldo copiado', restored:'Respaldo restaurado', bad:'Ese respaldo no es válido', copyFail:'Cópialo del cuadro' } };
@@ -165,6 +165,7 @@ function due() {
 function saveStory(id) {
   if (st.saved[id]) delete st.saved[id];
   else st.saved[id] = { item: byId[id], at: Date.now(), wait: WAIT, next: Date.now() + WAIT * DAY };
+  signal(id, 'k', !!st.saved[id]); // saving counts as interest for as long as the story is saved
   save();
 }
 function review() {
@@ -185,7 +186,7 @@ function viewEarlier() {
     return `<div class="row" style="--c:var(--${Learn.broad(x.topic)})"><i></i><div><a data-out="${esc(x.id)}" href="${web(x.url)}" target="_blank" rel="noopener noreferrer">${L(x.title)}</a><small>${esc(subName(x.topic))}, ${esc(x.source)}</small></div><output>${s ? `<span aria-label="${t().stars(s)}">${s} ★</span>` : `<small>${t().notRated}</small>`}</output></div>`; }).join('')}</section>`).join('') || `<div class="empty"><h2>${t().noDays}</h2></div>`);
 }
 function row(key, name, v, opts) {
-  const p = x => Math.round(x * 100), sc = p(v.score), off = Learn.isOff(st.off, key), d = t().desc(p(v.like), p(v.dislike), v.n, v.opens);
+  const p = x => Math.round(x * 100), sc = p(v.score), off = Learn.isOff(st.off, key), d = t().desc(p(v.like), p(v.dislike), v.n, v.opens, v.saves);
   const label = opts.broad ? `<button class="nm" data-open="${key}" aria-expanded="${open.has(key)}"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg><em></em>${name}</button>` : `<span class="nm">${name}</span>`;
   return `<div class="r ${off ? 'off' : ''}">${label}<output class="${v.w ? '' : 'no'}">${v.w ? (sc > 0 ? '+' : sc < 0 ? '−' : '') + Math.abs(sc) : '–'}</output>
   <button role="switch" aria-checked="${!off}" data-off="${key}" aria-label="${t().show(name)}"${!opts.broad && st.off[Learn.broad(key)] ? ' disabled' : ''}><span></span></button>
@@ -222,10 +223,15 @@ function draw() { chrome(); if (!feed) return; shownDay = today(); VIEWS[view()]
 $('#lang').onclick = () => { st.lang = lang() === 'es' ? 'en' : 'es'; save(); draw(); };
 $('#theme').onclick = () => { st.theme = { '': 'light', light: 'dark', dark: '' }[st.theme]; save(); chrome(); toast(t().themes[st.theme || 'auto']); };
 // Opening a story's link is a sign of interest. It counts once per story, and stays on the device like the rest.
+function signal(id, k, on) {
+  const i = byId[id] || Object.values(st.days).flat().find(x => x.id === id); if (!i) return;
+  const r = { topic: i.topic, d: i.difficulty, t: Date.now(), ...st.r[id] };
+  if (on) r[k] = 1; else delete r[k];
+  if (r.s || r.p || r.o || r.k) st.r[id] = r; else delete st.r[id];
+}
 function opened(e) {
   const id = e.target.closest('[data-out]')?.dataset.out; if (!id || e.button > 1 || st.r[id]?.o) return;
-  const i = byId[id] || Object.values(st.days).flat().find(x => x.id === id); if (!i) return;
-  st.r[id] = { topic: i.topic, d: i.difficulty, t: Date.now(), ...st.r[id], o: 1 }; save();
+  signal(id, 'o', true); save();
 }
 $('#main').addEventListener('click', opened); $('#main').addEventListener('auxclick', opened);
 let toMine = false;
@@ -236,7 +242,7 @@ $('#main').addEventListener('click', e => {
   if (D.star || D.felt) {
     const c = b.closest('.card'), i = byId[c.dataset.id], r = { topic: i.topic, d: i.difficulty, ...st.r[i.id], t: Date.now() }, k = D.star ? 's' : 'p', v = +(D.star || D.felt);
     if (r[k] === v) delete r[k]; else r[k] = v;
-    if (r.s || r.p || r.o) st.r[i.id] = r; else delete st.r[i.id];
+    if (r.s || r.p || r.o || r.k) st.r[i.id] = r; else delete st.r[i.id];
     save(); c.querySelector('.foot').innerHTML = controls(i); c.querySelector(`[data-${D.star ? 'star' : 'felt'}="${v}"]`).focus({ preventScroll: true });
     const n = $('#count'); if (n) n.innerHTML = headline(edition());
     const lv = Learn.level(st.r); for (const m of document.querySelectorAll('.meter b')) m.style.left = (lv - .5) * 10 + '%';
@@ -246,9 +252,9 @@ $('#main').addEventListener('click', e => {
   } else if (D.keep) {
     const s = st.saved[D.keep]; s.wait *= 2; s.next = Date.now() + s.wait * DAY; st.asked = today(); save(); review();
   } else if (D.drop) {
-    dropped = st.saved[D.drop]; delete st.saved[D.drop]; st.asked = today(); save(); review(); syncMarks();
+    dropped = st.saved[D.drop]; delete st.saved[D.drop]; signal(D.drop, 'k', false); st.asked = today(); save(); review(); syncMarks();
   } else if (b.id === 'undrop') {
-    st.saved[dropped.item.id] = { ...dropped, next: Date.now() + dropped.wait * DAY }; dropped = null; save(); review(); syncMarks();
+    st.saved[dropped.item.id] = { ...dropped, next: Date.now() + dropped.wait * DAY }; signal(dropped.item.id, 'k', true); dropped = null; save(); review(); syncMarks();
   } else if (D.open) {
     open.has(D.open) ? open.delete(D.open) : open.add(D.open);
     b.ariaExpanded = open.has(D.open); b.closest('.subj').querySelector('.subs').hidden = !open.has(D.open);
@@ -287,7 +293,8 @@ async function start() {
     const get = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw r.status; return r.json(); };
     [topics, feed] = await Promise.all([get('topics.json'), get('feed.json')]);
     const cut = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10); st.mine = st.mine.filter(i => i.added >= cut);
-    index(); draw();
+    index(); for (const id in st.saved) signal(id, 'k', true); save(); // covers stories saved before saving counted
+    draw();
     if (Mine.key() && st.auto && st.ran?.day !== today()) personal();
   } catch (e) { console.error(e); $('#main').innerHTML = `<div class="empty"><h2>${t().offline}</h2><div><button class="btn" id="retry">${t().retry}</button></div></div>`; }
 }

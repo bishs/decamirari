@@ -5,19 +5,21 @@ const Learn = (() => {
 
   // Butterfly halves: likes and dislikes are each 0..1, shrunk while there are few ratings.
   // 3 stars is neutral. The "+ 1.5" stops one rating from swinging a subject to the extreme.
-  // Opening a story's link is a weaker like, worth OPEN of a five-star rating. One or two stars cancel it:
-  // the reader looked, and did not enjoy it. n counts ratings, opens counts links, w is their total weight.
-  const OPEN = .3;
+  // Opening a story's link and saving a story are weaker likes, worth OPEN and SAVE of a five-star rating.
+  // One or two stars cancel both: the reader looked, and did not enjoy it.
+  // n counts ratings, opens and saves count the rest, w is the total weight.
+  const OPEN = .3, SAVE = .4;
   function tally(ratings, match) {
-    let like = 0, dislike = 0, n = 0, opens = 0, w = 0;
+    let like = 0, dislike = 0, n = 0, opens = 0, saves = 0, w = 0;
     for (const r of Object.values(ratings)) {
       if (!match(r.topic)) continue;
       if (r.o && !(r.s < 3)) { opens++; w += OPEN; like += OPEN; }
+      if (r.k && !(r.s < 3)) { saves++; w += SAVE; like += SAVE; }
       if (!r.s) continue;
       const v = (r.s - 3) / 2; n++; w++;
       if (v > 0) like += v; else dislike -= v;
     }
-    return { n, opens, w, like: like / (w + 1.5), dislike: dislike / (w + 1.5), score: (like - dislike) / (w + 1.5) };
+    return { n, opens, saves, w, like: like / (w + 1.5), dislike: dislike / (w + 1.5), score: (like - dislike) / (w + 1.5) };
   }
   const forBroad = (ratings, b) => tally(ratings, t => broad(t) === b);
   const forSub = (ratings, t) => tally(ratings, x => x === t);
