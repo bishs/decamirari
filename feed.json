@@ -1,0 +1,896 @@
+{
+ "updated": "2026-12-26",
+ "items": [
+  {
+   "id": "disappearing-planet-toi-2535b",
+   "topic": "space/exoplanets",
+   "difficulty": 3,
+   "published": "2026-11-09",
+   "source": "UCLA Newsroom",
+   "original": true,
+   "url": "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top",
+   "image": {
+    "url": "https://s3.amazonaws.com/cms.ipressroom.com/173/files/202610/6aee69c72cfac25c962ea845_planet1/planet1_hero.jpg",
+    "credit": "NASA/ESA",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Artist's impression of ten hot Jupiter exoplanets of different colors and sizes",
+     "es": "Ilustración de diez exoplanetas tipo Júpiter caliente de distintos colores y tamaños"
+    }
+   },
+   "title": {
+    "en": "A giant planet has tilted out of view while astronomers watched",
+    "es": "Un planeta gigante se inclinó y dejó de verse ante los astrónomos"
+   },
+   "summary": {
+    "en": "TOI-2535 b, a hot Jupiter about 1,000 light-years away, circles its star every 8.25 days. NASA's TESS satellite saw it cross the star's face from 2019 onward, but the crossings ran up to six hours early or late, grew shorter and shallower, and stopped in 2026. The planet is still there. Its orbit has tilted, and crossings should return in 30 to 50 years.",
+    "es": "TOI-2535 b, un Júpiter caliente a unos 1,000 años luz, gira alrededor de su estrella cada 8.25 días. El satélite TESS de la NASA lo vio pasar frente a ella desde 2019, pero los pasos se adelantaban o atrasaban hasta seis horas, se acortaron y cesaron en 2026. El planeta sigue ahí: su órbita se inclinó, y los pasos deberían volver en 30 a 50 años."
+   },
+   "deeper": {
+    "en": "A transit needs a planet's orbit to be almost edge-on to us. Here an unseen second planet travels on an orbit tilted relative to the first, and its pull makes the orbital plane itself wobble like a spinning top. That slow change of direction is called precession. The hidden planet reveals itself twice: by tugging the transits early or late, and by swinging the whole orbit away from our line of sight. It also means that planets we cannot see transiting today may simply be at the wrong point in their wobble.",
+    "es": "Para ver un tránsito, la órbita del planeta debe estar casi de canto hacia nosotros. Aquí, un segundo planeta invisible sigue una órbita inclinada respecto de la primera, y su atracción hace que el propio plano orbital se bambolee como un trompo. Ese cambio lento de dirección se llama precesión. El planeta oculto se delata dos veces: adelanta o atrasa los tránsitos y aparta la órbita de nuestra línea de visión. También significa que algunos planetas que hoy no vemos transitar quizá solo estén en el punto equivocado de su bamboleo."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "superfast-spinning-asteroids-rubin",
+   "topic": "space/planets",
+   "difficulty": 4,
+   "published": "2026-12-16",
+   "source": "Quanta Magazine",
+   "original": false,
+   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Dimorphos_crNASA-02_dimorphos_compillation_HD.webp",
+    "credit": "NASA/Johns Hopkins APL",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "The boulder-covered asteroid Dimorphos, photographed by the DART spacecraft",
+     "es": "El asteroide Dimorphos, cubierto de rocas, fotografiado por la nave DART"
+    }
+   },
+   "title": {
+    "en": "Asteroids over 2 km wide spin in minutes without flying apart",
+    "es": "Asteroides de más de 2 km giran en minutos sin despedazarse"
+   },
+   "summary": {
+    "en": "Asteroids wider than about 150 to 200 meters were expected to break up if they spun faster than once every 2.2 hours. Early images from the Vera C. Rubin Observatory show 66 that beat that limit, almost all wider than 150 meters. One, 2.5 kilometers across, turns every 4.18 minutes. The study is a preprint, and nobody yet knows what holds these objects together.",
+    "es": "Se esperaba que los asteroides de más de 150 a 200 metros se rompieran si giraban más rápido que una vuelta cada 2.2 horas. Las primeras imágenes del Observatorio Vera C. Rubin muestran 66 que superan ese límite, casi todos de más de 150 metros. Uno de 2.5 kilómetros da una vuelta cada 4.18 minutos. El estudio es una prepublicación, y nadie sabe aún qué los mantiene unidos."
+   },
+   "deeper": {
+    "en": "Most large asteroids are thought to be rubble piles, loose rock held together only by gravity. Spin one fast enough and the outward fling at its equator beats gravity, so it sheds material. Beating the limit therefore demands real internal strength, like that of solid rock or metal. The giants could be shards from the interiors of larger early worlds. Yet their colors suggest carbon- and clay-rich material, which is usually crumbly. The answer matters for planetary defense too: a spacecraft impact transfers less momentum to a rigid body than to a rubble pile.",
+    "es": "Se cree que la mayoría de los asteroides grandes son pilas de escombros, rocas sueltas unidas solo por la gravedad. Si giran lo bastante rápido, el impulso hacia afuera en el ecuador vence a la gravedad y pierden material. Superar el límite exige entonces una resistencia interna real, como la de la roca sólida o el metal. Los gigantes podrían ser fragmentos del interior de mundos primitivos mayores. Pero sus colores sugieren un material rico en carbono y arcilla, que suele ser frágil. También importa para la defensa planetaria: el impacto de una nave transfiere menos impulso a un cuerpo rígido."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "roman-coronagraph-ten-million",
+   "topic": "space/missions",
+   "difficulty": 6,
+   "published": "2026-12-22",
+   "source": "NASA",
+   "original": true,
+   "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/web-images/1-main-image.jpg",
+    "credit": "NASA/JPL-Caltech",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Before and after views of the area around the star 11 Ursae Minoris with its light removed",
+     "es": "Vistas de antes y después de los alrededores de la estrella 11 Ursae Minoris al quitar su luz"
+    }
+   },
+   "title": {
+    "en": "Roman telescope dims a star's glare more than 10 million times",
+    "es": "El telescopio Roman atenúa una estrella más de 10 millones de veces"
+   },
+   "summary": {
+    "en": "While still being commissioned, NASA's Roman Space Telescope cut the light of the star 11 Ursae Minoris by a factor of more than 10 million, passing the minimum goal for its coronagraph. That is about 100 times better than Hubble's coronagraph. It may let astronomers photograph Jupiter-sized planets directly. Seeing an Earth twin would take a factor of 10 billion, a target left to a future observatory.",
+    "es": "Aún en su fase de puesta a punto, el telescopio espacial Roman de la NASA redujo la luz de la estrella 11 Ursae Minoris más de 10 millones de veces y superó la meta mínima de su coronógrafo. Es unas 100 veces mejor que el del Hubble. Podría permitir fotografiar planetas del tamaño de Júpiter. Ver una gemela de la Tierra exigiría un factor de 10,000 millones, meta de un observatorio futuro."
+   },
+   "deeper": {
+    "en": "Covering the star with a mask is not enough, because light spills around it and tiny flaws in the optics scatter it into false specks. Roman uses two flexible mirrors, each a little bigger than a golf ball, with about 1,600 pistons behind each one. Adjusting their shapes over dozens of hours cancels stray light in a zone engineers call the dark hole. Then the spacecraft rolls. Specks caused by the telescope turn with it, while a real planet stays fixed in the sky, so software can tell the two apart.",
+    "es": "Tapar la estrella con una máscara no basta, porque la luz se cuela por los bordes y los defectos de la óptica la dispersan en motas falsas. Roman usa dos espejos flexibles, cada uno un poco mayor que una pelota de golf, con unos 1,600 pistones detrás. Ajustar su forma durante decenas de horas cancela la luz sobrante en una zona llamada agujero oscuro. Luego la nave rota. Las motas causadas por el telescopio giran con él, mientras que un planeta real sigue fijo en el cielo, y así el software los distingue."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mit-squeezed-cantilever",
+   "topic": "physics/quantum",
+   "difficulty": 7,
+   "published": "2026-12-07",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/download/202612/MIT-quantum-oscillator-01-press.jpg",
+    "credit": "Jose-Luis Olivares, MIT; Getty Images",
+    "license": "CC BY-NC-ND 3.0",
+    "alt": {
+     "en": "Illustration of a bouncing diving board emitting a laser drawn as wobbly lines",
+     "es": "Ilustración de un trampolín que rebota y emite un láser dibujado con líneas onduladas"
+    }
+   },
+   "title": {
+    "en": "A beam as long as a hair is wide is brought close to a quantum state",
+    "es": "Llevan una viga del ancho de un cabello casi a un estado cuántico"
+   },
+   "summary": {
+    "en": "Physicists measured a vibrating beam about 70 micrometers long so precisely that its known motion shrank from thousands of energy quanta to the last few. It is about 1,000 times larger than the nanoscale beads used in earlier work of this kind. The beam was kept at about 50 kelvins, and each photon met it about 1,000 times. It came close to its quantum ground state without fully reaching it.",
+    "es": "Unos físicos midieron una viga vibrante de unos 70 micrómetros con tal precisión que la incertidumbre de su movimiento bajó de miles de cuantos de energía a los últimos pocos. Es unas 1,000 veces mayor que las esferas nanométricas de trabajos previos similares. La viga estaba a unos 50 kelvins, y cada fotón la tocó unas 1,000 veces. Se acercó a su estado cuántico fundamental, sin alcanzarlo del todo."
+   },
+   "deeper": {
+    "en": "Quantum mechanics sets a minimum for the combined uncertainty in an object's position and momentum. Picture a balloon: squeeze it and one uncertainty shrinks while the other bulges. The word conditional matters here. The team filtered the record of the reflected light to estimate where the beam was and how it was moving, so the squeezing exists in the state as known from that record. Measuring also disturbs the beam, an effect called back-action. The trick is that information about one property can be used to sharpen the estimate of the other.",
+    "es": "La mecánica cuántica fija un mínimo para la incertidumbre combinada de la posición y el momento de un objeto. Imagina un globo: al apretarlo, una incertidumbre se encoge y la otra se abulta. Aquí importa la palabra condicional. El equipo filtró el registro de la luz reflejada para estimar dónde estaba la viga y cómo se movía, así que la compresión existe en el estado conocido a partir de ese registro. Medir también perturba la viga, un efecto llamado retroacción. El truco es que la información sobre una propiedad ayuda a afinar la estimación de la otra."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "yang-mills-partial-proof-ai",
+   "topic": "physics/particles",
+   "difficulty": 8,
+   "published": "2026-12-09",
+   "source": "Quanta Magazine",
+   "original": false,
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Lede-scaled.webp",
+    "credit": "Kristina Armitage/Quanta Magazine",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Editorial illustration for an article on AI and quantum field theory",
+     "es": "Ilustración editorial de un artículo sobre IA y teoría cuántica de campos"
+    }
+   },
+   "title": {
+    "en": "Two AI-assisted proofs solve part of the Yang-Mills problem",
+    "es": "Dos demostraciones con IA resuelven parte del problema de Yang-Mills"
+   },
+   "summary": {
+    "en": "Two proofs made with AI, one from OpenAI and one by Ethan Sussman and Alpöge working with Claude, show that Yang-Mills quantum fields are well defined over short distances. The second runs to about 1,400 pages. Neither settles long distances, and the Millennium Prize question of the mass gap remains open. Experts expect to need months to understand the arguments in detail.",
+    "es": "Dos demostraciones hechas con IA, una de OpenAI y otra de Ethan Sussman y Alpöge con Claude, muestran que los campos cuánticos de Yang-Mills están bien definidos a distancias cortas. La segunda tiene unas 1,400 páginas. Ninguna resuelve las distancias largas, y la brecha de masa, parte del Problema del Milenio, sigue abierta. Los expertos prevén meses para entender los argumentos en detalle."
+   },
+   "deeper": {
+    "en": "Physicists calculate with quantum fields by chopping space into a grid, but a real field has no grid. The proofs show that as the grid's cells shrink to nothing, the predicted measurements settle on unique values instead of blowing up or wandering. The mass gap is a separate matter. Ripples in the electromagnetic field can have any energy, however small, so its particles have no mass. If a field needs some minimum energy to make any ripple at all, its particles must have a minimum mass. Proving that for Yang-Mills means controlling the field over long distances.",
+    "es": "Los físicos calculan con campos cuánticos dividiendo el espacio en una cuadrícula, pero un campo real no la tiene. Las demostraciones muestran que, al encoger las celdas hasta desaparecer, las mediciones previstas convergen en valores únicos. La brecha de masa es otro asunto. Las ondas del campo electromagnético pueden tener cualquier energía, por pequeña que sea, así que sus partículas no tienen masa. Si un campo exige una energía mínima para formar una onda, sus partículas deben tener una masa mínima. Probarlo para Yang-Mills exige controlar el campo a distancias largas."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "water-walking-grasshoppers-amber",
+   "topic": "life/evolution",
+   "difficulty": 3,
+   "published": "2026-11-24",
+   "source": "Science News",
+   "original": false,
+   "url": "https://sciencenews.org/article/extinct-grasshoppers-walked-on-water",
+   "image": {
+    "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112426_JB_grasshoppers_main.jpg",
+    "credit": "Dinghua Yang",
+    "license": "Not stated",
+    "alt": {
+     "en": "Illustration of long-legged ancient grasshoppers standing on the surface of water",
+     "es": "Ilustración de saltamontes antiguos de patas largas parados sobre la superficie del agua"
+    }
+   },
+   "title": {
+    "en": "Grasshoppers in 99-million-year-old amber were built to walk on water",
+    "es": "Saltamontes en ámbar de hace 99 millones de años podían andar sobre el agua"
+   },
+   "summary": {
+    "en": "Three pieces of 99-million-year-old amber hold wingless grasshoppers with short bodies and very long, thin legs. Named Hydrelcana zhangi, they had water-repellent leg hairs, spread-out feet and leaf-shaped paddles on their rear legs. Weight estimates suggest surface tension could hold them up. One chunk contains nine of them, possibly the earliest record of swarming in grasshoppers or crickets.",
+    "es": "Tres piezas de ámbar de 99 millones de años conservan saltamontes sin alas, de cuerpo corto y patas muy largas y finas. La especie, Hydrelcana zhangi, tenía pelos que repelen el agua, pies extendidos y paletas en forma de hoja en las patas traseras. Según su peso estimado, la tensión superficial podía sostenerlos. Un trozo contiene nueve ejemplares, quizá el registro más antiguo de un enjambre de su grupo."
+   },
+   "deeper": {
+    "en": "This is a case of convergent evolution: unrelated lineages reaching the same solution separately. Only two insect groups were previously known to live on the water's surface, water striders with their kin and an extinct family, so grasshoppers make at least three. The solutions are not identical. A pond skater rows with its middle legs, while these insects seem to have pushed with their rear ones, the legs grasshoppers use to jump. Nobody saw them move, of course. The behavior is inferred from anatomy and estimated weight.",
+    "es": "Es un caso de evolución convergente: linajes sin parentesco cercano llegan por separado a la misma solución. Hasta ahora solo se conocían dos grupos de insectos que vivieran sobre el agua, los zapateros con sus parientes y una familia extinta, así que con estos saltamontes ya son al menos tres. Las soluciones no son idénticas. El zapatero rema con las patas medias; estos insectos parecen haberse impulsado con las traseras, las mismas que un saltamontes usa para saltar. Nadie los vio moverse, claro: la conducta se deduce de la anatomía y del peso estimado."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "snow-flies-survive-freezing",
+   "topic": "life/animals",
+   "difficulty": 4,
+   "published": "2026-12-04",
+   "source": "Quanta Magazine",
+   "original": false,
+   "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/SnowFly-coJohnTuthill-scaled.webp",
+    "credit": "Courtesy of John Tuthill",
+    "license": "Not stated",
+    "alt": {
+     "en": "A snow fly, a small long-legged insect active in winter",
+     "es": "Una mosca de la nieve, pequeño insecto de patas largas activo en invierno"
+    }
+   },
+   "title": {
+    "en": "Snow flies stay active below freezing and shed legs that turn to ice",
+    "es": "Las moscas de la nieve viven bajo cero y se amputan las patas congeladas"
+   },
+   "summary": {
+    "en": "Snow flies walk around in subfreezing temperatures and even prefer them when given a choice. They freeze at about -8 °C, and if a leg freezes, they detach it before ice spreads. Their newly sequenced genome contains genes resembling the antifreeze proteins of Antarctic fish, and a key stress sensor is roughly 35 times less sensitive than in fruit flies, mice or humans.",
+    "es": "Las moscas de la nieve caminan a temperaturas bajo cero e incluso las prefieren cuando pueden elegir. Se congelan a unos -8 °C y, si se les hiela una pata, se la desprenden. Su genoma contiene genes parecidos a los anticongelantes de peces antárticos, y un sensor clave de estrés es unas 35 veces menos sensible que en moscas de la fruta, ratones o humanos."
+   },
+   "deeper": {
+    "en": "Ice is the enemy, and insects have several ways to fight it. Emerald ash borer larvae load up on glycerol. Antarctic midges lose about 70% of their water, leaving little to freeze. Alaskan bark beetle larvae turn their fluids to glass, a disordered solid with no crystals, and survive to -100 °C. Snow flies may add a fourth trick: some genes resemble those that let hibernating mammals make heat in brown fat. That is still a hypothesis. A similar gene suggests a function, but only experiments can prove it.",
+    "es": "El enemigo es el hielo, y los insectos tienen varias maneras de combatirlo. Las larvas del barrenador esmeralda del fresno acumulan glicerol. Los mosquitos antárticos pierden cerca del 70% de su agua y dejan poco que congelar. Las larvas de un escarabajo de Alaska convierten sus fluidos en vidrio, un sólido desordenado y sin cristales, y resisten hasta -100 °C. La mosca de la nieve quizá sume otro truco: genes parecidos a los que permiten a los mamíferos que hibernan generar calor con la grasa parda. Todavía es una hipótesis: un gen parecido sugiere una función, pero solo los experimentos la demuestran."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mountains-recycle-rain-in-drought",
+   "topic": "earth/weather",
+   "difficulty": 5,
+   "published": "2026-11-30",
+   "source": "University of Reading",
+   "original": true,
+   "url": "https://www.reading.ac.uk/news/2026/Research-News/Alps-and-Himalayas-brew-their-own-rain-during-droughts",
+   "image": {
+    "url": "https://www.reading.ac.uk/news/-/media/news/images/tiles/2026/alps.png?h=185&w=320&la=en&hash=44B39045E1C8BDC32EFEE53316321E1C",
+    "credit": "University of Reading (no photographer named)",
+    "license": "Not stated",
+    "alt": {
+     "en": "View of the Alps",
+     "es": "Vista de los Alpes"
+    }
+   },
+   "title": {
+    "en": "In droughts, the Alps and Himalayas make more of their own rain",
+    "es": "En las sequías, los Alpes y el Himalaya generan más de su propia lluvia"
+   },
+   "summary": {
+    "en": "Researchers traced the rain over 20 mountain regions back to where its moisture evaporated, using weather data from 1981 to 2019. In 12 of them, including the Alps, local soil and plants supplied a larger share during droughts. For the Indus, the local share rose from 44% to 69%. For the Ganges and Brahmaputra, forests supplied about 60% of drought rain, against 28% over the whole year.",
+    "es": "Un equipo rastreó el origen de la lluvia de 20 regiones montañosas con datos de 1981 a 2019. En 12 de ellas, incluidos los Alpes, el suelo y las plantas locales aportaron una proporción mayor durante las sequías. En el Indo, la parte local subió del 44% al 69%. En el Ganges y el Brahmaputra, los bosques aportaron cerca del 60% de la lluvia en sequía, frente al 28% anual."
+   },
+   "deeper": {
+    "en": "The key word is share. Local moisture makes up a larger fraction partly because less humid air arrives from the sea, so a rising percentage does not mean more rain. What keeps the local part going is trees, which draw water from deep soil and release it into the air even when the topsoil is dry. Clearing forest could therefore reduce rain downstream. Planting trees is not a simple fix, though, because they also drink water that would otherwise reach rivers. And eight regions, including the Rockies, showed the opposite pattern.",
+    "es": "La palabra clave es proporción. La humedad local pesa más en parte porque llega menos aire húmedo del mar, así que un porcentaje mayor no significa que llueva más. Lo que sostiene la parte local son los árboles, que extraen agua del suelo profundo y la liberan al aire aunque la superficie esté seca. Por eso talar bosques podría reducir la lluvia río abajo. Pero plantar árboles no es una solución sencilla, porque también consumen agua que llegaría a los ríos. Además, ocho regiones, entre ellas las Rocosas, mostraron el patrón contrario."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cascadia-slip-reaches-trench",
+   "topic": "earth/geology",
+   "difficulty": 6,
+   "published": "2026-12-14",
+   "source": "Eos (AGU)",
+   "original": false,
+   "url": "https://eos.org/editor-highlights/seafloor-imaging-hints-at-how-future-cascadia-earthquakes-may-slip",
+   "image": {
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Map%20of%20study%20area%20along%20the%20central%20and%20southern%20Cascadia%20Subduction%20Zone.png",
+    "credit": "Pacific Coastal and Marine Science Center, USGS",
+    "license": "Public domain",
+    "alt": {
+     "en": "Map of the seafloor study area along the central and southern Cascadia subduction zone",
+     "es": "Mapa del área estudiada del fondo marino en el centro y sur de la zona de subducción de Cascadia"
+    }
+   },
+   "title": {
+    "en": "Seafloor scars suggest Cascadia quakes can slip all the way to the trench",
+    "es": "Cicatrices submarinas sugieren que los sismos de Cascadia llegan a la fosa"
+   },
+   "summary": {
+    "en": "Ship-based seismic imaging and meter-scale maps from underwater robots reveal steep steps and abruptly offset sediment layers near the trench off the Pacific Northwest. They suggest the shallowest faults moved suddenly, mostly in earthquakes, rather than creeping slowly. The team identified four styles of deformation over the past 11,700 years along the central and southern part of a 1,200-kilometer zone that can produce magnitude 9 quakes.",
+    "es": "Imágenes sísmicas y mapas detallados de robots submarinos muestran escalones y capas de sedimento cortadas cerca de la fosa, frente al noroeste de Norteamérica. Sugieren que las fallas menos profundas se movieron de repente, sobre todo en sismos, y no poco a poco. El equipo identificó cuatro estilos de deformación en los últimos 11,700 años, en una zona de 1,200 kilómetros capaz de sismos de magnitud 9."
+   },
+   "deeper": {
+    "en": "Where a fault slips matters as much as how much. The shallowest part of this plate boundary lies just under the seafloor, so if a rupture reaches it, the bottom itself can rise or drop and push the water above, feeding a tsunami. How that happens seems to depend on the shape of the plate-boundary fault and on the fate of the incoming sediment: scraped off onto the upper plate, or carried down beneath it. Because those conditions change along the coast, different stretches may deform differently in the same kind of earthquake.",
+    "es": "Dónde se desliza una falla importa tanto como cuánto se desliza. La parte menos profunda de este límite de placas está justo bajo el fondo marino, así que si la ruptura la alcanza, el propio fondo puede subir o bajar y empujar el agua, lo que alimenta un tsunami. La forma en que ocurre parece depender de la geometría de la falla entre las placas y del destino del sedimento que llega: raspado y añadido a la placa superior, o arrastrado por debajo. Como esas condiciones cambian a lo largo de la costa, cada tramo puede deformarse de manera distinta."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "arsenate-enters-bacteria-glpt",
+   "topic": "life/microbes",
+   "difficulty": 7,
+   "published": "2026-11-27",
+   "source": "Umeå University (EurekAlert)",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1153379",
+   "image": {
+    "url": "https://via.tt.se/data/images/public/3237224/4656971/2deba9a5-60fc-43fa-8064-1b71f0d10e38-w_960.jpg",
+    "credit": "Mattias Pettersson, Umeå University",
+    "license": "Press photo; licence not stated",
+    "alt": {
+     "en": "Researchers Felipe Cava and Emilio Bueno of Umeå University with colleagues",
+     "es": "Los investigadores Felipe Cava y Emilio Bueno, de la Universidad de Umeå, con colegas"
+    }
+   },
+   "title": {
+    "en": "Arsenate slips into cholera bacteria through a door meant for food",
+    "es": "El arseniato entra en la bacteria del cólera por una puerta para nutrientes"
+   },
+   "summary": {
+    "en": "Arsenate, a toxic form of arsenic, can enter bacteria through GlpT, a transporter that normally imports the nutrient glycerol-3-phosphate. In the cholera bacterium, removing GlpT cut arsenate buildup inside cells about 100-fold, while making extra GlpT left them highly sensitive to the poison. Crowded bacteria make less of the transporter, so they take in less arsenate and resist it better.",
+    "es": "El arseniato, una forma tóxica del arsénico, puede entrar en las bacterias por GlpT, un transportador que normalmente importa el nutriente glicerol-3-fosfato. En la bacteria del cólera, eliminar GlpT redujo unas 100 veces el arseniato acumulado en las células, mientras que producir más GlpT las volvió muy sensibles al veneno. Cuando están apiñadas, las bacterias fabrican menos transportador, absorben menos arseniato y lo resisten mejor."
+   },
+   "deeper": {
+    "en": "Arsenate resembles phosphate, so a transporter built to recognize a phosphate-bearing nutrient can be fooled. That creates a trade-off: each extra doorway brings in more food but also more poison. It also means resistance can shift without any mutation. The same genes give a sensitive or a hardy cell depending on crowding and available nutrients, because those cues set how many transporters are made. This matters for medicine, since the antibiotic fosfomycin also relies on GlpT to get in. Knowing when the door is open could help target bacteria, though that remains to be tested.",
+    "es": "El arseniato se parece al fosfato, así que un transportador hecho para reconocer un nutriente con fosfato puede confundirse. Eso crea un dilema: cada puerta adicional deja entrar más alimento, pero también más veneno. Además, la resistencia puede cambiar sin ninguna mutación. Los mismos genes dan una célula sensible o resistente según el hacinamiento y los nutrientes, porque esas señales fijan cuántos transportadores se fabrican. Importa en medicina, ya que el antibiótico fosfomicina también entra por GlpT. Saber cuándo está abierta la puerta podría ayudar a atacar bacterias, aunque falta comprobarlo."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "worm-deletes-61-percent-dna",
+   "topic": "life/genetics",
+   "difficulty": 8,
+   "published": "2026-12-18",
+   "source": "University of Warwick",
+   "original": true,
+   "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a",
+   "image": {
+    "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a/whole_adult_merged.jpg",
+    "credit": "Dr Sally Adams / University of Warwick",
+    "license": "Not stated",
+    "alt": {
+     "en": "Microscope image of the roundworm Auanema rhodense",
+     "es": "Imagen de microscopio del gusano redondo Auanema rhodense"
+    }
+   },
+   "title": {
+    "en": "A tiny worm deletes 61% of its DNA from its body cells as an embryo",
+    "es": "Un gusano diminuto borra el 61% del ADN de sus células cuando es embrión"
+   },
+   "summary": {
+    "en": "The roundworm Auanema rhodense starts life with about 180 million DNA letters, but its body cells keep only about 60 million. Beginning at the 12-cell stage, the embryo cuts its chromosomes at 28 precise sites, turning seven into 14, and packs the discarded DNA into small bodies outside the nucleus. By about 30 cells, only two retain the full genome, probably the future eggs and sperm.",
+    "es": "El gusano redondo Auanema rhodense empieza la vida con unos 180 millones de letras de ADN, pero las células de su cuerpo conservan solo unos 60 millones. Desde la etapa de 12 células, el embrión corta sus cromosomas en 28 sitios precisos, pasa de siete a 14 y empaqueta el ADN descartado fuera del núcleo. Con unas 30 células, solo dos guardan el genoma completo, quizá los futuros óvulos y espermatozoides."
+   },
+   "deeper": {
+    "en": "The usual explanation is that cells delete DNA to get rid of harmful repeats. The team proposes the reverse order: deletion came first, and the repeats piled up later. If a region is always removed from body cells, junk landing there does the body little harm, so selection barely acts against it and it can swell. The contents fit: mostly long repeats, with only about 3% of the genes. Related worms delete far less, between 0.6% and 2.3%. Why this species does it at all is still unknown.",
+    "es": "La explicación habitual es que las células borran ADN para librarse de repeticiones dañinas. El equipo propone el orden inverso: primero surgió el borrado y después se acumularon las repeticiones. Si una región siempre se elimina de las células del cuerpo, la basura que cae allí casi no lo perjudica; la selección apenas la frena y puede crecer. El contenido encaja: sobre todo repeticiones largas, con solo cerca del 3% de los genes. Gusanos emparentados borran mucho menos, entre 0.6% y 2.3%. Por qué lo hace esta especie sigue sin saberse."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tuna-fishing-44000-years",
+   "topic": "history/prehistory",
+   "difficulty": 3,
+   "published": "2026-11-30",
+   "source": "Florida Museum via EurekAlert",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1153848",
+   "image": {
+    "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/06bc8a7a-3f1c-4de6-af31-184432418550/Rendition/low-res/Content/Public",
+    "credit": "Florida Museum photo by Kristen Grace",
+    "license": "CC BY",
+    "alt": {
+     "en": "Florida Museum photo released with the study of ancient tuna fishing",
+     "es": "Foto del Museo de Florida publicada con el estudio sobre la pesca antigua de atún"
+    }
+   },
+   "title": {
+    "en": "People were already catching tuna 44,000 years ago, a global survey shows",
+    "es": "La gente ya pescaba atún hace 44.000 años, según un estudio mundial"
+   },
+   "summary": {
+    "en": "Eighteen scientists pooled fish bones from hundreds of archaeological sites to trace the history of tuna fishing. The oldest evidence, fishhooks and tuna bones, comes from a cave in East Timor and is about 44,000 years old. Greece followed around 10,000 years ago, Japan and Korea around 7,000. In many places, submarine canyons and deep channels brought these ocean fish close to shore.",
+    "es": "Dieciocho científicos reunieron huesos de pescado de cientos de sitios arqueológicos para reconstruir la historia de la pesca del atún. La evidencia más antigua, anzuelos y huesos de atún, viene de una cueva de Timor Oriental y tiene unos 44.000 años. Grecia siguió hace unos 10.000 años, y Japón y Corea hace unos 7.000. En muchos lugares, cañones submarinos y canales profundos acercaban estos peces a la costa."
+   },
+   "deeper": {
+    "en": "To judge whether a fish population is healthy, you need a “before” to compare it with. For tuna, managers' records often begin in the 1950s, decades after industrial fishing started, so the “before” may already be a depleted ocean. This trap is called a shifting baseline. Old bones extend the record. The largest ancient fisheries probably took thousands of tons over millennia; today's take is about 6 million tons every year.",
+    "es": "Para saber si una población de peces está sana hace falta un “antes” con el cual compararla. En el caso del atún, los registros suelen empezar en la década de 1950, décadas después del inicio de la pesca industrial, así que ese “antes” quizá ya era un océano empobrecido. Esta trampa se llama línea de base cambiante. Los huesos antiguos alargan el registro. Las mayores pesquerías antiguas probablemente sacaron miles de toneladas a lo largo de milenios; hoy se pescan unos 6 millones de toneladas cada año."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "apophis-curse-papyrus-scraps",
+   "topic": "history/ancient",
+   "difficulty": 4,
+   "published": "2026-11-23",
+   "source": "University of Copenhagen",
+   "original": true,
+   "url": "https://via.ritzau.dk/pressemeddelelse/15297191/discovery-of-curse-ritual-in-rubbish-dump-surprises-egyptologist-it-must-have-been-widespread-in-ancient-egypt?lang=en",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/charred-papyrus-apophis-curse-1.jpg",
+    "credit": "Fredrik Hagen, University of Copenhagen",
+    "license": "Not stated",
+    "alt": {
+     "en": "Small charred papyrus fragments with signs of burning and stabbing",
+     "es": "Pequeños fragmentos de papiro carbonizado con marcas de fuego y de cortes"
+    }
+   },
+   "title": {
+    "en": "Burned papyrus scraps date an Egyptian curse ritual 1,000 years earlier",
+    "es": "Papiros quemados adelantan 1.000 años un ritual egipcio de maldición"
+   },
+   "summary": {
+    "en": "In a rubbish deposit at a temple in Thebes, researchers identified 40 charred, pierced scraps of papyrus about 3,400 years old. They are remains of a ritual against Apophis, the serpent of chaos: his image was drawn, his name written in red ink, then the sheet was stabbed and burned while spells were recited. The full instructions survive in only one copy, about 1,000 years younger.",
+    "es": "En un basurero de un templo de Tebas, investigadores identificaron 40 trozos de papiro quemados y perforados, de unos 3.400 años. Son restos de un ritual contra Apofis, la serpiente del caos: se dibujaba su imagen, se escribía su nombre con tinta roja y luego la hoja se apuñalaba y se quemaba mientras se recitaban conjuros. Las instrucciones completas sobreviven en una sola copia, unos 1.000 años más reciente."
+   },
+   "deeper": {
+    "en": "A manual tells you what people were supposed to do; trash tells you what they did. Here the two can be checked against each other: the holes and scorch marks match the written steps remarkably well. The scraps also appear to be mass-produced, which hints at routine rather than rare ceremony. There is a survival puzzle too. A ritual that destroys its own objects leaves almost no trace, so one lucky dump can change how common historians think it was.",
+    "es": "Un manual dice lo que la gente debía hacer; la basura dice lo que hizo. Aquí se pueden comparar ambas cosas: los agujeros y las quemaduras coinciden notablemente bien con los pasos escritos. Además, los trozos parecen producidos en serie, lo que sugiere una rutina y no una ceremonia excepcional. También hay un problema de conservación. Un ritual que destruye sus propios objetos casi no deja huellas, así que un solo basurero afortunado puede cambiar la idea de qué tan común era."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "picts-carved-fish-ate-pork",
+   "topic": "history/medieval",
+   "difficulty": 6,
+   "published": "2026-12-01",
+   "source": "University of Aberdeen",
+   "original": true,
+   "url": "https://www.abdn.ac.uk/news/26643/",
+   "image": {
+    "url": "https://www.abdn.ac.uk/uploads/news/images/craw_stane_highlighted.jpg",
+    "credit": "University of Aberdeen",
+    "license": "Not stated",
+    "alt": {
+     "en": "The Craw Stane at Rhynie, a Pictish stone with a carved fish highlighted",
+     "es": "La Craw Stane de Rhynie, una piedra picta con un pez tallado resaltado"
+    }
+   },
+   "title": {
+    "en": "The Picts carved fish on their stones but rarely ate them, bones show",
+    "es": "Los pictos tallaban peces en piedra, pero casi no los comían"
+   },
+   "summary": {
+    "en": "Salmon and other water creatures make up more than half of the animals carved on the Picts' earliest class of symbol stones in Scotland. Yet carbon, nitrogen and sulphur isotopes in human bones show that most Picts rarely ate fish. Pork was probably their most common meat. Sheep show the reverse pattern: butchered bones turn up often, but the lead researcher has never seen one on those stones.",
+    "es": "Los salmones y otras criaturas acuáticas son más de la mitad de los animales tallados en la clase más antigua de piedras simbólicas de los pictos, en Escocia. Sin embargo, los isótopos de carbono, nitrógeno y azufre en huesos humanos muestran que la mayoría casi no comía pescado. El cerdo era probablemente su carne más común. Con las ovejas pasa lo contrario: abundan sus huesos, pero la investigadora principal nunca vio una en esas piedras."
+   },
+   "deeper": {
+    "en": "Your bones are built from what you eat, and food carries chemical fingerprints. Isotopes are versions of an element with different masses. Heavier nitrogen builds up with each step in a food chain, and marine food chains are long; carbon and sulphur also differ between sea and land. Because bone collagen renews slowly, it records an average over years, not a last meal. That makes the method good at spotting staples but weak at catching occasional fish, which some coastal Picts may have eaten.",
+    "es": "Tus huesos se construyen con lo que comes, y la comida lleva huellas químicas. Los isótopos son versiones de un elemento con masas distintas. El nitrógeno más pesado se acumula en cada paso de la cadena alimentaria, y las cadenas marinas son largas; el carbono y el azufre también difieren entre mar y tierra. Como el colágeno óseo se renueva despacio, registra un promedio de años, no la última comida. Por eso el método detecta bien los alimentos básicos, pero mal el pescado ocasional, que quizá comían algunos pictos de la costa."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lighthouse-alexandria-digital-rebuild",
+   "topic": "arts/architecture",
+   "difficulty": 5,
+   "published": "2026-11-19",
+   "source": "CNRS",
+   "original": true,
+   "url": "https://www.cnrs.fr/sites/default/files/press_info/2026-11/Secrets%20of%20the%20Lighthouse%20of%20Alexandria%20PR%20final%2019%20Nov%202026.pdf",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/lighthouse-of-alexandria-earthquakes.jpg",
+    "credit": "Philip Galle, Octo Mundi Miracula, 1572",
+    "license": "Public domain",
+    "alt": {
+     "en": "A 1572 engraving imagining the Lighthouse of Alexandria",
+     "es": "Grabado de 1572 que imagina el Faro de Alejandría"
+    }
+   },
+   "title": {
+    "en": "4,896 sunken blocks were used to rebuild Alexandria's lighthouse in 3D",
+    "es": "Reconstruyen en 3D el Faro de Alejandría a partir de 4.896 bloques"
+   },
+   "summary": {
+    "en": "The Lighthouse of Alexandria rose about 100 meters and survived 18 earthquakes over nearly 16 centuries. Archaeologists have recorded 4,896 of its stone blocks on the seabed, 4 to 9 meters down, and used the evidence to rebuild it digitally. The model shows 67 rooms on nine levels, a causeway with 16 arches, and a ramp wide enough for two riders to pass each other.",
+    "es": "El Faro de Alejandría medía unos 100 metros y resistió 18 terremotos en casi 16 siglos. Los arqueólogos registraron 4.896 de sus bloques de piedra en el fondo del mar, a entre 4 y 9 metros de profundidad, y con esa evidencia lo reconstruyeron digitalmente. El modelo muestra 67 salas en nueve niveles, una calzada con 16 arcos y una rampa por la que podían cruzarse dos jinetes."
+   },
+   "deeper": {
+    "en": "Less than 10% of the building remains underwater, so how can anyone rebuild the rest? Architecture is full of constraints: loads must reach the ground, stairs must meet floors, and here the three stacked volumes follow harmonic ratios. Each constraint rules out many possible towers. The team then ran simulated earthquakes on the model to study its strength. Such a test shows that a design could have stood, not that it was the real one; several different towers might pass.",
+    "es": "Bajo el agua queda menos del 10% del edificio; ¿cómo se reconstruye el resto? La arquitectura está llena de restricciones: el peso debe llegar al suelo, las escaleras deben coincidir con los pisos y aquí los tres volúmenes apilados siguen proporciones armónicas. Cada restricción descarta muchas torres posibles. Luego el equipo simuló terremotos en el modelo para estudiar su resistencia. Una prueba así muestra que un diseño pudo mantenerse en pie, no que fuera el verdadero: varias torres distintas podrían superarla."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "hidden-synthetic-pigments-dutch-paintings",
+   "topic": "arts/painting",
+   "difficulty": 7,
+   "published": "2026-12-22",
+   "source": "Applied Sciences (MDPI)",
+   "original": true,
+   "url": "https://www.mdpi.com/2076-3417/17/1/21",
+   "image": {
+    "url": "https://mdpi-res.com/applsci/applsci-17-00021/article_deploy/html/images/applsci-17-00021-g007-550.jpg?1797942742",
+    "credit": "Pause, van den Berg and van der Werf, Applied Sciences; painting image © Museum Boijmans van Beuningen",
+    "license": "Article CC BY; painting image © Museum Boijmans van Beuningen",
+    "alt": {
+     "en": "Kandinsky's Strahlenlinien (1927) with its pigment combinations marked by area",
+     "es": "Strahlenlinien (1927), de Kandinsky, con las combinaciones de pigmentos marcadas por zona"
+    }
+   },
+   "title": {
+    "en": "Scans of 70 modern paintings find 27 lab-made organic pigments",
+    "es": "Un análisis de 70 cuadros modernos halla 27 pigmentos orgánicos sintéticos"
+   },
+   "summary": {
+    "en": "Researchers took portable scanners to eight Dutch museum collections and examined 70 paintings made between 1907 and 1955. They found synthetic organic pigments in 60 of them, 27 kinds in all, including four never before reported in paintings from the early 20th century. In Kandinsky's Strahlenlinien (1927), the red areas alone hold eight different mixtures, which the authors read as deliberate, case-by-case choices.",
+    "es": "Un equipo llevó escáneres portátiles a ocho colecciones de museos neerlandeses y examinó 70 cuadros pintados entre 1907 y 1955. Halló pigmentos orgánicos sintéticos en 60 de ellos, 27 tipos en total, incluidos cuatro nunca antes reportados en pinturas de principios del siglo XX. En Strahlenlinien (1927), de Kandinsky, solo las zonas rojas contienen ocho mezclas distintas, que los autores interpretan como decisiones deliberadas, caso por caso."
+   },
+   "deeper": {
+    "en": "No single instrument sees everything. X-ray fluorescence identifies elements through all the paint layers, but these pigments are carbon-based and invisible to it. Raman spectroscopy bounces laser light off a surface; tiny shifts in the light's energy reveal how molecules vibrate, a fingerprint for each pigment. But it reads only the top layer and can be drowned out by fluorescence: at 71 spots it found no coloring matter despite visible color. So “not detected” never means “not there”.",
+    "es": "Ningún instrumento lo ve todo. La fluorescencia de rayos X identifica elementos a través de todas las capas de pintura, pero estos pigmentos se basan en carbono y le resultan invisibles. La espectroscopía Raman hace rebotar luz láser en la superficie; pequeños cambios en la energía de la luz revelan cómo vibran las moléculas, una huella de cada pigmento. Pero solo lee la capa superior y la fluorescencia puede taparla: en 71 puntos no halló colorante pese a verse color. “No detectado” nunca significa “no está”."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "singing-saw-topological-sound",
+   "topic": "arts/music",
+   "difficulty": 8,
+   "published": "2026-12-16",
+   "source": "Acoustical Society of America via EurekAlert",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1155407",
+   "image": {
+    "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/506611a4-55a9-4628-9910-111d46146a58/Rendition/low-res/Content/Public",
+    "credit": "Lee Brothers",
+    "license": "Public domain",
+    "alt": {
+     "en": "Eldridge Meagher playing a musical saw",
+     "es": "Eldridge Meagher tocando un serrucho musical"
+    }
+   },
+   "title": {
+    "en": "A singing saw traps its note where the blade's curve changes direction",
+    "es": "El serrucho musical atrapa su nota donde la curva cambia de sentido"
+   },
+   "summary": {
+    "en": "Bend a handsaw into an S, draw a violin bow across it, and it sings. Two UCLA researchers used laser-based imaging to watch how such curved metal strips vibrate. The motion gathers around the inflection point, where the bend switches direction, and fades toward both ends. How tightly it is confined agreed well with recent theory, and depends on the material, the wave and how the curvature varies.",
+    "es": "Si doblas un serrucho en forma de S y le pasas un arco de violín, canta. Dos investigadores de UCLA usaron imágenes láser para ver cómo vibran esas tiras de metal curvas. El movimiento se concentra en el punto de inflexión, donde la curva cambia de sentido, y se apaga hacia ambos extremos. El grado de confinamiento coincidió bien con la teoría reciente y depende del material, de la onda y de cómo varía la curvatura."
+   },
+   "deeper": {
+    "en": "The trapping is called topological: it depends on an overall property that cannot fade away gradually, only flip. On one side of the S the curvature is positive, on the other negative, so somewhere it must pass through zero, and the vibration lives at that crossing. Small dents or changes in shape can move the spot but not remove it. The same mathematics describes topological insulators, materials that conduct along their edges. Those usually rely on a repeating atomic pattern; the saw is smooth metal with none.",
+    "es": "El atrapamiento se llama topológico: depende de una propiedad global que no puede desvanecerse poco a poco, solo invertirse. En un lado de la S la curvatura es positiva y en el otro negativa, así que en algún punto pasa por cero, y la vibración vive en ese cruce. Pequeñas abolladuras o cambios de forma pueden mover el punto, pero no eliminarlo. La misma matemática describe los aislantes topológicos, materiales que conducen por sus bordes. Estos suelen depender de un patrón atómico repetido; el serrucho es metal liso, sin patrón."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "navajo-weaving-lm100-chip",
+   "topic": "tech/hardware",
+   "difficulty": 2,
+   "published": "2026-12-19",
+   "source": "Ken Shirriff's blog",
+   "original": true,
+   "url": "https://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "image": {
+    "url": "https://static.righto.com/images/navaho-lm100/schultz-chip.jpg",
+    "credit": "Marilou Schultz; courtesy of the artist and Jessica Silverman Gallery, San Francisco. Photo: Phillip Maisel",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Woven rug showing the wiring pattern of a computer chip on a hot pink background",
+     "es": "Tapiz tejido que muestra el patrón de cableado de un chip sobre un fondo rosa intenso"
+    }
+   },
+   "title": {
+    "en": "A Navajo weaver's rug is an accurate map of a 1967 chip",
+    "es": "El tapiz de una tejedora navajo es el mapa fiel de un chip de 1967"
+   },
+   "summary": {
+    "en": "Diné weaver Marilou Schultz spent about two months weaving a wool rug that shows the LM100, a voltage regulator from 1967, magnified roughly 1,000 times. Ken Shirriff opened a sibling chip, the LM300, and compared them. The metal wiring matches the rug, flipped upside down, and eight black squares around the edge mark where gold wires connect the chip to its pins.",
+    "es": "La tejedora diné Marilou Schultz dedicó unos dos meses a tejer un tapiz de lana que muestra el LM100, un regulador de voltaje de 1967, ampliado unas 1.000 veces. Ken Shirriff abrió un chip hermano, el LM300, y los comparó. El cableado metálico coincide con el tapiz, puesto de cabeza, y ocho cuadros negros en el borde marcan dónde los hilos de oro conectan el chip con sus patas."
+   },
+   "deeper": {
+    "en": "The bright colors in photos of a chip are not pigments. A thin transparent layer of oxide covers the silicon, and light bouncing off its top and bottom surfaces interferes, so the layer's thickness decides the color, as in a soap film. The wall-like outlines in the rug are real structures too: rings of silicon treated to be P-type, which electrically isolate each component from its neighbors. That isolation is what lets twelve transistors share one piece of silicon and replace a circuit of separate parts.",
+    "es": "Los colores vivos en las fotos de un chip no son pigmentos. Una capa fina y transparente de óxido cubre el silicio, y la luz que rebota en sus caras superior e inferior interfiere, así que el grosor de la capa decide el color, como en una pompa de jabón. Los contornos del tapiz que parecen muros también son estructuras reales: anillos de silicio de tipo P que aíslan eléctricamente cada componente de sus vecinos. Ese aislamiento permite que doce transistores compartan un solo trozo de silicio y reemplacen un circuito de piezas sueltas."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "intel-8087-logarithm-microcode",
+   "topic": "tech/retro",
+   "difficulty": 8,
+   "published": "2026-12-09",
+   "source": "Ken Shirriff's blog",
+   "original": true,
+   "url": "https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+   "image": {
+    "url": "https://static.righto.com/images/8087-log/8087-datapath-zoom-diagram2.jpg",
+    "credit": "Ken Shirriff (righto.com)",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Close-up of the Intel 8087 chip with labels on the blocks used to compute logarithms",
+     "es": "Primer plano del chip Intel 8087 con etiquetas en los bloques que calculan logaritmos"
+    }
+   },
+   "title": {
+    "en": "Intel's 1980 math chip computed logarithms with a trick from 1617",
+    "es": "El chip matemático de Intel de 1980 usaba un truco de 1617 para los logaritmos"
+   },
+   "summary": {
+    "en": "Ken Shirriff decoded the logarithm routine inside Intel's 8087, the 1980 coprocessor that sped up floating-point math about a hundredfold. It fills 190 of the chip's 1,648 micro-instructions and builds on a method Henry Briggs used for his 1617 log tables. Shirriff also argues that a popular story, that Richard Feynman invented the algorithm at Los Alamos, is highly unlikely.",
+    "es": "Ken Shirriff descifró la rutina de logaritmos del Intel 8087, el coprocesador de 1980 que aceleró unas cien veces los cálculos de punto flotante. Ocupa 190 de las 1.648 microinstrucciones del chip y parte de un método que Henry Briggs usó en sus tablas de logaritmos de 1617. Shirriff también sostiene que es muy improbable una historia popular: que Richard Feynman inventó el algoritmo en Los Álamos."
+   },
+   "deeper": {
+    "en": "Logarithms turn products into sums. So the chip multiplies its input by factors like 1 + 1/4 or 1 + 1/16, each needing only a shift and an add, until the product nears 1. For 0.73, five factors do it, and adding their stored logarithms gives 0.454005; the true logarithm is −0.454032. That loop reaches about 16 bits of accuracy. The tiny leftover then goes into a Padé approximation, a ratio of two polynomials that is extremely accurate near 1, lifting the result to about 64 bits.",
+    "es": "Los logaritmos convierten productos en sumas. Por eso el chip multiplica el número por factores como 1 + 1/4 o 1 + 1/16, que solo exigen un desplazamiento y una suma, hasta que el producto se acerca a 1. Para 0,73 bastan cinco factores, y al sumar sus logaritmos guardados se obtiene 0,454005; el logaritmo real es −0,454032. Ese ciclo alcanza unos 16 bits de precisión. El pequeño resto pasa a una aproximación de Padé, un cociente de dos polinomios muy exacto cerca de 1, que lleva el resultado a unos 64 bits."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "efx-fair-division-counterexample",
+   "topic": "math/puzzles",
+   "difficulty": 6,
+   "published": "2026-12-02",
+   "source": "Quanta Magazine",
+   "original": false,
+   "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Social.webp",
+    "credit": "Kristina Armitage/Quanta Magazine; source: Nicolas Poussin",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Illustration about fair division based on a Nicolas Poussin painting",
+     "es": "Ilustración sobre el reparto justo basada en una pintura de Nicolas Poussin"
+    }
+   },
+   "title": {
+    "en": "Three people and eight items are enough to make a fair split impossible",
+    "es": "Tres personas y ocho objetos bastan para que un reparto justo sea imposible"
+   },
+   "summary": {
+    "en": "Mathematicians hoped indivisible goods could always be shared so that any envy would vanish once any single item left the envied pile. A team at the Max Planck Institute for Informatics turned the question into a logic formula for a computer. Seven items among three people always worked, after two and a half days of computing. With eight, it found a case where no such split exists.",
+    "es": "Los matemáticos esperaban que los bienes indivisibles siempre pudieran repartirse de modo que toda envidia desapareciera al quitar un objeto cualquiera del lote envidiado. Un equipo del Instituto Max Planck de Informática convirtió la pregunta en una fórmula lógica para una computadora. Con siete objetos y tres personas siempre se pudo, tras dos días y medio de cálculo. Con ocho, halló un caso sin reparto posible."
+   },
+   "deeper": {
+    "en": "The standard is called EFX, envy-freeness up to any one item. A SAT solver looks for true-or-false settings that satisfy a huge logical formula; here, the formula encoded people's preferences and every possible split. The preferences it found are odd: a bundle's worth is not simply the sum of its parts. If values do add up item by item, three people can always reach EFX, and for larger groups nobody knows. So one counterexample ends the universal claim, yet leaves the most natural version of the problem open.",
+    "es": "El criterio se llama EFX: ausencia de envidia salvo por un objeto cualquiera. Un solucionador SAT busca valores de verdadero o falso que cumplan una enorme fórmula lógica; aquí, la fórmula codificaba las preferencias y todos los repartos posibles. Las preferencias halladas son raras: un lote no vale simplemente la suma de sus partes. Si los valores sí se suman objeto por objeto, tres personas siempre logran EFX, y para grupos mayores nadie lo sabe. Un contraejemplo acaba con la afirmación universal, pero deja abierta la versión más natural."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "exponential-time-hypothesis-disproof",
+   "topic": "math/numbers",
+   "difficulty": 7,
+   "published": "2026-12-21",
+   "source": "Quanta Magazine",
+   "original": false,
+   "url": "https://quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-HP-1720x729.webp",
+    "credit": "Nash Weerasekera for Quanta Magazine",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Quanta Magazine illustration for its story on the disproved hypothesis",
+     "es": "Ilustración de Quanta Magazine para su artículo sobre la hipótesis refutada"
+    }
+   },
+   "title": {
+    "en": "AI-found algorithms topple a pillar of the theory of hard problems",
+    "es": "Algoritmos hallados por IA derriban un pilar de la teoría de problemas difíciles"
+   },
+   "summary": {
+    "en": "Since the late 1990s, computer scientists had assumed that a famous logic puzzle, 3SAT, always takes exponential time to solve in the worst case. In October, OpenAI and Anthropic separately presented algorithms, found with AI, that beat that limit. Hundreds or more results built on the assumption lose their footing, and follow-up papers already claim faster ways to attack problems used in cryptography.",
+    "es": "Desde fines de los años noventa, los informáticos suponían que un famoso problema lógico, 3SAT, siempre exige tiempo exponencial en el peor caso. En octubre, OpenAI y Anthropic presentaron por separado algoritmos, hallados con IA, que superan ese límite. Cientos de resultados o más basados en esa suposición pierden su sustento, y nuevos artículos ya proponen formas más rápidas de atacar problemas usados en criptografía."
+   },
+   "deeper": {
+    "en": "Subexponential does not mean fast. A running time like 2 to the power √n grows far more slowly than 2 to the n, yet still outruns every polynomial, so P versus NP stays open. OpenAI's route translates 3SAT into computing a matrix quantity called the permanent. The permanent is hard in general but easy for certain special inputs. Because it behaves like a polynomial, values at those easy points can be used to reconstruct the hard one, much as two points fix a line. Even experts are unsure how the model found the recipe.",
+    "es": "Subexponencial no significa rápido. Un tiempo como 2 elevado a √n crece mucho más lento que 2 elevado a n, pero aun así supera a cualquier polinomio, así que P contra NP sigue abierto. La ruta de OpenAI traduce 3SAT al cálculo de una cantidad matricial llamada permanente, difícil en general pero fácil para ciertas entradas especiales. Como se comporta como un polinomio, los valores en esos puntos fáciles permiten reconstruir el difícil, igual que dos puntos fijan una recta. Ni los expertos saben bien cómo el modelo halló la receta."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lake-bled-deep-water-siphon",
+   "topic": "making/structures",
+   "difficulty": 5,
+   "published": "2026-12-15",
+   "source": "Practical Engineering",
+   "original": true,
+   "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+   "image": {
+    "url": "https://static1.squarespace.com/static/55ac34e4e4b0170ef54be632/55ac3907e4b03d1c8c9deff1/6b2185ec2ca8f41c11237e52/1797359168485/PREN_E119_Lake-Bled_2b.jpg?format=1500w",
+    "credit": "Practical Engineering",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Lake Bled in Slovenia",
+     "es": "El lago Bled, en Eslovenia"
+    }
+   },
+   "title": {
+    "en": "A hidden siphon drains Lake Bled from the bottom to keep it clear",
+    "es": "Un sifón oculto vacía el lago Bled desde el fondo para mantenerlo limpio"
+   },
+   "summary": {
+    "en": "Slovenia's postcard lake was choking on algae. In the 1960s engineers piped in river water over about 2.5 kilometers, cutting the time water stays in the lake from around 3.5 years to 1.5, but phosphorus did not fall. So they added a siphon that draws from the deepest, dirtiest water instead of the surface. Through the 1980s and 1990s, phosphorus dropped and the water cleared.",
+    "es": "El lago más fotogénico de Eslovenia se ahogaba en algas. En los años sesenta, los ingenieros trajeron agua de un río por una tubería de unos 2,5 kilómetros y redujeron la permanencia del agua de unos 3,5 años a 1,5, pero el fósforo no bajó. Entonces añadieron un sifón que extrae el agua más profunda y sucia, no la superficial. En los ochenta y noventa, el fósforo cayó y el agua se aclaró."
+   },
+   "deeper": {
+    "en": "A lake can pollute itself. Dead algae sink, and their decay uses up the oxygen near the bottom. Iron in the mud normally locks phosphorus away, but without oxygen that iron dissolves and lets it go. In autumn the layers mix, carrying the phosphorus up to feed the next bloom. Engineers call this internal loading, and it explains why rinsing the surface failed. The siphon removes the richest water, but lower pressure at its high points lets dissolved gases bubble out, so vacuum pumps must keep clearing them.",
+    "es": "Un lago puede contaminarse a sí mismo. Las algas muertas se hunden y su descomposición agota el oxígeno del fondo. El hierro del lodo suele retener el fósforo, pero sin oxígeno se disuelve y lo suelta. En otoño las capas se mezclan y ese fósforo sube a alimentar la siguiente floración. Se llama carga interna, y explica por qué enjuagar la superficie no bastó. El sifón retira el agua más cargada, pero la menor presión en sus puntos altos hace burbujear los gases disueltos, y unas bombas de vacío deben extraerlos."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "game-boy-race-car-dashboard",
+   "topic": "making/diy",
+   "difficulty": 4,
+   "published": "2026-11-28",
+   "source": "Nico's blog (blog.nico.ninja)",
+   "original": true,
+   "url": "https://blog.nico.ninja/introducing-megaboy/",
+   "image": {
+    "url": "https://blog.nico.ninja/assets/images/megaboy-1/gbc-in-car.jpg",
+    "credit": "Nico (blog.nico.ninja)",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Game Boy Color mounted in a car as a dashboard",
+     "es": "Game Boy Color instalada en un auto como tablero"
+    }
+   },
+   "title": {
+    "en": "A Game Boy Color now serves as a race car's dashboard and engine tuner",
+    "es": "Una Game Boy Color sirve de tablero y ajusta el motor de un auto de carreras"
+   },
+   "summary": {
+    "en": "A maker named Nico turned a Game Boy Color into a live dashboard for his race car. It can also edit the engine computer's fuel and spark tables. A Raspberry Pi Pico sits between them, asking the engine computer for data up to 40 times a second and passing it to the console. The whole Game Boy program fits in 32 kilobytes.",
+    "es": "Un aficionado llamado Nico convirtió una Game Boy Color en el tablero en vivo de su auto de carreras. También puede editar las tablas de combustible y chispa de la computadora del motor. Entre ambas hay una Raspberry Pi Pico, que pide datos al motor hasta 40 veces por segundo y los pasa a la consola. Todo el programa de la Game Boy cabe en 32 kilobytes."
+   },
+   "deeper": {
+    "en": "The two machines disagree about time. The engine computer sends serial data with no clock signal, so the receiver must spot each start bit and time the rest itself. The Game Boy's link port cannot do that; it needs a clock pulse for every bit. The Pico translates by supplying that clock. The console also has no divide instruction, so it finds decimal digits by subtracting powers of ten, and redraws only the tiles that changed. Those savings cut drawing from about 3.1 screen frames to 1.2.",
+    "es": "Las dos máquinas no se entienden con el tiempo. La computadora del motor envía datos en serie sin señal de reloj, así que el receptor debe detectar cada bit de inicio y cronometrar el resto. El puerto de la Game Boy no puede: necesita un pulso de reloj por cada bit. La Pico traduce y aporta ese reloj. La consola tampoco tiene instrucción para dividir, así que obtiene los dígitos restando potencias de diez y redibuja solo lo que cambió. Así, dibujar pasó de unos 3,1 cuadros de pantalla a 1,2."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cat-eyes-on-human-faces",
+   "topic": "mind/brain",
+   "difficulty": 2,
+   "published": "2026-12-08",
+   "source": "ScienceDaily",
+   "original": false,
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+   "image": {
+    "url": "https://www.sciencedaily.com/images/1920/cats-eyes-in-human-faces.webp",
+    "credit": "AI-generated images co-created by Brad Duchaine and Karl",
+    "license": "Not stated",
+    "alt": {
+     "en": "Reconstruction of a human face with cat-like eyes, as the patient sees it",
+     "es": "Reconstrucción de un rostro humano con ojos de gato, tal como lo ve el paciente"
+    }
+   },
+   "title": {
+    "en": "After brain surgery, a man sees his cat's eyes on human faces",
+    "es": "Tras una cirugía cerebral, un hombre ve los ojos de su gata en rostros humanos"
+   },
+   "summary": {
+    "en": "Karl, 28, had part of his right temporal lobe removed to treat a tangle of abnormal blood vessels. Now features of his gray tabby, Luna, turn up on people's faces: almond-shaped eye sockets, enlarged pupils, stripes. It also works in reverse, with human eyes appearing on Luna. He and Dartmouth's Brad Duchaine refined AI-generated pictures together until they matched what he sees.",
+    "es": "A Karl, de 28 años, le extirparon parte del lóbulo temporal derecho para tratar una maraña de vasos sanguíneos anormales. Ahora ve rasgos de Luna, su gata atigrada gris, en la cara de la gente: ojos almendrados, pupilas agrandadas, rayas. También ocurre al revés: ve ojos humanos en Luna. Junto con Brad Duchaine, de Dartmouth, ajustó imágenes generadas con IA hasta que coincidieron con lo que ve."
+   },
+   "deeper": {
+    "en": "The condition is called palinopsia: something seen earlier leaks back into what is seen now. The telling detail is that Karl does not see a whole cat face pasted over a person. Single features move across, and they land in the right places, eyes on eyes. That suggests the brain can handle a face as separate parts, each of which can be stored, recalled and slotted into another face, even one of a different species. In a related case from 1986, a woman saw a dog's face on every bus passenger.",
+    "es": "El trastorno se llama palinopsia: algo visto antes se filtra en lo que se ve ahora. El detalle revelador es que Karl no ve una cara de gato completa pegada sobre una persona. Se trasladan rasgos sueltos y caen en su sitio, ojos sobre ojos. Eso sugiere que el cerebro puede manejar un rostro como partes separadas, que se guardan, se recuperan y se encajan en otro, incluso de otra especie. En un caso parecido de 1986, una mujer veía cara de perro en cada pasajero del autobús."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "baboons-choose-harder-tasks",
+   "topic": "mind/psychology",
+   "difficulty": 4,
+   "published": "2026-12-09",
+   "source": "ScienceDaily / PLOS One",
+   "original": false,
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "image": {
+    "url": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp",
+    "credit": "Nicolas Claidière",
+    "license": "CC BY 4.0",
+    "alt": {
+     "en": "Guinea baboons resting in their outdoor enclosure in France",
+     "es": "Babuinos de Guinea descansan en su recinto al aire libre en Francia"
+    }
+   },
+   "title": {
+    "en": "Two of 22 baboons kept choosing harder tasks over easy food",
+    "es": "Dos de 22 babuinos prefirieron tareas difíciles a comida fácil"
+   },
+   "summary": {
+    "en": "At a primate station in France, 22 Guinea baboons could walk into touchscreen booths whenever they liked and pick puzzles of varying difficulty for food. Each completed 1,500 trials. Most took the easiest option about two-thirds of the time. But two, Mako and Lome, consistently chose harder puzzles even though easier rewards were on offer, a hint that learning itself may be rewarding to them.",
+    "es": "En una estación de primates en Francia, 22 babuinos de Guinea podían entrar cuando quisieran a cabinas con pantalla táctil y elegir acertijos de distinta dificultad a cambio de comida. Cada uno completó 1.500 ensayos. La mayoría eligió la opción más fácil unas dos terceras partes de las veces. Pero dos, Mako y Lome, prefirieron de forma constante los más difíciles: un indicio de que aprender podría ser gratificante."
+   },
+   "deeper": {
+    "en": "If an animal only wanted food, the easy puzzle would always win. To explain Mako and Lome, the researchers turn to an idea about curiosity: a mind may be drawn to activities where it can still learn something, so a task already mastered loses its pull. The hard part is proof. Difficulty is only an indirect stand-in for learning, and the study has not shown that the baboons track their own progress. With two animals out of a small captive group, this is evidence of a possibility, not of a trait shared by the species.",
+    "es": "Si un animal solo quisiera comida, el acertijo fácil ganaría siempre. Para explicar a Mako y Lome, los investigadores recurren a una idea sobre la curiosidad: a una mente puede atraerla aquello en lo que todavía puede aprender algo, y una tarea ya dominada pierde su encanto. Lo difícil es probarlo. La dificultad es solo un indicador indirecto del aprendizaje, y el estudio no demuestra que los babuinos sigan su propio progreso. Con dos animales de un grupo pequeño y cautivo, es evidencia de una posibilidad, no de un rasgo de la especie."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "chimpanzee-raspberry-convention",
+   "topic": "mind/language",
+   "difficulty": 5,
+   "published": "2026-11-09",
+   "source": "Max Planck Society",
+   "original": true,
+   "url": "https://www.mpg.de/27070085/chimpanzees-learn-when-to-use-some-of-their-calls-with-parallels-to-how-humans-learn-words",
+   "image": {
+    "url": "https://www.mpg.de/27070909/original-1793952294.jpg",
+    "credit": "Antoine Valet/Tacugama Chimpanzee Sanctuary",
+    "license": "© Antoine Valet/Tacugama Chimpanzee Sanctuary",
+    "alt": {
+     "en": "A chimpanzee making a raspberry sound with its lips",
+     "es": "Un chimpancé hace una pedorreta con los labios"
+    }
+   },
+   "title": {
+    "en": "Chimpanzees learn from their elders what a raspberry sound is for",
+    "es": "Los chimpancés aprenden de sus mayores para qué sirve una pedorreta"
+   },
+   "summary": {
+    "en": "Researchers compared how 91 chimpanzees use a lip-blown \"raspberry\" call. In four wild communities in Côte d'Ivoire, it is almost only a grooming sound. Orphans raised among peers in a Sierra Leone sanctuary used it in all sorts of situations. When an adult joined one orphan group, the youngsters' use became more uniform and came to match the adult's.",
+    "es": "Un equipo comparó cómo usan 91 chimpancés una \"pedorreta\" hecha con los labios. En cuatro comunidades silvestres de Costa de Marfil es casi exclusivamente un sonido de acicalamiento. Los huérfanos criados entre pares en un santuario de Sierra Leona la usaban en todo tipo de situaciones. Cuando un adulto se unió a un grupo de huérfanos, su uso se volvió más uniforme y coincidió con el del adulto."
+   },
+   "deeper": {
+    "en": "Most human words are arbitrary: nothing about the sound \"dog\" resembles a dog, so its use has to be learned from others. The orphans act as a natural test of whether a chimpanzee call works the same way. If its function were inborn, chimpanzees raised without elders would still use it for grooming. They did not, so the sound comes without a fixed job and the community supplies one. A puzzle remains: all the wild populations use it alike, perhaps because it began as a mouth movement made while grooming.",
+    "es": "La mayoría de las palabras humanas son arbitrarias: nada en el sonido \"perro\" se parece a un perro, así que su uso se aprende de otros. Los huérfanos sirven de prueba natural de si una llamada de chimpancé funciona igual. Si su función fuera innata, los criados sin mayores también la usarían al acicalarse. No fue así: el sonido viene sin tarea fija y la comunidad se la asigna. Queda un enigma: todas las poblaciones silvestres lo usan igual, quizá porque nació como un movimiento de la boca durante el acicalamiento."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "thirteen-tests-inherited-status",
+   "topic": "mind/economics",
+   "difficulty": 8,
+   "published": "2026-11-01",
+   "source": "NBER",
+   "original": true,
+   "url": "https://www.nber.org/papers/w36069",
+   "image": {
+    "url": "https://www2.census.gov/library/photos/decennial/1940/1940-enumerating-railroad-family.jpg",
+    "credit": "US Census Bureau",
+    "license": "Not stated",
+    "alt": {
+     "en": "A 1940 census enumerator interviews a family outside the rail car where they lived",
+     "es": "Una persona encuestadora del censo de 1940 entrevista a una familia junto al vagón donde vivía"
+    }
+   },
+   "title": {
+    "en": "Census links for 50 million people undercut a genetic model of social status",
+    "es": "Censos de 50 millones de personas contradicen un modelo genético del estatus"
+   },
+   "summary": {
+    "en": "One theory says parents pass on social status mainly through genes. Economist Zachary Ward drew thirteen predictions from it and checked them against linked U.S. census records of over 50 million white Americans, 1850 to 1940. Most failed. Men who raised a child, including adoptive fathers and stepfathers, predicted how that child fared as an adult almost as well as biological fathers did.",
+    "es": "Una teoría sostiene que los padres transmiten el estatus social sobre todo por los genes. El economista Zachary Ward extrajo de ella trece predicciones y las contrastó con censos enlazados de más de 50 millones de estadounidenses blancos, de 1850 a 1940. La mayoría falló. Los hombres que criaron a un niño, incluidos padres adoptivos y padrastros, predecían cómo le iría de adulto casi tan bien como los padres biológicos."
+   },
+   "deeper": {
+    "en": "An additive genetic model makes strict demands. Once you fix how heritable status is and how closely spouses match, it dictates the resemblance between every pair of relatives, in-laws included. Ward fitted it on blood relatives, then asked it to predict in-laws. The out-of-sample R-squared was negative, meaning it did worse than simply guessing the average. Siblings also resembled each other more than sons resembled fathers, which the model did not expect. Ward reads this as a strong effect of shared environment. The working paper rejects this formulation; it does not show that genes play no part.",
+    "es": "Un modelo genético aditivo es muy exigente. Una vez fijado cuán heredable es el estatus y cuánto se parecen los cónyuges, dicta la semejanza entre cada par de parientes, incluidos los políticos. Ward lo ajustó con parientes de sangre y luego le pidió predecir a los políticos. El R cuadrado fuera de muestra fue negativo: acertó menos que si se usara el promedio. Además, los hermanos se parecían entre sí más que los hijos a sus padres. Ward lo atribuye a un fuerte efecto del entorno compartido. El estudio rechaza esta formulación, no todo papel de los genes."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "low-sounds-move-whole-cochlea",
+   "topic": "health/body",
+   "difficulty": 7,
+   "published": "2026-11-20",
+   "source": "EurekAlert / OHSU",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1152682",
+   "image": {
+    "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/7813aab1-fb27-4cf2-91f4-149839e91e6c/Rendition/thumbnail/Content/Public",
+    "credit": "OHSU/Christine Torres Hicks",
+    "license": "Not stated",
+    "alt": {
+     "en": "Model of the cochlea, the spiral hearing organ of the inner ear",
+     "es": "Modelo de la cóclea, el órgano auditivo en espiral del oído interno"
+    }
+   },
+   "title": {
+    "en": "Low sounds move distant parts of the inner ear almost at once",
+    "es": "Los sonidos graves mueven casi a la vez partes distantes del oído interno"
+   },
+   "summary": {
+    "en": "Textbooks say each pitch has its own spot along the cochlea, the inner ear's spiral. Imaging guinea pig ears with a light-based technique used in eye exams, plus new processing to cancel noise, an Oregon team found that low-frequency sounds break the pattern. Widely separated points vibrated at nearly the same time, often in step with one another.",
+    "es": "Los libros de texto dicen que cada tono tiene su propio lugar en la cóclea, la espiral del oído interno. Un equipo de Oregón observó oídos de cobayo con una técnica de luz usada en exámenes de la vista, más un nuevo procesamiento que elimina el ruido, y halló que los sonidos graves rompen ese patrón. Puntos muy separados vibraban casi al mismo tiempo, a menudo al compás."
+   },
+   "deeper": {
+    "en": "The classic idea, the place code, treats the cochlea like a piano keyboard: the brain reads pitch from which spot is moving. If a low note sets distant spots moving together, position alone says little, and the information must lie partly in the pattern across many places. That matters for cochlear implants, which are designed around the place code. The researchers suggest that varying where and how strongly each electrode fires may not be enough, and that richer patterns across electrodes might carry speech better. The work was done in guinea pigs, so that remains a proposal.",
+    "es": "La idea clásica, el código de lugar, trata la cóclea como un teclado de piano: el cerebro deduce el tono según qué punto se mueve. Si una nota grave mueve a la vez puntos distantes, la posición sola dice poco, y la información debe estar en parte en el patrón entre muchos lugares. Eso importa para los implantes cocleares, diseñados según ese código. Los investigadores sugieren que variar dónde y con qué fuerza actúa cada electrodo quizá no baste, y que patrones más ricos transmitirían mejor el habla. Se estudió en cobayos: sigue siendo una propuesta."
+   },
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tobacco-plants-make-taxol",
+   "topic": "health/treatments",
+   "difficulty": 6,
+   "published": "2026-11-24",
+   "source": "University of Copenhagen",
+   "original": true,
+   "url": "https://www.ku.dk/news/all-news/recipe-for-one-of-the-worlds-most-important-cancer-drugs-uncovered-tobacco-plants-could-produce-the-medicine",
+   "image": null,
+   "title": {
+    "en": "Tobacco plants given yew genes make the cancer drug taxol",
+    "es": "Plantas de tabaco con genes de tejo producen el fármaco oncológico taxol"
+   },
+   "summary": {
+    "en": "University of Copenhagen researchers worked out the steps by which plants build taxol, a major cancer drug. They identified more than 20 candidate genes in yew trees and tested them inside a fast-growing relative of tobacco until the full pathway came together. The modified plants made taxol at levels comparable to yew bark, which could point to a simpler source for an expensive medicine.",
+    "es": "Investigadores de la Universidad de Copenhague descifraron los pasos con que las plantas fabrican taxol, un importante fármaco contra el cáncer. Identificaron más de 20 genes candidatos en tejos y los probaron en un pariente del tabaco de crecimiento rápido hasta completar la ruta. Las plantas modificadas produjeron taxol en niveles comparables a los de la corteza de tejo, una posible fuente más sencilla de un medicamento caro."
+   },
+   "deeper": {
+    "en": "A plant builds a complicated molecule as an assembly line: each enzyme makes one change and hands the product to the next. Genes alone do not reveal the order, or even which ones belong. So the team used tobacco as a test bench: insert a set of yew genes, see what the plant makes, revise the guess, repeat. Success is strong evidence, because a plant that does not normally make taxol now does. Today the drug is made by extracting material from plants and finishing it through complex chemistry. Matching bark levels proves the principle; it is not yet a factory.",
+    "es": "Una planta construye una molécula complicada como en una línea de montaje: cada enzima hace un cambio y pasa el producto a la siguiente. Leer los genes no revela el orden, ni siquiera cuáles participan. Por eso el equipo usó el tabaco como banco de pruebas: insertar genes de tejo, ver qué produce la planta, corregir y repetir. El éxito es una prueba sólida, porque una planta que normalmente no hace taxol ahora lo hace. Hoy el fármaco se obtiene de plantas y se termina con química compleja. Igualar a la corteza demuestra el principio; aún no es una fábrica."
+   },
+   "added": "2026-12-26"
+  }
+ ]
+}
