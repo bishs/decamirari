@@ -40,7 +40,7 @@ For each story write:
   // What Claude is told about the reader: topics, scores and titles. Nothing else leaves the device.
   function brief(st, topics, items, today, lang) {
     const T = Math.round(Learn.target(st.r)), subs = Object.entries(topics).flatMap(([b, o]) => Object.keys(o.subs).map(k => `${b}/${k}`)).filter(k => !Learn.isOff(st.off, k));
-    const scored = subs.map(k => { const a = Learn.forSub(st.r, k), b = Learn.forBroad(st.r, Learn.broad(k)); return { k, n: a.n + b.n, s: .6 * a.score + .4 * b.score }; });
+    const scored = subs.map(k => { const a = Learn.forSub(st.r, k), b = Learn.forBroad(st.r, Learn.broad(k)); return { k, n: a.w + b.w, s: .6 * a.score + .4 * b.score }; });
     const best = scored.filter(x => x.n && x.s > .08).sort((a, b) => b.s - a.s).slice(0, 10), worst = scored.filter(x => x.n && x.s < -.08).map(x => x.k);
     const seen = [...new Set([...items.map(i => i.title), ...Object.values(st.days).flat().map(x => x.title)].map(t => t.en || t.es))].slice(0, 150);
     return `Today is ${today}. Find ${WANT} stories.

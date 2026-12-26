@@ -6,7 +6,7 @@ Up to ten discoveries a day, chosen on your device from a wider daily pool. An i
 
 - `feed.json`: the pool of stories, in English and Latin American Spanish. New ones are added daily and dropped after 21 days.
 - `topics.json`: subjects and their parts.
-- `learn.js`: how ratings turn into picks. Seven a day fit your taste, three come from subjects you have rated least, and all aim one step above your reading level.
+- `learn.js`: how ratings, and opening a story's link, turn into picks. Seven a day fit your taste, three come from subjects you have rated least, and all aim one step above your reading level.
 - `art.js`: the drawn picture behind each photo, also used when a photo is missing.
 - `mine.js`: the optional personal search, run on the reader's own Claude API key.
 - `vendor/`: the official Anthropic SDK 1.25.0, bundled unchanged with esbuild.

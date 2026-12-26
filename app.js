@@ -12,12 +12,12 @@ en: { name:'Decamirari', loc:'en-US', today:'Today', saved:'Saved', earlier:'Ear
   save:'Save this story', unsave:'Remove from saved', savedMsg:'Saved for later', unsavedMsg:'Removed from saved', noSavedT:'Nothing saved yet', noSaved:'Tap the bookmark on any story to keep it here for later.',
   askT:'Do you still want to keep this?', ask:n=>`You saved it ${n} days ago.`, keep:'Keep it', drop:'Remove it', dropped:'Removed from saved.', undo:'Undo',
   lvT:'Your level', lv:'Tell the app how hard each story felt. It then picks stories one step above your level.', youAt:'You', next:'Next picks', easy:'Easy', hardest:'Hard',
-  likesT:'What you like', likes:'Sorted from most liked to least. Open a subject to see its parts, and switch off anything you do not want.', d:'Dislikes', l:'Likes',
-  desc:(l,d,n)=> n ? `likes ${l}, dislikes ${d}, from ${n} rated` : 'not rated yet', show:n=>`Show ${n} in my daily stories`,
+  likesT:'What you like', likes:'Sorted from most liked to least. Open a subject to see its parts, and switch off anything you do not want. Stars count most. Opening a story to read it counts a little too.', d:'Dislikes', l:'Likes',
+  desc:(l,d,n,o)=> n || o ? `likes ${l}, dislikes ${d}, from ${n} rated and ${o} opened` : 'nothing yet', show:n=>`Show ${n} in my daily stories`,
   meT:'Search with my own Claude', me:'The shared stories suit many people. With your own Claude, a search is made just for you, using your likes and your level. Three of your ten still come from outside your usual subjects.',
   meKey:'Claude API key', meGet:'Get a key from the Claude Console', meNote:'You pay Anthropic for each search. API use is billed separately from a Claude subscription. The key stays in this browser and is sent only to Anthropic. Use a key with a low spending limit, and do not save one on a shared device.',
   meModel:'Model', models:{'claude-opus-5-6':'most capable, costs most','claude-sonnet-5-6':'half the price','claude-haiku-5-5':'cheapest'}, meSave:'Save key', meDrop:'Remove key', meSaved:'Key saved', meDropped:'Key removed', meBad:'A Claude API key starts with sk-ant-',
-  meAuto:'Search by itself the first time I open the app each day', meOffer:'Want stories searched just for you?', meSet:'Set up my own Claude', meGo:'Find stories for me', meStop:'Stop', meHint:'Replaces the stories below that you have not rated.', meRun:'Your Claude is searching. This can take a few minutes, so keep the app open.', meStep:(s,f)=>`${s} searches, ${f} pages read`,
+  meAuto:'Search by itself the first time I open the app each day', meOffer:'Want stories searched just for you?', meSet:'Set up my own Claude', meGo:'Find stories for me', meStop:'Stop', meHint:'Replaces the stories below that you have not rated or opened.', meRun:'Your Claude is searching. This can take a few minutes, so keep the app open.', meStep:(s,f)=>`${s} searches, ${f} pages read`,
   meDone:(n,c)=>`${n} stories found for you. This search cost about ${c}.`, meSpent:c=>`It cost about ${c}.`, mine:'Found for you',
   meErr:{key:'Anthropic did not accept that key. Check it in My profile.', busy:'Your Claude account has hit its rate limit. Try again in a few minutes.', net:'The connection dropped before the search finished. Try again.', credit:'Your Claude Console account is out of credit.', stopped:'Search stopped. Anthropic may still charge for the part that ran.', empty:'The search finished without usable stories. Try again.', other:'Anthropic reported a problem:'},
   dataT:'Your data', data:'Your ratings stay on this device. To move them to another one, copy a backup here and paste it there.', copy:'Copy backup', restore:'Restore backup', paste:'Paste a backup here', copied:'Backup copied', restored:'Backup restored', bad:'That is not a valid backup', copyFail:'Copy it from the box' },
@@ -34,12 +34,12 @@ es: { name:'Decamirari', loc:'es-MX', today:'Hoy', saved:'Guardadas', earlier:'A
   save:'Guardar esta historia', unsave:'Quitar de guardadas', savedMsg:'Guardada para después', unsavedMsg:'Quitada de guardadas', noSavedT:'Aún no hay nada guardado', noSaved:'Toca el marcador de cualquier historia para tenerla aquí después.',
   askT:'¿Todavía quieres conservarla?', ask:n=>`La guardaste hace ${n} días.`, keep:'Conservar', drop:'Quitar', dropped:'Quitada de guardadas.', undo:'Deshacer',
   lvT:'Tu nivel', lv:'Dile a la app qué tan difícil te resultó cada historia. Así elige historias un paso por encima de tu nivel.', youAt:'Tú', next:'Próximas', easy:'Fácil', hardest:'Difícil',
-  likesT:'Lo que te gusta', likes:'Ordenado de lo que más te gusta a lo que menos. Abre un tema para ver sus partes y apaga lo que no quieras.', d:'No me gusta', l:'Me gusta',
-  desc:(l,d,n)=> n ? `me gusta ${l}, no me gusta ${d}, de ${n} calificadas` : 'sin calificar', show:n=>`Mostrar ${n} en mis historias diarias`,
+  likesT:'Lo que te gusta', likes:'Ordenado de lo que más te gusta a lo que menos. Abre un tema para ver sus partes y apaga lo que no quieras. Las estrellas son lo que más cuenta. Abrir una historia para leerla también cuenta un poco.', d:'No me gusta', l:'Me gusta',
+  desc:(l,d,n,o)=> n || o ? `me gusta ${l}, no me gusta ${d}, de ${n} calificadas y ${o} abiertas` : 'nada todavía', show:n=>`Mostrar ${n} en mis historias diarias`,
   meT:'Buscar con mi propio Claude', me:'Las historias compartidas sirven para muchas personas. Con tu propio Claude, la búsqueda se hace solo para ti, según tus gustos y tu nivel. Tres de tus diez historias seguirán siendo de fuera de tus temas habituales.',
   meKey:'Clave de API de Claude', meGet:'Obtén una clave en Claude Console', meNote:'Le pagas a Anthropic por cada búsqueda. El uso de la API se cobra aparte de la suscripción a Claude. La clave se queda en este navegador y solo se envía a Anthropic. Usa una clave con un límite de gasto bajo y no la guardes en un dispositivo compartido.',
   meModel:'Modelo', models:{'claude-opus-5-6':'el más capaz y el más caro','claude-sonnet-5-6':'a mitad de precio','claude-haiku-5-5':'el más barato'}, meSave:'Guardar clave', meDrop:'Quitar clave', meSaved:'Clave guardada', meDropped:'Clave eliminada', meBad:'Las claves de API de Claude empiezan con sk-ant-',
-  meAuto:'Buscar automáticamente la primera vez que abra la app cada día', meOffer:'¿Quieres historias buscadas solo para ti?', meSet:'Configurar mi propio Claude', meGo:'Buscar historias para mí', meStop:'Detener', meHint:'Reemplaza las historias de abajo que no has calificado.', meRun:'Tu Claude está buscando. Puede tardar unos minutos, así que deja la app abierta.', meStep:(s,f)=>`${s} búsquedas, ${f} páginas leídas`,
+  meAuto:'Buscar automáticamente la primera vez que abra la app cada día', meOffer:'¿Quieres historias buscadas solo para ti?', meSet:'Configurar mi propio Claude', meGo:'Buscar historias para mí', meStop:'Detener', meHint:'Reemplaza las historias de abajo que no has calificado ni abierto.', meRun:'Tu Claude está buscando. Puede tardar unos minutos, así que deja la app abierta.', meStep:(s,f)=>`${s} búsquedas, ${f} páginas leídas`,
   meDone:(n,c)=>`${n} historias encontradas para ti. Esta búsqueda costó cerca de ${c}.`, meSpent:c=>`Costó cerca de ${c}.`, mine:'Encontrada para ti',
   meErr:{key:'Anthropic no aceptó esa clave. Revísala en Mi perfil.', busy:'Tu cuenta de Claude llegó a su límite de uso. Inténtalo en unos minutos.', net:'La conexión se cortó antes de terminar la búsqueda. Inténtalo de nuevo.', credit:'Tu cuenta de Claude Console no tiene saldo.', stopped:'Búsqueda detenida. Es posible que Anthropic cobre la parte que ya se hizo.', empty:'La búsqueda terminó sin historias útiles. Inténtalo de nuevo.', other:'Anthropic informó un problema:'},
   dataT:'Tus datos', data:'Tus calificaciones se quedan en este dispositivo. Para pasarlas a otro, copia un respaldo aquí y pégalo allá.', copy:'Copiar respaldo', restore:'Restaurar respaldo', paste:'Pega aquí un respaldo', copied:'Respaldo copiado', restored:'Respaldo restaurado', bad:'Ese respaldo no es válido', copyFail:'Cópialo del cuadro' } };
@@ -93,9 +93,9 @@ function card(x, k, n) {
   return `<article class="card ${k === 0 ? 'wide' : k === n - 1 && n % 2 === 0 ? 'wide last' : ''}" data-id="${esc(i.id)}" style="--c:var(--${b})">
   <div class="pic">${Art(i.topic, i.id)}${im ? `<img src="${web(im.url)}" alt="${L(im.alt)}" referrerpolicy="no-referrer" loading="${k < 2 ? 'eager' : 'lazy'}">` : ''}<span class="chip">${L(topics[b])}: ${esc(subName(i.topic))}</span>${markBtn(i.id)}</div>
   <div class="txt">${i.mine ? `<p class="odd"><svg viewBox="0 0 24 24"><path d="M12 21C3 14 2 10 2 7.5a5 5 0 0 1 10-1.5a5 5 0 0 1 10 1.5C22 10 21 14 12 21z"/></svg>${t().mine}</p>` : x.explore && rated >= 5 ? `<p class="odd"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg>${t().odd}</p>` : ''}
-  <h2><a href="${web(i.url)}" target="_blank" rel="noopener noreferrer">${L(i.title)}</a></h2><p>${L(i.summary)}</p>
+  <h2><a data-out="${esc(i.id)}" href="${web(i.url)}" target="_blank" rel="noopener noreferrer">${L(i.title)}</a></h2><p>${L(i.summary)}</p>
   <details class="deep"><summary>${t().deeper}</summary><p>${L(i.deeper)}</p></details>
-  <p class="meta">${t().read} <a href="${web(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.source)}</a>${i.original ? ` (${t().orig})` : ''}, ${esc(new Intl.DateTimeFormat(t().loc, { day:'numeric', month:'long' }).format(new Date(i.published + 'T12:00')))}.${im ? ` <span class="cred">${t().photo}: ${esc(im.credit)}.</span>` : ''}</p>
+  <p class="meta">${t().read} <a data-out="${esc(i.id)}" href="${web(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.source)}</a>${i.original ? ` (${t().orig})` : ''}, ${esc(new Intl.DateTimeFormat(t().loc, { day:'numeric', month:'long' }).format(new Date(i.published + 'T12:00')))}.${im ? ` <span class="cred">${t().photo}: ${esc(im.credit)}.</span>` : ''}</p>
   <div class="foot">${controls(i)}</div></div></article>`;
 }
 function headline(list) {
@@ -172,7 +172,7 @@ function review() {
   if (dropped) { e.innerHTML = `<div><b role="status">${t().dropped}</b><span>${L(dropped.item.title)}</span></div><button class="btn" id="undrop">${t().undo}</button>`; return; }
   if (!s) { e.innerHTML = ''; return; }
   e.style.setProperty('--c', `var(--${Learn.broad(s.item.topic)})`);
-  e.innerHTML = `<div><b>${t().askT}</b><a href="${web(s.item.url)}" target="_blank" rel="noopener noreferrer">${L(s.item.title)}</a><span>${t().ask(Math.floor((Date.now() - s.at) / DAY))}</span></div><p><button class="btn" data-keep="${esc(s.item.id)}">${t().keep}</button><button class="btn" data-drop="${esc(s.item.id)}">${t().drop}</button></p>`;
+  e.innerHTML = `<div><b>${t().askT}</b><a data-out="${esc(s.item.id)}" href="${web(s.item.url)}" target="_blank" rel="noopener noreferrer">${L(s.item.title)}</a><span>${t().ask(Math.floor((Date.now() - s.at) / DAY))}</span></div><p><button class="btn" data-keep="${esc(s.item.id)}">${t().keep}</button><button class="btn" data-drop="${esc(s.item.id)}">${t().drop}</button></p>`;
 }
 function viewSaved() {
   const l = byAge();
@@ -182,17 +182,17 @@ function viewSaved() {
 function viewEarlier() {
   const ds = Object.keys(st.days).filter(d => d !== today()).sort().reverse();
   $('#main').innerHTML = `<div class="head"><h1>${t().earlier}</h1></div>` + (ds.map(d => `<section class="day"><h2>${day(d, { weekday:'long', month:'long', day:'numeric' })}</h2>${st.days[d].map(x => { const s = st.r[x.id]?.s;
-    return `<div class="row" style="--c:var(--${Learn.broad(x.topic)})"><i></i><div><a href="${web(x.url)}" target="_blank" rel="noopener noreferrer">${L(x.title)}</a><small>${esc(subName(x.topic))}, ${esc(x.source)}</small></div><output>${s ? `<span aria-label="${t().stars(s)}">${s} ★</span>` : `<small>${t().notRated}</small>`}</output></div>`; }).join('')}</section>`).join('') || `<div class="empty"><h2>${t().noDays}</h2></div>`);
+    return `<div class="row" style="--c:var(--${Learn.broad(x.topic)})"><i></i><div><a data-out="${esc(x.id)}" href="${web(x.url)}" target="_blank" rel="noopener noreferrer">${L(x.title)}</a><small>${esc(subName(x.topic))}, ${esc(x.source)}</small></div><output>${s ? `<span aria-label="${t().stars(s)}">${s} ★</span>` : `<small>${t().notRated}</small>`}</output></div>`; }).join('')}</section>`).join('') || `<div class="empty"><h2>${t().noDays}</h2></div>`);
 }
 function row(key, name, v, opts) {
-  const p = x => Math.round(x * 100), sc = p(v.score), off = Learn.isOff(st.off, key), d = t().desc(p(v.like), p(v.dislike), v.n);
+  const p = x => Math.round(x * 100), sc = p(v.score), off = Learn.isOff(st.off, key), d = t().desc(p(v.like), p(v.dislike), v.n, v.opens);
   const label = opts.broad ? `<button class="nm" data-open="${key}" aria-expanded="${open.has(key)}"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg><em></em>${name}</button>` : `<span class="nm">${name}</span>`;
-  return `<div class="r ${off ? 'off' : ''}">${label}<output class="${v.n ? '' : 'no'}">${v.n ? (sc > 0 ? '+' : sc < 0 ? '−' : '') + Math.abs(sc) : '–'}</output>
+  return `<div class="r ${off ? 'off' : ''}">${label}<output class="${v.w ? '' : 'no'}">${v.w ? (sc > 0 ? '+' : sc < 0 ? '−' : '') + Math.abs(sc) : '–'}</output>
   <button role="switch" aria-checked="${!off}" data-off="${key}" aria-label="${t().show(name)}"${!opts.broad && st.off[Learn.broad(key)] ? ' disabled' : ''}><span></span></button>
   <div class="fly" role="img" aria-label="${name}: ${d}" title="${d}"><div><i class="d" style="width:${v.dislike * 100}%"></i></div><div><i class="l" style="width:${v.like * 100}%"></i></div></div></div>`;
 }
 function viewProfile() {
-  const lv = Learn.level(st.r), nx = Learn.target(st.r), pos = x => (x - 1) / 9 * 100, by = (a, b) => b.v.score - a.v.score || b.v.n - a.v.n;
+  const lv = Learn.level(st.r), nx = Learn.target(st.r), pos = x => (x - 1) / 9 * 100, by = (a, b) => b.v.score - a.v.score || b.v.w - a.v.w;
   const fmt = x => new Intl.NumberFormat(t().loc, { maximumFractionDigits: 1 }).format(x);
   const list = Object.entries(topics).map(([k, b]) => ({ k, b, v: Learn.forBroad(st.r, k) })).sort(by);
   $('#main').innerHTML = `<div class="head"><h1>${t().profile}</h1></div>
@@ -221,6 +221,13 @@ function draw() { chrome(); if (!feed) return; shownDay = today(); VIEWS[view()]
 
 $('#lang').onclick = () => { st.lang = lang() === 'es' ? 'en' : 'es'; save(); draw(); };
 $('#theme').onclick = () => { st.theme = { '': 'light', light: 'dark', dark: '' }[st.theme]; save(); chrome(); toast(t().themes[st.theme || 'auto']); };
+// Opening a story's link is a sign of interest. It counts once per story, and stays on the device like the rest.
+function opened(e) {
+  const id = e.target.closest('[data-out]')?.dataset.out; if (!id || e.button > 1 || st.r[id]?.o) return;
+  const i = byId[id] || Object.values(st.days).flat().find(x => x.id === id); if (!i) return;
+  st.r[id] = { topic: i.topic, d: i.difficulty, t: Date.now(), ...st.r[id], o: 1 }; save();
+}
+$('#main').addEventListener('click', opened); $('#main').addEventListener('auxclick', opened);
 let toMine = false;
 $('#main').addEventListener('click', e => { if (e.target.closest('[data-me]')) toMine = true; });
 addEventListener('hashchange', () => { dropped = null; draw(); scrollTo(0, 0); if (toMine) { toMine = false; $('#mine')?.scrollIntoView(); } });
@@ -229,7 +236,7 @@ $('#main').addEventListener('click', e => {
   if (D.star || D.felt) {
     const c = b.closest('.card'), i = byId[c.dataset.id], r = { topic: i.topic, d: i.difficulty, ...st.r[i.id], t: Date.now() }, k = D.star ? 's' : 'p', v = +(D.star || D.felt);
     if (r[k] === v) delete r[k]; else r[k] = v;
-    if (r.s || r.p) st.r[i.id] = r; else delete st.r[i.id];
+    if (r.s || r.p || r.o) st.r[i.id] = r; else delete st.r[i.id];
     save(); c.querySelector('.foot').innerHTML = controls(i); c.querySelector(`[data-${D.star ? 'star' : 'felt'}="${v}"]`).focus({ preventScroll: true });
     const n = $('#count'); if (n) n.innerHTML = headline(edition());
     const lv = Learn.level(st.r); for (const m of document.querySelectorAll('.meter b')) m.style.left = (lv - .5) * 10 + '%';
