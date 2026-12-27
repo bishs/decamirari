@@ -1,6 +1,478 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "id": "tightest-early-black-hole-pair",
+   "topic": "space/cosmology",
+   "difficulty": 6,
+   "published": "2026-12-09",
+   "source": "NASA",
+   "original": true,
+   "url": "https://science.nasa.gov/universe/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=1200&h=1200&fit=clip",
+    "credit": "NASA/CXC/SAO/M. Weiss, D. Schwartz et al.; NASA/ESA/STScI; N. Wolk",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Artist's concept of two supermassive black holes close together",
+     "es": "Ilustración de dos agujeros negros supermasivos muy próximos"
+    }
+   },
+   "title": {
+    "en": "Two giant black holes sit 570 light-years apart in the early universe",
+    "es": "Dos agujeros negros gigantes, a 570 años luz en el universo temprano"
+   },
+   "summary": {
+    "en": "MG B2016+112 is seen as it was when the universe was about 2 billion years old. Data from the Chandra X-ray telescope and the Very Large Telescope now show it holds two supermassive black holes about 570 light-years apart, the tightest pair confirmed at that distance. Each has at least 10 million times the Sun's mass, and one is heavily hidden by surrounding material.",
+    "es": "MG B2016+112 se ve como era cuando el universo tenía unos 2,000 millones de años. Datos del telescopio de rayos X Chandra y del Very Large Telescope muestran que alberga dos agujeros negros supermasivos separados por unos 570 años luz, el par más cercano confirmado a esa distancia. Cada uno tiene al menos 10 millones de veces la masa del Sol, y uno está muy oculto."
+   },
+   "deeper": {
+    "en": "No telescope could separate this pair unaided. A galaxy lying in between bends the light on its way to us, splitting and magnifying the image: gravity acting as a lens. Even so close, the two black holes are not yet bound to each other. For that they would have to be well under 100 light-years apart, and the merger could take about 2 billion years. Catching pairs at this in-between stage shows how galaxy collisions fed the growth of early black holes.",
+    "es": "Ningún telescopio podría separar este par sin ayuda. Una galaxia situada en medio desvía la luz en su camino hacia nosotros, y divide y amplía la imagen: la gravedad actúa como lente. Aun tan cerca, los dos agujeros negros todavía no están ligados entre sí. Para eso tendrían que estar a mucho menos de 100 años luz, y la fusión podría tardar unos 2,000 millones de años. Observar pares en esta etapa intermedia muestra cómo los choques de galaxias alimentaron a los primeros agujeros negros."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "hebe-first-stars-webb",
+   "topic": "space/stars",
+   "difficulty": 6,
+   "published": "2026-12-18",
+   "source": "NASA",
+   "original": true,
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg",
+    "credit": "NASA, ESA, CSA, STScI, JADES Collaboration, GA-NIFS; processing: Alyssa Pagan (STScI)",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Webb image of the galaxy GN-z11 and its small companion Hebe",
+     "es": "Imagen de Webb de la galaxia GN-z11 y su pequeña compañera Hebe"
+    }
+   },
+   "title": {
+    "en": "A small galaxy called Hebe appears to hold some of the first stars",
+    "es": "La pequeña galaxia Hebe parece albergar algunas de las primeras estrellas"
+   },
+   "summary": {
+    "en": "Hebe lies beside the massive galaxy GN-z11 and is seen when the universe was about 440 million years old. The Webb telescope found strong helium and hydrogen light there but no trace of oxygen or neon. The best match is Population III stars, the first generation, which formed from nearly pure hydrogen and helium. They may average more than 100 times the Sun's mass.",
+    "es": "Hebe está junto a la galaxia masiva GN-z11 y se ve cuando el universo tenía unos 440 millones de años. El telescopio Webb halló allí luz intensa de helio e hidrógeno, pero ningún rastro de oxígeno ni neón. Lo que mejor encaja son estrellas de Población III, la primera generación, formadas de hidrógeno y helio casi puros. En promedio podrían superar 100 veces la masa del Sol."
+   },
+   "deeper": {
+    "en": "Almost every element heavier than helium was forged inside stars, so the first stars had none to begin with. Their signature is partly an absence: no oxygen, no neon. The other clue is helium light. Stripping electrons from helium takes far more energetic radiation than most stars emit, but very massive, metal-free stars burn hot enough. The team also had to rule out impostors, including Wolf-Rayet stars, a small black hole, and the giant black hole in GN-z11, before preferring this explanation.",
+    "es": "Casi todos los elementos más pesados que el helio se forjaron dentro de estrellas, así que las primeras no tenían ninguno. Su firma es, en parte, una ausencia: ni oxígeno ni neón. La otra pista es la luz del helio. Arrancarle electrones exige una radiación mucho más energética que la de la mayoría de las estrellas, pero las muy masivas y sin metales arden lo bastante calientes. El equipo también tuvo que descartar impostores: estrellas Wolf-Rayet, un agujero negro pequeño y el gigante de GN-z11."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "deep-sea-salp-vitreosalpa",
+   "topic": "life/ocean",
+   "difficulty": 4,
+   "published": "2026-11-24",
+   "source": "MBARI",
+   "original": true,
+   "url": "https://www.mbari.org/news/mbari-technology-reveals-remarkable-new-species-of-deep-sea-salp/",
+   "image": {
+    "url": "https://www.mbari.org/wp-content/uploads/Vitreosalpa_gemini_D1430_02_1920.jpg",
+    "credit": "© 2022 MBARI",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "A transparent, barrel-shaped deep-sea salp",
+     "es": "Una salpa transparente de aguas profundas con forma de barril"
+    }
+   },
+   "title": {
+    "en": "A glassy animal seen for 20 years is the first salp found only in the deep sea",
+    "es": "Hallan la primera salpa que vive solo en aguas profundas"
+   },
+   "summary": {
+    "en": "Vitreosalpa gemini is a see-through, barrel-shaped animal that lives from 280 to 2,200 meters down. Robots had filmed it off California for more than 20 years before it was formally described. Other salps graze on living algae near the surface. This one eats drifting debris and single-celled creatures, swims slowly, and tows chains of up to 20 clones behind it.",
+    "es": "Vitreosalpa gemini es un animal transparente con forma de barril que vive entre 280 y 2,200 metros de profundidad. Los robots lo filmaron frente a California durante más de 20 años antes de que se describiera formalmente. Otras salpas comen algas vivas cerca de la superficie. Esta come restos a la deriva y seres unicelulares, nada despacio y remolca cadenas de hasta 20 clones."
+   },
+   "deeper": {
+    "en": "Salps are closer relatives of ours than of jellyfish: they belong to the tunicates, a sister group of the vertebrates. They alternate between two bodies. A solitary salp buds off a chain of identical clones, and each clone then reproduces sexually, first as a female and later as a male, to make new solitary animals. In this species the clones carry twin embryos, which is rare among salps and explains the name gemini. A thin, watery body and a slow metabolism suit a place where food arrives only as falling scraps.",
+    "es": "Las salpas son parientes más cercanas de nosotros que de las medusas: pertenecen a los tunicados, grupo hermano de los vertebrados. Alternan entre dos cuerpos. Una salpa solitaria produce una cadena de clones idénticos, y cada clon se reproduce sexualmente, primero como hembra y luego como macho, para dar nuevos animales solitarios. En esta especie los clones llevan embriones gemelos, algo raro entre las salpas, y de ahí el nombre gemini. Un cuerpo acuoso y un metabolismo lento convienen donde el alimento solo llega como restos que caen."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "liverwort-red-dye",
+   "topic": "life/plants",
+   "difficulty": 5,
+   "published": "2026-12-22",
+   "source": "Botany One",
+   "original": false,
+   "url": "https://www.botany.one/could-a-tiny-liverwort-transform-the-future-of-textile-dyes/",
+   "image": {
+    "url": "https://storage.ghost.io/c/2e/eb/2eeb2fa9-78ad-4718-9c6b-8b5b05545bf6/content/images/2026/12/compressed-3_2-q95-1796476625856.jpg",
+    "credit": "Alex Abair, iNaturalist",
+    "license": "CC BY 4.0",
+    "alt": {
+     "en": "Green liverwort with small cups on its surface",
+     "es": "Hepática verde con pequeñas copas en su superficie"
+    }
+   },
+   "title": {
+    "en": "A small liverwort was engineered to make red dye without being stressed",
+    "es": "Modifican una pequeña hepática para que produzca tinte rojo sin sufrir estrés"
+   },
+   "summary": {
+    "en": "The liverwort Marchantia polymorpha makes reddish pigments called auronidins mostly when it is stressed, for example by poor nutrition. Researchers turned up a gene that controls the pigment, and some plants then made hundreds of times more than unstressed wild ones. Extracts dyed cotton yarn a stronger pink. The best producers grew more slowly, and how long the color lasts still needs study.",
+    "es": "La hepática Marchantia polymorpha produce pigmentos rojizos llamados auronidinas sobre todo cuando sufre estrés, por ejemplo por falta de nutrientes. Los investigadores aumentaron la actividad de un gen que controla el pigmento, y algunas plantas produjeron cientos de veces más que las silvestres sin estrés. Los extractos tiñeron hilo de algodón de un rosa más intenso. Las más productivas crecieron más lento, y falta estudiar cuánto dura el color."
+   },
+   "deeper": {
+    "en": "A plant has a limited budget: carbon spent on pigment cannot be spent on growth. Wild plants manage this by making auronidins only when the protection is worth the cost. Leaving the gene switched on removes that restraint, and growth suffers. The team therefore tested inducible switches, which stay off until a chemical signal arrives. The plant can grow first and make dye later. Separating a growth phase from a production phase is a common answer to this trade-off wherever living things are used as factories.",
+    "es": "Una planta tiene un presupuesto limitado: el carbono gastado en pigmento no puede gastarse en crecer. Las silvestres lo resuelven produciendo auronidinas solo cuando la protección vale el costo. Dejar el gen siempre encendido quita ese freno, y el crecimiento se resiente. Por eso el equipo probó interruptores inducibles, apagados hasta que llega una señal química. Así la planta crece primero y produce tinte después. Separar una fase de crecimiento de otra de producción es una respuesta común cuando se usan seres vivos como fábricas."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "submarine-landslides-breaching",
+   "topic": "earth/oceans",
+   "difficulty": 7,
+   "published": "2026-11-12",
+   "source": "MBARI",
+   "original": true,
+   "url": "https://www.mbari.org/news/new-research-provides-important-insight-into-submarine-landslides/",
+   "image": {
+    "url": "https://www.mbari.org/wp-content/uploads/ButeInletSubmarineLandslides_01_RebeccaEnglert_1920.jpg",
+    "credit": "Rebecca Englert",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "River delta at the head of Bute Inlet, British Columbia",
+     "es": "Delta fluvial en la cabecera de Bute Inlet, Columbia Británica"
+    }
+   },
+   "title": {
+    "en": "Underwater landslides, seen directly for the first time, can take hours",
+    "es": "Los deslaves submarinos, vistos en directo por primera vez, pueden durar horas"
+   },
+   "summary": {
+    "en": "Sonars set at a river mouth in Bute Inlet, Canada, recorded about 30 underwater landslides in 18 days, with three followed in detail. They are the first direct observations of such slides. Instead of collapsing at once, the slopes failed bit by bit over minutes to hours. Some of the sediment can then race several kilometers down a submarine channel.",
+    "es": "Sonares colocados en la desembocadura de un río en Bute Inlet, Canadá, registraron unos 30 deslaves submarinos en 18 días, tres de ellos en detalle. Son las primeras observaciones directas de este tipo. En vez de colapsar de golpe, las laderas cedieron poco a poco, durante minutos u horas. Parte del sedimento puede luego correr varios kilómetros por un canal submarino."
+   },
+   "deeper": {
+    "en": "The usual suspect is liquefaction: loose grains pack tighter, water pressure between them jumps, and the slope flows like a liquid almost instantly. Here the opposite happened, a process called breaching. Disturbed grains had to move apart to slide past each other, which lowered the water pressure between them. That suction briefly held the slope together. As water seeped back in, the pressure recovered and the face peeled away layer by layer. How a slope fails matters for hazards, because a slow failure and a sudden one move water and sediment very differently.",
+    "es": "El sospechoso habitual es la licuefacción: los granos sueltos se compactan, la presión del agua entre ellos salta y la ladera fluye como líquido casi al instante. Aquí ocurrió lo contrario, un proceso llamado breaching. Los granos tuvieron que separarse para deslizarse, y eso bajó la presión del agua entre ellos. Esa succión sostuvo la ladera por un momento. Al volver a filtrarse el agua, la presión se recuperó y la pared se desprendió capa por capa. El modo de fallar importa para evaluar riesgos: una falla lenta y una súbita mueven el agua y el sedimento de forma muy distinta."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "altermagnetism-manganese-fluoride",
+   "topic": "physics/materials",
+   "difficulty": 8,
+   "published": "2026-11-27",
+   "source": "University of Windsor",
+   "original": false,
+   "url": "https://educationnewscanada.com/article/organization/24233/1231019/Scientists-uncover-hidden-form-of-magnetism.htm",
+   "image": null,
+   "title": {
+    "en": "A textbook antiferromagnet turns out to be an altermagnet",
+    "es": "Un antiferromagneto de libro de texto resulta ser un altermagneto"
+   },
+   "summary": {
+    "en": "Manganese fluoride has long been a classic example of an antiferromagnet, a material whose atomic magnets cancel out. An international team fired polarized neutrons at a crystal of it and found a small signal that flips sign between two kinds of magnetic wave with opposite handedness. That is a mark of altermagnetism, a recently recognized third type of magnetic order.",
+    "es": "El fluoruro de manganeso ha sido un ejemplo clásico de antiferromagneto, un material cuyos imanes atómicos se cancelan. Un equipo internacional disparó neutrones polarizados a un cristal y halló una pequeña señal que cambia de signo entre dos tipos de onda magnética con giro opuesto. Es una marca del altermagnetismo, un tercer tipo de orden magnético reconocido hace poco."
+   },
+   "deeper": {
+    "en": "In both antiferromagnets and altermagnets, neighboring spins point opposite ways and the total is zero. The difference is symmetry. In an ordinary antiferromagnet, shifting or inverting the crystal swaps the two sets of spins. In an altermagnet, only a rotation does, so opposite spins see differently oriented surroundings. Magnetic waves, called magnons, then come in left- and right-handed versions that need not be equivalent in every direction. The splitting of the waves here comes mostly from ordinary dipole forces, so it proves nothing alone. The telling evidence is the handedness, which reverses between the two modes.",
+    "es": "En antiferromagnetos y altermagnetos, los espines vecinos apuntan en sentidos opuestos y el total es cero. La diferencia es la simetría. En un antiferromagneto común, trasladar o invertir el cristal intercambia los dos grupos de espines. En un altermagneto solo lo hace una rotación, así que los espines opuestos ven entornos con distinta orientación. Las ondas magnéticas, o magnones, tienen entonces versiones zurdas y diestras que no equivalen en todas las direcciones. La separación de las ondas aquí viene sobre todo de fuerzas dipolares, y por sí sola no prueba nada. La evidencia clave es el sentido de giro, que se invierte entre los dos modos."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "exotic-four-sphere",
+   "topic": "math/geometry",
+   "difficulty": 9,
+   "published": "2026-12-11",
+   "source": "Quanta Magazine",
+   "original": false,
+   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
+    "credit": "Mark Belan/Quanta Magazine",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Illustration of falling dominoes with mathematical motifs",
+     "es": "Ilustración de fichas de dominó que caen, con motivos matemáticos"
+    }
+   },
+   "title": {
+    "en": "An AI-built proof finds a second kind of smoothness for the 4D sphere",
+    "es": "Una prueba hecha con IA dice que la esfera 4D admite más de una forma suave"
+   },
+   "summary": {
+    "en": "OpenAI announced on December 4 a four-dimensional shape that can be bent into a sphere but never smoothly. That would disprove the smooth Poincaré conjecture in four dimensions, the last open case of its kind. Outside checkers confirmed a computer-verified proof that at least one such shape exists. Mathematicians have only begun to read the longer papers behind the claim.",
+    "es": "OpenAI anunció el 4 de diciembre una figura de cuatro dimensiones que puede deformarse en una esfera, pero nunca de manera suave. Eso refutaría la conjetura suave de Poincaré en cuatro dimensiones, el último caso abierto de su tipo. Verificadores externos confirmaron una prueba revisada por computadora de que existe al menos una figura así. Los matemáticos apenas empiezan a leer los artículos más largos."
+   },
+   "deeper": {
+    "en": "Topology asks whether two shapes match when you may stretch but not tear. Smooth topology is stricter: the matching must also have no creases, so that calculus works the same on both. Michael Freedman proved in 1981 that any four-dimensional shape with the basic form of a sphere is a sphere in the first sense. Whether it must be one in the second sense stayed open. An exotic sphere is a gap between the two: the same space, with an incompatible notion of smoothness. Dimension four is peculiar, with too much room for low-dimensional methods and too little for high-dimensional ones.",
+    "es": "La topología pregunta si dos figuras coinciden cuando se puede estirar, pero no rasgar. La topología suave es más estricta: la correspondencia tampoco puede tener pliegues, para que el cálculo funcione igual en ambas. Michael Freedman probó en 1981 que toda figura de cuatro dimensiones con la forma básica de una esfera es una esfera en el primer sentido. Si debía serlo en el segundo quedó abierto. Una esfera exótica es la brecha entre ambos: el mismo espacio con una noción incompatible de suavidad. La dimensión cuatro es peculiar: demasiado espacio para unos métodos y muy poco para otros."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "ai-finds-cryptography-weakness",
+   "topic": "tech/security",
+   "difficulty": 6,
+   "published": "2026-12-05",
+   "source": "BleepingComputer",
+   "original": false,
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "image": null,
+   "title": {
+    "en": "Two AI labs report mathematical weaknesses in encryption the internet relies on",
+    "es": "Dos laboratorios de IA reportan fallas matemáticas en el cifrado de internet"
+   },
+   "summary": {
+    "en": "Anthropic and OpenAI each say that unreleased AI models found weaknesses in the mathematics of cryptography used to secure the internet. They told the US government but have not named the algorithms or explained the methods. Both say there is no immediate threat and that the newer post-quantum standards are unaffected. Both now plan to switch to those in the first half of 2027.",
+    "es": "Anthropic y OpenAI dicen, cada una por su lado, que modelos de IA aún no publicados hallaron debilidades en las matemáticas de la criptografía que protege internet. Avisaron al gobierno de Estados Unidos, pero no han nombrado los algoritmos ni explicado los métodos. Ambas afirman que no hay amenaza inmediata y que los nuevos estándares poscuánticos no se ven afectados. Planean adoptarlos en la primera mitad de 2027."
+   },
+   "deeper": {
+    "en": "Most security failures are bugs: the lock is sound but was badly installed. These reports concern the lock itself. Public-key cryptography rests on problems that everyone believes are hard, such as undoing certain operations on an elliptic curve, but nobody has proved they are. A new idea can weaken every system that uses them at once. The danger is concentrated in certificate authorities, whose keys vouch for websites: whoever recovered one could impersonate sites at will. Because the details are secret, outsiders cannot yet judge how serious the weaknesses are.",
+    "es": "La mayoría de las fallas de seguridad son errores: la cerradura es buena, pero se instaló mal. Estos informes hablan de la cerradura misma. La criptografía de clave pública se apoya en problemas que todos creen difíciles, como deshacer ciertas operaciones en una curva elíptica, pero nadie ha probado que lo sean. Una idea nueva puede debilitar de golpe todos los sistemas que los usan. El peligro se concentra en las autoridades de certificación, cuyas claves avalan los sitios web: quien recuperara una podría suplantarlos. Como los detalles son secretos, nadie de fuera puede juzgar aún su gravedad."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "third-thumb-brain-map",
+   "topic": "tech/robots",
+   "difficulty": 4,
+   "published": "2026-12-21",
+   "source": "University of Cambridge",
+   "original": true,
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "image": {
+    "url": "https://www.cam.ac.uk/sites/default/files/styles/content-885x432/public/2026-12/THIRD_THUMB_2024_2%20dp.jpg.webp?h=8af6b9d0&itok=hcmq0kmd",
+    "credit": "Dani Clode Design",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "A hand wearing a 3D-printed robotic extra thumb",
+     "es": "Una mano con un pulgar robótico adicional impreso en 3D"
+    }
+   },
+   "title": {
+    "en": "People can feel textures through a robotic extra thumb that has no sensors",
+    "es": "Las personas sienten texturas con un pulgar robótico extra que no tiene sensores"
+   },
+   "summary": {
+    "en": "More than 100 people tried the Third Thumb, a 3D-printed robotic digit worn on the hand and steered by pressing with the toes. Blindfolded beginners could judge how squishy or coarse a material was through it, even though it has no touch sensors. Brain scans showed the thumb joining the brain's map of the hand almost at once.",
+    "es": "Más de 100 personas probaron el Third Thumb, un dedo robótico impreso en 3D que se lleva en la mano y se controla presionando con los dedos de los pies. Con los ojos vendados, principiantes distinguían a través de él lo blando o áspero de un material, aunque no tiene sensores de tacto. Los escáneres mostraron que el pulgar se sumó casi de inmediato al mapa cerebral de la mano."
+   },
+   "deeper": {
+    "en": "The information gets in where the device presses on the skin. Contact at the tip travels through the rigid plastic as pushes and vibrations, and the hand reads them, much as a cane tells its user about the ground. After seven days of practice the brain's response to the thumb grew more like its response to real fingers. A second group that spent the week learning piano separated this from general hand training. The researchers see a tighter link to existing finger signals, not a new region of the brain map.",
+    "es": "La información entra donde el aparato presiona la piel. El contacto en la punta viaja por el plástico rígido como empujes y vibraciones, y la mano los interpreta, como un bastón informa sobre el suelo. Tras siete días de práctica, la respuesta del cerebro al pulgar se pareció más a la de los dedos reales. Un segundo grupo, que pasó la semana aprendiendo piano, permitió separar esto del entrenamiento general de la mano. Los investigadores ven un vínculo más estrecho con las señales de los dedos, no una zona nueva en el mapa cerebral."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pearl-harbor-telegram-recovered",
+   "topic": "history/twentieth",
+   "difficulty": 3,
+   "published": "2026-12-02",
+   "source": "Good Morning America",
+   "original": false,
+   "url": "https://goodmorningamerica.com/news/story/lost-pearl-harbor-telegram-recovered-85-years-after-138610110",
+   "image": {
+    "url": "https://i.abcnewsfe.com/a/477e823e-b9d0-4e75-bbaf-48e15d5153ca/document-02-ht-jt-261202_1796241569166_hpEmbed_1x1.jpg?w=992",
+    "credit": "National Archives",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "The 1941 telegram announcing the attack on Pearl Harbor",
+     "es": "El telegrama de 1941 que anunció el ataque a Pearl Harbor"
+    }
+   },
+   "title": {
+    "en": "The telegram that told Washington of Pearl Harbor turned up at an auction house",
+    "es": "El telegrama que avisó a Washington de Pearl Harbor apareció en una subasta"
+   },
+   "summary": {
+    "en": "An urgent telegram dated December 7, 1941, told the War Department that Japan had begun its air raid on Pearl Harbor. It was missing from the national records until it appeared in an auction advertisement in Maryland in September 2025. The US National Archives recovered it this year and put it on display in Washington from December 3 to January 5.",
+    "es": "Un telegrama urgente del 7 de diciembre de 1941 avisó al Departamento de Guerra que Japón había iniciado su ataque aéreo a Pearl Harbor. Faltaba en los registros nacionales hasta que apareció en el anuncio de una subasta en Maryland, en septiembre de 2025. Los Archivos Nacionales de Estados Unidos lo recuperaron este año y lo exhiben en Washington del 3 de diciembre al 5 de enero."
+   },
+   "deeper": {
+    "en": "Government records remain public property even after decades in private hands, so the Archives keeps a team that watches sales for them. A year earlier it recovered a Navy logbook from Pearl Harbor, now shown beside the telegram. How the telegram left government files has not been made public. For historians, the original sheet matters beyond its words. Its markings and its place in a file show who received the news and in what order, which is the kind of evidence a loose document loses once it is separated from its series.",
+    "es": "Los documentos del gobierno siguen siendo propiedad pública aunque pasen décadas en manos privadas, y por eso los Archivos tienen un equipo que vigila las ventas. Un año antes recuperó una bitácora naval de Pearl Harbor, que ahora se exhibe junto al telegrama. No se ha informado cómo salió el telegrama de los archivos. Para los historiadores, la hoja original importa más allá de sus palabras. Sus marcas y su lugar en un expediente muestran quién recibió la noticia y en qué orden, evidencia que un documento suelto pierde al separarse de su serie."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "urs-graf-mercenary-artist",
+   "topic": "history/earlymodern",
+   "difficulty": 4,
+   "published": "2026-11-11",
+   "source": "The Public Domain Review",
+   "original": true,
+   "url": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+   "image": {
+    "url": "https://pdr-assets.b-cdn.net/essays/soldiers-of-misfortune/10-standard-bearer_for_the_canton_of_bern_2012141-edit.jpg?width=1200&height=765",
+    "credit": "Urs Graf, 1521; National Gallery of Art, via The Public Domain Review",
+    "license": "Public domain (artwork)",
+    "alt": {
+     "en": "White-line woodcut of a standard-bearer for the canton of Bern",
+     "es": "Xilografía de línea blanca de un abanderado del cantón de Berna"
+    }
+   },
+   "title": {
+    "en": "A Swiss goldsmith fought as a mercenary and drew soldiers without flattery",
+    "es": "Un orfebre suizo peleó como mercenario y dibujó soldados sin adularlos"
+   },
+   "summary": {
+    "en": "Urs Graf, born around 1485, was a goldsmith and illustrator who kept leaving Basel to fight for pay, at Marignano in 1515 and Bicocca around 1521 among others. He was jailed repeatedly and fled in 1518 after maiming a man, but the city let him back because it needed someone to cut its coin dies. His drawings show mercenaries as peacocks, gamblers, and fools.",
+    "es": "Urs Graf, nacido hacia 1485, fue orfebre e ilustrador, y dejaba Basilea una y otra vez para pelear por dinero, entre otras en Marignano, en 1515, y Bicocca, hacia 1521. Estuvo preso varias veces y huyó en 1518 tras dejar lisiado a un hombre, pero la ciudad lo aceptó de vuelta porque necesitaba quien tallara sus cuños de moneda. Sus dibujos muestran a los mercenarios como pavos reales, apostadores y necios."
+   },
+   "deeper": {
+    "en": "War art of the time usually served someone: a prince, a city, a heroic ideal such as Dürer's knight. Graf drew from inside the trade, and essayist Miya Tokumitsu finds melancholy under the swagger. One soldier nearly vanishes under his own ostrich plumes; another has gambled away his loot. Graf also made white-line woodcuts, in which the artist carves the drawing itself, so lines print pale on black. An ordinary woodcut does the reverse, cutting away everything except the lines. The technique resembles engraving metal, which was his first craft.",
+    "es": "El arte bélico de la época solía servir a alguien: un príncipe, una ciudad, un ideal heroico como el caballero de Durero. Graf dibujaba desde dentro del oficio, y la ensayista Miya Tokumitsu halla melancolía bajo la fanfarronería. Un soldado casi desaparece bajo sus plumas de avestruz; otro perdió su botín en el juego. Graf también hizo xilografías de línea blanca, en las que se talla el dibujo mismo y las líneas salen claras sobre negro. La xilografía común hace lo contrario: quita todo menos las líneas. La técnica se parece a grabar metal, su primer oficio."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "john-quincy-adams-daguerreotype",
+   "topic": "arts/photo",
+   "difficulty": 2,
+   "published": "2026-12-04",
+   "source": "PetaPixel",
+   "original": false,
+   "url": "https://petapixel.com/2026/12/04/rare-183-year-old-photograph-of-president-john-quincy-adams-discovered/",
+   "image": {
+    "url": "https://petapixel.com/assets/uploads/2026/12/John-Quincy-Adams-Daguerreotype-in-case-Christies-We-the-People-Nov-26-800x541.jpg",
+    "credit": "Courtesy of Mike Robinson's Century Darkroom",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Daguerreotype portrait of John Quincy Adams in an open case",
+     "es": "Retrato en daguerrotipo de John Quincy Adams en un estuche abierto"
+    }
+   },
+   "title": {
+    "en": "An 1843 photograph of John Quincy Adams slipped out of a family trunk",
+    "es": "Una foto de 1843 de John Quincy Adams apareció en un baúl familiar"
+   },
+   "summary": {
+    "en": "A distant cousin of John Quincy Adams was sorting a trunk of keepsakes in March when a small silver plate slid out of a folded paper. It is a portrait of the former president taken by Philip Haas in March 1843. Haas made at least four that year, and only one other is known to survive. It will be auctioned in New York on January 22.",
+    "es": "Un familiar lejano de John Quincy Adams revisaba en marzo un baúl de recuerdos cuando una pequeña placa de plata resbaló de un papel doblado. Es un retrato del expresidente tomado por Philip Haas en marzo de 1843. Haas hizo al menos cuatro ese año, y solo se conoce otro que haya sobrevivido. Se subastará en Nueva York el 22 de enero."
+   },
+   "deeper": {
+    "en": "This is a daguerreotype, made when photography was only a few years old. The image forms directly on a polished, silver-coated plate, with no negative, so each one is unique and cannot be reprinted. That is why losing one matters so much. Adams wrote in his diary that the sitting took half a minute, a long time to hold still, which helps explain the stiff faces in early portraits. Adams was born in 1767, before the United States existed, so the plate links the camera to someone who remembered the Revolution.",
+    "es": "Es un daguerrotipo, hecho cuando la fotografía tenía apenas unos años. La imagen se forma directamente sobre una placa pulida y plateada, sin negativo, así que cada una es única y no puede reimprimirse. Por eso importa tanto perder una. Adams anotó en su diario que la operación tomó medio minuto, mucho tiempo para quedarse quieto, lo que ayuda a explicar los rostros rígidos de los primeros retratos. Adams nació en 1767, antes de que existiera Estados Unidos: la placa une la cámara con alguien que recordaba la Revolución."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "boltzmann-brains-test",
+   "topic": "mind/philosophy",
+   "difficulty": 8,
+   "published": "2026-12-07",
+   "source": "Quanta Magazine",
+   "original": true,
+   "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg",
+    "credit": "Olga Khaletskaya for Quanta Magazine",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Surreal illustration of a brain adrift in space",
+     "es": "Ilustración surrealista de un cerebro a la deriva en el espacio"
+    }
+   },
+   "title": {
+    "en": "Brains born from pure chance are a serious test for theories of the cosmos",
+    "es": "Los cerebros nacidos del azar ponen a prueba las teorías del cosmos"
+   },
+   "summary": {
+    "en": "If the universe lasts forever, random fluctuations should eventually assemble anything, even a lone brain with false memories. In some theories such Boltzmann brains would far outnumber ordinary observers, so you would probably be one. A 2026 paper by Alan Guth and colleagues argues that a theory predicting this should be avoided, because it would make science itself impossible.",
+    "es": "Si el universo dura para siempre, las fluctuaciones al azar deberían acabar formando cualquier cosa, incluso un cerebro solitario con recuerdos falsos. En algunas teorías, esos cerebros de Boltzmann superarían por mucho a los observadores comunes, así que probablemente serías uno. Un artículo de 2026 de Alan Guth y colegas sostiene que hay que evitar una teoría que prediga eso, porque haría imposible la ciencia misma."
+   },
+   "deeper": {
+    "en": "The second law of thermodynamics is statistical, so rare dips in disorder are allowed, and small dips are vastly likelier than large ones. One brain is a far smaller dip than a whole ordered universe. The objection to such theories is not that they are strange. It is that they saw off their own branch: if you are a fluctuation, your memories of the experiments supporting the theory are false, so you have no reason to believe it. Sean Carroll calls this cognitive instability. Others, such as John Norton, answer that the whole question lies outside empirical physics.",
+    "es": "La segunda ley de la termodinámica es estadística: permite bajas raras del desorden, y las pequeñas son muchísimo más probables que las grandes. Un cerebro es una baja mucho menor que un universo ordenado entero. La objeción a esas teorías no es que sean raras, sino que cortan la rama donde se apoyan: si eres una fluctuación, tus recuerdos de los experimentos que las sustentan son falsos, y no tienes razón para creerlas. Sean Carroll lo llama inestabilidad cognitiva. Otros, como John Norton, responden que la cuestión queda fuera de la física empírica."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "amazon-buried-bread",
+   "topic": "health/food",
+   "difficulty": 3,
+   "published": "2026-12-10",
+   "source": "Max Planck Society",
+   "original": true,
+   "url": "https://www.mpg.de/27135976/ancient-bread-technology-identified-in-the-amazon-rainforest?c=2249",
+   "image": {
+    "url": "https://www.mpg.de/27136061/original-1796983095.jpg",
+    "credit": "© Daniel Fernandes",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Loaf of ancient Indigenous bread at the Punaenã site in Brazil",
+     "es": "Pan indígena antiguo en el sitio Punaenã, en Brasil"
+    }
+   },
+   "title": {
+    "en": "Lumps once taken for fungus are Amazonian bread, some 750 years old",
+    "es": "Masas que parecían hongos son panes amazónicos, algunos de 750 años"
+   },
+   "summary": {
+    "en": "Doughy masses found in the Amazon rainforest, some of them once classified as fungus, are Indigenous breads. Radiocarbon dates reach back at least 750 years. Starch grains and fats show they held manioc, sweet potato, yam, and maize, among other plants. People buried the loaves to store and ferment them, then dug them up to eat, sometimes years later.",
+    "es": "Unas masas halladas en la selva amazónica, algunas clasificadas antes como hongos, son panes indígenas. Las fechas de radiocarbono llegan al menos a 750 años atrás. Granos de almidón y grasas muestran que tenían yuca, camote, ñame y maíz, entre otras plantas. La gente enterraba los panes para guardarlos y fermentarlos, y los desenterraba para comerlos, a veces años después."
+   },
+   "deeper": {
+    "en": "Keeping food in a hot, wet forest is hard, since drying is slow and microbes are everywhere. Fermentation turns that problem around by letting chosen microbes win. As a rule they make food acidic, and burial keeps out air, so the organisms that cause rot struggle. The researchers suspect the tubers in the dough helped drive this. One site stands in a Brazil nut grove that people probably managed. Together the finds suggest stored surplus and planned planting in a forest often imagined as a place where people only gathered what they needed that day.",
+    "es": "Conservar comida en una selva caliente y húmeda es difícil: secar es lento y hay microbios por todas partes. La fermentación le da la vuelta al problema al dejar que ganen ciertos microbios. Por lo general acidifican el alimento, y el entierro lo aísla del aire, de modo que los organismos que pudren batallan. Los investigadores sospechan que los tubérculos de la masa ayudaron. Un sitio está en un bosque de castañas que la gente probablemente cuidaba. En conjunto, los hallazgos sugieren reservas y siembra planeada en una selva que suele imaginarse como lugar de simple recolección diaria."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pelvic-nerve-cuff",
+   "topic": "health/treatments",
+   "difficulty": 6,
+   "published": "2026-12-24",
+   "source": "University of Cambridge",
+   "original": true,
+   "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
+   "image": null,
+   "title": {
+    "en": "A soft nerve cuff restored bladder control in rats with spinal injuries",
+    "es": "Un implante en un nervio devolvió el control de la vejiga a ratas"
+   },
+   "summary": {
+    "en": "Researchers wrapped a flexible cuff with 32 tiny electrodes around the pudendal nerve, which links the pelvic organs to the spinal cord. In rats with spinal injuries it sensed when the bladder was full and a simple controller then emptied it. It could also raise bladder or bowel pressure separately. A larger version worked in pigs. It has not been tested in people.",
+    "es": "Los investigadores envolvieron con un brazalete flexible de 32 electrodos diminutos el nervio pudendo, que une los órganos pélvicos con la médula espinal. En ratas con lesión medular detectó cuándo la vejiga estaba llena, y un controlador sencillo la vació. También pudo elevar por separado la presión de la vejiga o del intestino. Una versión más grande funcionó en cerdos. No se ha probado en personas."
+   },
+   "deeper": {
+    "en": "A nerve is a cable of many fibers, and fibers serving different organs run in different parts of it. A single electrode hears them all at once. A ring of 32 can compare what each contact picks up, work out where in the cable a signal runs, and tell whether it is heading toward the brain or away. That makes a closed loop possible: sense, decide, stimulate, all below the injury. The brain is never involved, so no brain surgery is needed. What remains open is whether such a cuff stays safe and reliable for years.",
+    "es": "Un nervio es un cable de muchas fibras, y las que sirven a distintos órganos van por partes distintas. Un solo electrodo las oye todas a la vez. Un anillo de 32 puede comparar lo que capta cada contacto, deducir por dónde del cable va una señal y saber si se dirige al cerebro o viene de él. Eso permite un circuito cerrado: detectar, decidir, estimular, todo por debajo de la lesión. El cerebro no interviene, así que no hace falta cirugía cerebral. Falta saber si el brazalete sigue siendo seguro y confiable durante años."
+   },
+   "added": "2026-12-27"
+  },
+  {
+   "id": "tokamak-longest-plasma",
+   "topic": "making/energy",
+   "difficulty": 5,
+   "published": "2026-12-21",
+   "source": "Singularity Hub",
+   "original": false,
+   "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+   "image": {
+    "url": "https://singularityhub.com/uploads/2026/12/plasma-in-fusion-power-energy-singularity-hh70-tokamak-1.jpeg",
+    "credit": "Energy Singularity",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Heated plasma glowing inside a fusion machine",
+     "es": "Plasma caliente que brilla dentro de una máquina de fusión"
+    }
+   },
+   "title": {
+    "en": "A startup's fusion machine held its plasma for five and a half hours",
+    "es": "La máquina de fusión de una empresa mantuvo su plasma cinco horas y media"
+   },
+   "summary": {
+    "en": "On December 11 the HH70 tokamak in Shanghai kept a plasma going for 19,835 seconds, passing the 18,974 seconds set by Japan's TRIAM-1M in 2003. It is the first time a company's machine has held this record. An earlier run this year reached about 10 million °C, far cooler than a power plant needs, and the results have not been peer reviewed.",
+    "es": "El 11 de diciembre, el tokamak HH70 de Shanghái mantuvo un plasma durante 19,835 segundos y superó los 18,974 del TRIAM-1M de Japón, de 2003. Es la primera vez que la máquina de una empresa tiene este récord. Una prueba anterior de este año llegó a unos 10 millones de °C, mucho menos de lo que necesita una central, y los resultados no han pasado revisión por pares."
+   },
+   "deeper": {
+    "en": "Fusion needs three things at once: heat, density, and enough time holding the heat in. This record is about how long the machine runs, which is a different matter from how well it traps heat. Long runs are still a real test. Particles knocked off the walls build up in the plasma, radiate energy away, and can make it collapse. The magnets must also stay on for hours. HH70's are all high-temperature superconductors, which carry current without resistance and allow stronger fields, so a smaller machine can do the job of a larger one.",
+    "es": "La fusión necesita tres cosas a la vez: calor, densidad y tiempo suficiente reteniendo el calor. Este récord mide cuánto funciona la máquina, algo distinto de qué tan bien atrapa el calor. Aun así, las pruebas largas exigen mucho. Las partículas arrancadas de las paredes se acumulan en el plasma, irradian energía y pueden hacerlo colapsar. Además, los imanes deben seguir encendidos por horas. Los de HH70 son todos superconductores de alta temperatura, que conducen sin resistencia y permiten campos más fuertes, de modo que una máquina pequeña puede hacer el trabajo de una mayor."
+   },
+   "added": "2026-12-27"
+  },
   {
    "id": "disappearing-planet-toi-2535b",
    "topic": "space/exoplanets",
