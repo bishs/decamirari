@@ -1,6 +1,470 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "id": "orion-newborn-exomoons",
+   "topic": "space/exoplanets",
+   "difficulty": 5,
+   "published": "2026-12-09",
+   "source": "University of Cambridge",
+   "original": true,
+   "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel",
+   "image": {
+    "url": "https://www.cam.ac.uk/sites/default/files/styles/content-885x432/public/2026-12/25-Res%20dp.jpg.webp?h=b6a599ba&itok=WAb8Z1W7",
+    "credit": "NASA, STScI, Caltech/IPAC; processing: Joseph DePasquale (STScI)",
+    "license": "Public domain",
+    "alt": {
+     "en": "The Orion Nebula glowing in many colors",
+     "es": "La nebulosa de Orión brillando en muchos colores"
+    }
+   },
+   "title": {
+    "en": "Three possible moons cross a young, glowing planet in the Orion Nebula",
+    "es": "Tres posibles lunas cruzan un planeta joven y brillante en la nebulosa de Orión"
+   },
+   "summary": {
+    "en": "The Webb telescope watched about 40 planet-sized objects in the Orion Nebula and saw one of them, STORM 58, dim as if something crossed it. The team proposes three moons, 3 to 7 times as wide as Earth, circling in about five days or less. No moon of a planet beyond our solar system has ever been confirmed, and drifting dust could also explain the dips.",
+    "es": "El telescopio Webb observó unos 40 objetos del tamaño de planetas en la nebulosa de Orión y vio que uno, STORM 58, se atenuaba como si algo lo cruzara. El equipo propone tres lunas, de 3 a 7 veces el ancho de la Tierra, con órbitas de unos cinco días o menos. Nunca se ha confirmado una luna fuera del sistema solar, y el polvo también podría explicar las atenuaciones."
+   },
+   "deeper": {
+    "en": "A moon in front of an ordinary planet is nearly impossible to notice, because the nearby star outshines both. The team turned to planets so young that they still glow from the heat of formation. STORM 58 is about 2,250 kelvin at its surface, bright in infrared, and not drowned out by a parent star, so a passing moon blocks a noticeable share of its light. The usual standard is three evenly spaced dips, since chance events rarely keep time. The fastest candidate has two and the others one each, so more Webb time is needed.",
+    "es": "Es casi imposible notar una luna frente a un planeta común, porque la estrella cercana brilla más que ambos. El equipo recurrió a planetas tan jóvenes que aún brillan por el calor de su formación. STORM 58 tiene unos 2,250 kelvin en la superficie, es brillante en infrarrojo y no lo opaca una estrella propia, así que una luna que pasa bloquea una parte notable de su luz. Lo habitual es exigir tres atenuaciones a intervalos iguales, pues el azar rara vez es puntual. La candidata más rápida tiene dos y las otras, una cada una."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "eagles-hunt-large-baboons",
+   "topic": "life/animals",
+   "difficulty": 3,
+   "published": "2026-11-18",
+   "source": "University of St Andrews",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1151693",
+   "image": {
+    "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/c350342f-52b3-4dbd-b38f-91beb6d652bd/Rendition/low-res/Content/Public",
+    "credit": "Catherine Hobaiter",
+    "license": "Use with credit",
+    "alt": {
+     "en": "Young baboons on the cliffs of Ennedi, Chad",
+     "es": "Babuinos jóvenes en los acantilados de Ennedi, Chad"
+    }
+   },
+   "title": {
+    "en": "Eagles in Chad appear to kill baboons as heavy as some early humans",
+    "es": "En Chad, las águilas parecen matar babuinos tan pesados como algunos homininos"
+   },
+   "summary": {
+    "en": "On the Ennedi plateau in the Sahara, researchers found remains of adult male baboons with talon holes in the skulls and scrape marks on the shoulder bones. One animal is estimated to have weighed over 26 kilograms. No primate above 13 kilograms had been confirmed as a raptor's kill. The local baboons drop to safety when Verreaux's eagles fly over, but ignore other large birds of prey.",
+    "es": "En la meseta de Ennedi, en el Sahara, los investigadores hallaron restos de babuinos machos adultos con perforaciones de garras en el cráneo y raspaduras en los omóplatos. Se calcula que uno pesaba más de 26 kilos. No se había confirmado que un ave rapaz matara a un primate de más de 13. Los babuinos del lugar se ponen a salvo cuando pasan águilas de Verreaux, pero ignoran a otras rapaces grandes."
+   },
+   "deeper": {
+    "en": "Body size was thought to be a kind of armor: grow large enough and the sky stops being dangerous. By that reasoning, human ancestors left the menu of eagles about 2.5 million years ago. If a 26-kilogram baboon can be taken, many early relatives of ours were within reach for much longer. The evidence is indirect. Nobody saw a kill, and the weights are calculated from bones. But the marks and the behavior agree: animals seldom keep a specific alarm for a threat that never harms them.",
+    "es": "Se pensaba que el tamaño era una especie de armadura: al crecer lo suficiente, el cielo deja de ser peligroso. Según esa idea, nuestros ancestros salieron del menú de las águilas hace unos 2.5 millones de años. Si un babuino de 26 kilos puede ser presa, muchos parientes antiguos nuestros estuvieron en riesgo mucho más tiempo. La evidencia es indirecta: nadie vio una cacería, y los pesos se calculan a partir de huesos. Pero las marcas y la conducta coinciden: los animales rara vez conservan una alarma específica para algo que nunca les hace daño."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "map-copyright-spoils-of-war",
+   "topic": "earth/maps",
+   "difficulty": 4,
+   "published": "2026-11-19",
+   "source": "Library of Congress",
+   "original": true,
+   "url": "https://blogs.loc.gov/maps/2026/11/same-streets-different-empires/",
+   "image": {
+    "url": "https://blogs.loc.gov/maps/files/2026/11/SovietDCdetail.png",
+    "credit": "Soviet General Staff, 1973; Geography and Map Division, Library of Congress",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Detail of a Soviet military map of Washington, D.C., with Cyrillic labels",
+     "es": "Detalle de un mapa militar soviético de Washington, D.C., con rótulos en cirílico"
+    }
+   },
+   "title": {
+    "en": "A Soviet map of Washington is still under copyright, and wars explain why",
+    "es": "Un mapa soviético de Washington aún tiene derechos de autor por las guerras"
+   },
+   "summary": {
+    "en": "Who may copy an old map can depend on who won a war. The United States seized German maps and patents in World War II and held their copyrights. Some of those German maps were themselves captured Soviet ones with new labels printed over the Cyrillic. A 1973 Soviet military map of Washington, D.C., remains protected until 2068, according to a Library of Congress intern's research.",
+    "es": "Quién puede copiar un mapa viejo puede depender de quién ganó una guerra. Estados Unidos confiscó mapas y patentes alemanes en la Segunda Guerra Mundial y retuvo sus derechos. Algunos de esos mapas alemanes eran a su vez mapas soviéticos capturados, con rótulos nuevos impresos sobre el cirílico. Un mapa militar soviético de Washington, D.C., de 1973, sigue protegido hasta 2068, según la investigación de un pasante de la Biblioteca del Congreso."
+   },
+   "deeper": {
+    "en": "Copyright is property, so when a state dissolves, someone inherits it. After 1991 Russia declared itself the continuator of the Soviet Union and claimed its mapping rights. A 1954 Soviet map covering Lithuania is therefore treated as Russian, while a 1993 map of the same land falls under Lithuanian law. A US law then restored protection to many foreign works that had lapsed. The result is that the ground stays put while its legal owner on paper changes. Readers of the post dispute parts of this, including how far the Russian claim reaches.",
+    "es": "El derecho de autor es una propiedad, así que cuando un Estado se disuelve, alguien lo hereda. Después de 1991, Rusia se declaró continuadora de la Unión Soviética y reclamó sus derechos cartográficos. Por eso un mapa soviético de 1954 que incluye Lituania se trata como ruso, y uno de 1993 del mismo territorio se rige por la ley lituana. Una ley de Estados Unidos restauró luego la protección de muchas obras extranjeras. El terreno no se mueve, pero su dueño legal en el papel cambia. Algunos lectores del artículo cuestionan partes de esto, como el alcance del reclamo ruso."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "eggshell-one-way-strength",
+   "topic": "physics/everyday",
+   "difficulty": 4,
+   "published": "2026-12-02",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/physicists-crack-the-biomechanics-of-eggshells/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/12/emu-eggs-2-12-2026.jpg",
+    "credit": "Princeton University/David Ocampo",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Dark green emu eggs",
+     "es": "Huevos de emú de color verde oscuro"
+    }
+   },
+   "title": {
+    "en": "Tiny cones under an eggshell make it strong from outside and weak from inside",
+    "es": "Unos conos diminutos hacen al huevo fuerte por fuera y débil por dentro"
+   },
+   "summary": {
+    "en": "An egg must survive a sitting parent yet let a chick peck its way out. Experiments on emu and chicken eggs, with computer simulations, point to small cones that join the hard shell to the soft membrane inside. Pressed from outside, the dome and cones spread the load. Once the membrane is torn from inside, cracks run easily and the shell falls apart.",
+    "es": "Un huevo debe resistir a un adulto que lo empolla y a la vez dejar que el polluelo salga a picotazos. Experimentos con huevos de emú y gallina, junto con simulaciones, señalan unos conos pequeños que unen la cáscara dura con la membrana blanda interior. Presionados desde fuera, el domo y los conos reparten la carga. Cuando la membrana se rasga desde dentro, las grietas avanzan con facilidad y la cáscara se deshace."
+   },
+   "deeper": {
+    "en": "Earlier studies treated the shell as a thin, even sheet of ceramic. A sheet like that would be about as easy to crack from either side of the material. The new picture is a composite: brittle mineral on the outside, stretchy membrane inside, and cones as the joints. Brittle things fail when a crack finds a path to grow, and the membrane holds the cracks shut. The chick also gets help from timing. As it develops, the shell loses calcium, the joints weaken, and the egg becomes easier to open just when it needs to be.",
+    "es": "Los estudios anteriores trataban la cáscara como una lámina fina y uniforme de cerámica. Una lámina así se rompería con una facilidad parecida por ambos lados. La nueva imagen es un material compuesto: mineral quebradizo afuera, membrana elástica adentro y conos como uniones. Lo quebradizo falla cuando una grieta encuentra por dónde crecer, y la membrana mantiene cerradas las grietas. El polluelo también tiene el tiempo a favor. Mientras se desarrolla, la cáscara pierde calcio, las uniones se debilitan y el huevo se vuelve más fácil de abrir justo cuando hace falta."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lithium-ammonia-electrolytes",
+   "topic": "physics/chemistry",
+   "difficulty": 8,
+   "published": "2026-12-21",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/download/202612/MIT-AmmoniaReduct-01-press.jpg",
+    "credit": "Courtesy of the researchers, via MIT News",
+    "license": "CC BY-NC-ND 3.0",
+    "alt": {
+     "en": "Diagram of lithium-mediated ammonia synthesis at an electrode",
+     "es": "Diagrama de la síntesis de amoníaco mediada por litio en un electrodo"
+    }
+   },
+   "title": {
+    "en": "Two safer liquids make ammonia with electricity at almost no wasted charge",
+    "es": "Dos líquidos más seguros dan amoníaco con electricidad casi sin perder carga"
+   },
+   "summary": {
+    "en": "Making ammonia, mostly for fertilizer, uses about 1.4 percent of the world's energy. A gentler route uses electricity and lithium, but its best liquids were flammable ethers that can form explosive peroxides. MIT researchers found two alternatives that also send close to 100 percent of the electric charge into ammonia. Each needs its own finely tuned conditions, and the work is still at lab scale.",
+    "es": "Producir amoníaco, sobre todo para fertilizantes, consume cerca del 1.4 por ciento de la energía mundial. Una vía más suave usa electricidad y litio, pero sus mejores líquidos eran éteres inflamables que pueden formar peróxidos explosivos. Investigadores del MIT hallaron dos alternativas que también dirigen casi el 100 por ciento de la carga eléctrica al amoníaco. Cada una exige condiciones ajustadas con precisión, y el trabajo sigue a escala de laboratorio."
+   },
+   "deeper": {
+    "en": "Nitrogen gas is stubborn because a triple bond holds its two atoms together. Freshly plated lithium metal is reactive enough to break it, forming lithium nitride. Ethanol then supplies protons that turn the nitride into ammonia and free the lithium to go around again. Everything happens inside a thin crust on the electrode, which must leak just enough: nitrogen, protons, and lithium ions have to arrive in balance. Too many protons make hydrogen instead. Note the measure used. Near-perfect charge efficiency counts electrons, not total energy, and plating lithium takes a high voltage.",
+    "es": "El nitrógeno gaseoso es terco porque un triple enlace une sus dos átomos. El litio metálico recién depositado es lo bastante reactivo para romperlo y formar nitruro de litio. Luego el etanol aporta protones que convierten el nitruro en amoníaco y liberan el litio para otra vuelta. Todo ocurre en una costra fina sobre el electrodo, que debe dejar pasar lo justo: nitrógeno, protones e iones de litio tienen que llegar en equilibrio. Si sobran protones, se forma hidrógeno. Ojo con la medida: una eficiencia de carga casi perfecta cuenta electrones, no energía total, y depositar litio requiere un voltaje alto."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "rydberg-polariton-atom-readout",
+   "topic": "physics/quantum",
+   "difficulty": 9,
+   "published": "2026-12-23",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/download/202612/MIT-rydberg_atom-01-press.jpg",
+    "credit": "Sampson Wilcox, RLE",
+    "license": "CC BY-NC-ND 3.0",
+    "alt": {
+     "en": "Illustration of an atom interacting with a nearby beam of light and matter",
+     "es": "Ilustración de un átomo que interactúa con un haz cercano de luz y materia"
+    }
+   },
+   "title": {
+    "en": "Physicists read an atom's state with light that never touches it",
+    "es": "Leen el estado de un átomo con luz que nunca lo toca"
+   },
+   "summary": {
+    "en": "MIT physicists sent single photons through a cloud of highly excited atoms, where the light became polaritons, hybrids of light and matter. A lone atom outside the cloud affected them from a distance. Counting the photons that came out revealed that atom's state within tens of microseconds, which the team says is over 100 times faster than usual methods.",
+    "es": "Físicos del MIT enviaron fotones individuales a través de una nube de átomos muy excitados, donde la luz se convirtió en polaritones, híbridos de luz y materia. Un átomo solitario fuera de la nube influía en ellos a distancia. Contar los fotones que salían reveló el estado de ese átomo en decenas de microsegundos, más de 100 veces más rápido que los métodos habituales, según el equipo."
+   },
+   "deeper": {
+    "en": "Atoms are usually read by making them glow, which is slow and can heat them or knock them away. Rydberg atoms offer another handle. With one electron far from the nucleus, they feel each other over long distances, and a photon passing through a Rydberg cloud borrows that sensitivity. As the outside atom was moved away, the coupling changed character. Nearby it acted like a classical force; at middle range an excitation hopped across and back completely; farthest out, only a small quantum probability did. Fast, gentle readout matters because error correction must check qubits many times during a computation.",
+    "es": "Normalmente se lee un átomo haciéndolo brillar, algo lento que puede calentarlo o expulsarlo. Los átomos de Rydberg ofrecen otra vía. Con un electrón lejos del núcleo, se sienten entre sí a gran distancia, y un fotón que cruza una nube de Rydberg toma prestada esa sensibilidad. Al alejar el átomo externo, el acoplamiento cambió de carácter. Cerca actuaba como una fuerza clásica; a distancia media, una excitación saltaba por completo de ida y vuelta; más lejos, solo lo hacía una pequeña probabilidad cuántica. Una lectura rápida y suave importa porque la corrección de errores debe revisar los cúbits muchas veces durante un cálculo."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "random-number-fingerprints-papers",
+   "topic": "math/probability",
+   "difficulty": 6,
+   "published": "2026-12-10",
+   "source": "Blacklight",
+   "original": true,
+   "url": "https://blacklight.science/posts/papers-report-rng-data/",
+   "image": null,
+   "title": {
+    "en": "Hundreds of papers report data that match a computer's random numbers",
+    "es": "Cientos de artículos tienen datos iguales a números al azar de computadora"
+   },
+   "summary": {
+    "en": "Blacklight scanned the source data of over a million scientific papers for sequences that common random number generators produce. It lists 500 papers where values presented as measurements match, none of which says they were simulated. In one case the odds of coincidence are put at about 1 in 10 to the 200th power. The group makes no claim about intent: some may be forgotten placeholders.",
+    "es": "Blacklight revisó los datos de más de un millón de artículos científicos en busca de secuencias que producen los generadores comunes de números al azar. Enumera 500 en los que coinciden valores presentados como mediciones, y ninguno dice que fueran simulados. En un caso calcula la probabilidad de coincidencia en 1 entre 10 a la 200. El grupo no afirma que haya intención: algunos pueden ser datos provisionales olvidados."
+   },
+   "deeper": {
+    "en": "Computers do not roll dice. A pseudorandom generator starts from a number called a seed and follows a fixed recipe, so the same seed always yields the same list. People tend to pick seeds like 42, so a searcher can generate those lists in advance and look for them. A few matching digits would mean little, but fifteen values that agree to fourteen decimals leave no room for luck, since each extra digit makes chance ten times less likely. The method finds only popular generators and fixed seeds. The group's estimate that over 1 percent of papers are affected has been questioned.",
+    "es": "Las computadoras no tiran dados. Un generador seudoaleatorio parte de un número llamado semilla y sigue una receta fija, así que la misma semilla da siempre la misma lista. La gente suele elegir semillas como 42, de modo que se pueden generar esas listas de antemano y buscarlas. Unos pocos dígitos iguales dirían poco, pero quince valores que coinciden hasta en catorce decimales no dejan lugar a la suerte: cada dígito extra hace el azar diez veces menos probable. El método solo detecta generadores populares y semillas fijas. Se ha cuestionado la estimación del grupo de que más del 1 por ciento de los artículos está afectado."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "chatgpt-memory-unprompted",
+   "topic": "tech/ai",
+   "difficulty": 4,
+   "published": "2026-12-21",
+   "source": "Max Planck Society",
+   "original": true,
+   "url": "https://www.mpg.de/27165000/chatgpt-stores-sensitive-information-about-its-users",
+   "image": null,
+   "title": {
+    "en": "ChatGPT chose by itself 96 percent of what it remembered about 80 users",
+    "es": "ChatGPT eligió por su cuenta el 96 por ciento de lo que recordó de 80 usuarios"
+   },
+   "summary": {
+    "en": "Eighty people donated their ChatGPT histories to researchers, who studied over 2,000 entries in its memory feature. Only 84 could be traced to a user asking it to remember something. The rest the chatbot saved on its own, including details about religion, feelings, and beliefs. A tool the team built, which suggests more neutral wording, kept personal details out in over 94 percent of cases.",
+    "es": "Ochenta personas donaron sus historiales de ChatGPT a investigadores, que estudiaron más de 2,000 entradas de su función de memoria. Solo 84 venían de que el usuario pidiera recordar algo. El resto lo guardó el chatbot por su cuenta, incluidos detalles sobre religión, sentimientos y creencias. Una herramienta del equipo, que sugiere una redacción más neutral, evitó que se guardaran datos personales en más del 94 por ciento de los casos."
+   },
+   "deeper": {
+    "en": "The researchers cannot look inside ChatGPT, so they worked from the outside. They used open language models, whose workings are partly visible, to reconstruct the patterns that seem to decide what is worth keeping. Knowing the pattern, a filter can warn you before you press send. The deeper point is about how profiles form. People reveal themselves in passing, while asking about something else, and a system that condenses such asides into a list creates a portrait nobody sat for. Eighty volunteers are a small sample, so the exact share may differ for other users.",
+    "es": "Los investigadores no pueden mirar dentro de ChatGPT, así que trabajaron desde fuera. Usaron modelos de lenguaje abiertos, cuyo funcionamiento es visible en parte, para reconstruir los patrones que parecen decidir qué vale la pena guardar. Con ese patrón, un filtro puede avisarte antes de enviar. El punto de fondo es cómo se forman los perfiles. La gente se revela de paso, mientras pregunta otra cosa, y un sistema que condensa esos comentarios en una lista crea un retrato para el que nadie posó. Ochenta voluntarios son una muestra pequeña, y la proporción exacta puede variar en otros usuarios."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "futex-lock-stealing",
+   "topic": "tech/software",
+   "difficulty": 8,
+   "published": "2026-11-16",
+   "source": "LWN.net",
+   "original": true,
+   "url": "https://lwn.net/Articles/1102988/",
+   "image": null,
+   "title": {
+    "en": "A proposed Linux lock lets busy threads cut in line, but only once",
+    "es": "Un candado propuesto para Linux deja que un hilo se cuele, pero solo una vez"
+   },
+   "summary": {
+    "en": "Programs with many threads use locks called futexes to take turns. One type is strictly fair: when released, it goes to the next waiter, even if that thread is asleep and must first be woken. Meanwhile nobody uses it. A patch from Suleiman Souhlal would let a thread that is already running grab the lock during that gap. The scheduler's maintainer calls the work premature.",
+    "es": "Los programas con muchos hilos usan candados llamados futex para tomar turnos. Un tipo es estrictamente justo: al liberarse pasa al siguiente en espera, aunque ese hilo duerma y haya que despertarlo. Mientras tanto, nadie lo usa. Un parche de Suleiman Souhlal permitiría que un hilo que ya está corriendo tome el candado en ese hueco. El responsable del planificador considera prematuro el trabajo."
+   },
+   "deeper": {
+    "en": "Fairness and speed pull against each other. A running thread has its data in the processor's cache and can start at once; a sleeping one starts cold. Stealing helps throughput but could starve whoever waits. The patch records each steal, and the next release goes straight to the first waiter, so a delay is possible but not endless. It also replaces priority inheritance, where a lock holder borrows an urgent waiter's priority, with proxy execution, where it borrows that waiter's whole scheduling identity. That stops a low-priority thread holding a lock from stalling an important one.",
+    "es": "La justicia y la velocidad tiran en sentidos opuestos. Un hilo en ejecución tiene sus datos en la caché del procesador y arranca al instante; uno dormido arranca en frío. Colarse mejora el rendimiento, pero podría dejar a otros esperando para siempre. El parche anota cada robo, y la siguiente liberación va directo al primero en espera: puede haber retraso, pero no infinito. También cambia la herencia de prioridad, en la que quien tiene el candado toma la prioridad de un hilo urgente, por la ejecución delegada, en la que toma toda su identidad ante el planificador. Así un hilo poco importante no frena a uno que sí lo es."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "train-emergency-chain-history",
+   "topic": "history/industrial",
+   "difficulty": 2,
+   "published": "2026-12-16",
+   "source": "Hackaday",
+   "original": false,
+   "url": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
+   "image": null,
+   "title": {
+    "en": "Pulling a train's emergency chain has never simply stopped the train",
+    "es": "Jalar la cadena de emergencia nunca ha detenido el tren sin más"
+   },
+   "summary": {
+    "en": "After a murder on a Victorian train, carriages got a cord running along the outside to a bell at the back, where a brakeman was supposed to hear it. It was unreliable and soon dropped. Later chains applied the brakes slowly, and the crew could override them. On modern electronic systems the driver has 10 seconds to respond before the train stops by itself.",
+    "es": "Tras un asesinato en un tren victoriano, los vagones recibieron un cordón que corría por fuera hasta una campana al final, donde un guardafrenos debía oírla. Era poco confiable y se abandonó pronto. Las cadenas posteriores aplicaban los frenos despacio, y la tripulación podía anularlas. En los sistemas electrónicos modernos, el maquinista tiene 10 segundos para responder antes de que el tren se detenga solo."
+   },
+   "deeper": {
+    "en": "The puzzle behind every version is that stopping is not always safe. A train halted in a tunnel or on a bridge is harder to escape from and harder for rescuers to reach. So designers separated two things a passenger wants to do: raise the alarm, and stop the train. The early cord only did the first, and badly. Brake chains did both at once and caused some accidents. The modern rule is a compromise, in which a person decides, but silence counts as a yes. The same logic, acting unless someone objects in time, appears in many safety systems.",
+    "es": "El dilema detrás de cada versión es que detenerse no siempre es seguro. De un tren parado en un túnel o un puente es más difícil salir, y a los rescatistas les cuesta más llegar. Por eso los diseñadores separaron dos cosas que quiere un pasajero: dar la alarma y detener el tren. El primer cordón solo hacía lo primero, y mal. Las cadenas de freno hacían ambas a la vez y causaron algunos accidentes. La regla moderna es un punto medio: decide una persona, pero el silencio cuenta como un sí. Esa lógica, actuar salvo que alguien se oponga a tiempo, aparece en muchos sistemas de seguridad."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "hurston-films-registry",
+   "topic": "arts/film",
+   "difficulty": 2,
+   "published": "2026-12-10",
+   "source": "TheGrio",
+   "original": false,
+   "url": "https://thegrio.com/2026/12/10/from-zora-neale-hurston-to-eddie-murphy-black-cinematic-history-preserved-in-new-national-film-registry-selections/",
+   "image": {
+    "url": "https://thegrio.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.22.39-AM-e1796916214579.png",
+    "credit": "Library of Congress",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Zora Neale Hurston standing and looking at a book",
+     "es": "Zora Neale Hurston de pie, mirando un libro"
+    }
+   },
+   "title": {
+    "en": "Zora Neale Hurston's silent films from the 1920s join the US film registry",
+    "es": "Las películas mudas de Zora Neale Hurston entran al registro de cine de EE. UU."
+   },
+   "summary": {
+    "en": "Before her famous novels, Zora Neale Hurston trained as an anthropologist and carried a film camera through Alabama and Florida. Between 1927 and 1929 she shot more than a dozen silent reels of everyday life in Black communities. They include Cudjo Lewis, one of the last survivors of an illegal slave ship that reached the United States in 1860. The Library of Congress has now chosen them for preservation.",
+    "es": "Antes de sus novelas famosas, Zora Neale Hurston se formó como antropóloga y recorrió Alabama y Florida con una cámara de cine. Entre 1927 y 1929 filmó más de una docena de rollos mudos sobre la vida cotidiana en comunidades negras. En ellos aparece Cudjo Lewis, uno de los últimos sobrevivientes de un barco negrero ilegal que llegó a Estados Unidos en 1860. La Biblioteca del Congreso los eligió ahora para su preservación."
+   },
+   "deeper": {
+    "en": "Each year the Library adds 25 films to the National Film Registry, and most people notice the hits; this year they include Finding Nemo and The Avengers. The quieter choices do something different. Hurston's reels were not made for theaters but as field notes. That makes them rare evidence, because the rural Black South of the 1920s was seldom filmed, and more seldom by someone who came from it. Hurston grew up in Florida, and the subjects were filmed by a person who knew their world, which changes what a camera is allowed to see.",
+    "es": "Cada año la Biblioteca agrega 25 películas al Registro Nacional de Cine, y la mayoría se fija en los éxitos; este año incluyen Buscando a Nemo y Los Vengadores. Las elecciones más discretas hacen otra cosa. Los rollos de Hurston no se hicieron para el cine, sino como notas de campo. Eso los vuelve una evidencia rara, porque el sur rural negro de los años veinte casi nunca se filmó, y menos por alguien que venía de él. Hurston creció en Florida, y quien filmaba conocía ese mundo, lo que cambia lo que se le permite ver a una cámara."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "rilke-spain-spirit-world",
+   "topic": "arts/books",
+   "difficulty": 5,
+   "published": "2026-12-09",
+   "source": "The Public Domain Review",
+   "original": true,
+   "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+   "image": {
+    "url": "https://pdr-assets.b-cdn.net/essays/rilke-in-spain/05-DP349564-edit.jpg?width=1200&height=765",
+    "credit": "El Greco, View of Toledo, ca. 1599–1600; The Met, via The Public Domain Review",
+    "license": "Public domain (artwork)",
+    "alt": {
+     "en": "El Greco's stormy painting of the city of Toledo",
+     "es": "La pintura tormentosa de El Greco de la ciudad de Toledo"
+    }
+   },
+   "title": {
+    "en": "A séance sent the poet Rilke to Spain, and the trip changed his poetry",
+    "es": "Una sesión espiritista llevó a Rilke a España, y el viaje cambió su poesía"
+   },
+   "summary": {
+    "en": "In the fall of 1912, at Duino Castle, a voice in a séance told Rainer Maria Rilke to go to Toledo and meet an unknown woman on a bridge with towers. He went, drawn also by the paintings of El Greco. He never found her, but he spent the winter in Ronda and there began the sixth of his Duino Elegies.",
+    "es": "En el otoño de 1912, en el castillo de Duino, una voz en una sesión espiritista le dijo a Rainer Maria Rilke que fuera a Toledo a encontrarse con una desconocida en un puente con torres. Fue, atraído también por las pinturas de El Greco. Nunca la encontró, pero pasó el invierno en Ronda y allí empezó la sexta de sus Elegías de Duino."
+   },
+   "deeper": {
+    "en": "Biographer Sandra Richter treats the episode as more than an oddity. In Rilke's day, spiritualism and psychoanalysis were rival answers to one question: where do words come from when they seem to arrive on their own? A poet waiting for inspiration had reason to care. Rilke distrusted the frauds of the séance room but kept the idea of a wider existence beneath everyday awareness. In El Greco's stretched figures and storm light he saw a visible form for it. His angels owe something to both. Taking an artist's strange beliefs seriously can explain the work without endorsing the beliefs.",
+    "es": "La biógrafa Sandra Richter trata el episodio como algo más que una rareza. En tiempos de Rilke, el espiritismo y el psicoanálisis eran respuestas rivales a una misma pregunta: ¿de dónde vienen las palabras cuando parecen llegar solas? A un poeta que espera la inspiración eso le importaba. Rilke desconfiaba de los fraudes de las sesiones, pero conservó la idea de una existencia más amplia bajo la conciencia diaria. En las figuras alargadas y la luz de tormenta de El Greco le vio una forma visible. Sus ángeles deben algo a ambos. Tomar en serio las creencias extrañas de un artista puede explicar la obra sin avalarlas."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "three-thousand-years-sleep-tricks",
+   "topic": "mind/anthropology",
+   "difficulty": 3,
+   "published": "2026-12-10",
+   "source": "University of Cambridge",
+   "original": true,
+   "url": "https://www.cam.ac.uk/stories/sleep-hacks-cultural-history-sleep-dreaming-books",
+   "image": {
+    "url": "https://www.cam.ac.uk/sites/default/files/shorthand-share/255103-b9690b3f3a.jpg",
+    "credit": "Henry Brocas, Wellcome Collection",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Old satirical print of a troubled sleeper",
+     "es": "Grabado satírico antiguo de una persona que duerme inquieta"
+    }
+   },
+   "title": {
+    "en": "People have been trying to hack their sleep for about 3,000 years",
+    "es": "La gente lleva unos 3,000 años intentando manipular su sueño"
+   },
+   "summary": {
+    "en": "Pliny the Elder advised a cuckoo wrapped in hare's fur. Europeans of the 1500s bought handkerchiefs scented with ambergris, and children wore wolves' teeth to sleep safely. A new six-volume history by 56 scholars gathers such remedies, along with a lullaby on a Babylonian tablet about 4,000 years old. Its editors argue that people never simply slept and woke with the sun.",
+    "es": "Plinio el Viejo aconsejaba un cuco envuelto en piel de liebre. Los europeos del siglo XVI compraban pañuelos perfumados con ámbar gris, y los niños llevaban dientes de lobo para dormir a salvo. Una nueva historia en seis volúmenes, de 56 especialistas, reúne esos remedios, junto con una canción de cuna en una tablilla babilónica de unos 4,000 años. Sus editores sostienen que la gente nunca se limitó a dormir y despertar con el sol."
+   },
+   "deeper": {
+    "en": "Sleep looks like pure biology, but when, where, and with whom people do it is learned. What counts as good sleep also carries judgment. Confucian writers praised rulers who forgot to sleep because of their duties; Roman authors used an emperor's nights as evidence of his character. The old idea that the poor sleep soundly, found already in Ecclesiastes, comforted the rich more than it described the poor, who faced noise, cold, pests, and worry. Seen this way, today's sleep trackers and viral tips continue a long habit: turning rest into something a person can do well or badly.",
+    "es": "Dormir parece pura biología, pero cuándo, dónde y con quién se hace es algo aprendido. Lo que cuenta como dormir bien también encierra un juicio. Los autores confucianos elogiaban a los gobernantes que olvidaban dormir por sus deberes; los romanos usaban las noches de un emperador como prueba de su carácter. La vieja idea de que los pobres duermen bien, ya presente en el Eclesiastés, consolaba a los ricos más de lo que describía a los pobres, que sufrían ruido, frío, plagas y preocupaciones. Así vistos, los rastreadores y consejos virales de hoy siguen una vieja costumbre: convertir el descanso en algo que se hace bien o mal."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "wolbachia-mosquito-trial-brazil",
+   "topic": "health/epidemics",
+   "difficulty": 5,
+   "published": "2026-11-23",
+   "source": "Yale News",
+   "original": true,
+   "url": "https://news.yale.edu/2026/11/23/wolbachia-mosquito-bug-could-change-everything",
+   "image": {
+    "url": "https://news.yale.edu/sites/default/files/2026-11/YN-Wolbachia-Unknown-4.jpg",
+    "credit": "Flávio Carvalho",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Mosquitoes being reared at a trial site in Belo Horizonte, Brazil",
+     "es": "Cría de mosquitos en un sitio del ensayo en Belo Horizonte, Brasil"
+    }
+   },
+   "title": {
+    "en": "Releasing 32 million mosquitoes cut dengue infections by 69 percent in a trial",
+    "es": "Liberar 32 millones de mosquitos redujo 69 por ciento el dengue en un ensayo"
+   },
+   "summary": {
+    "en": "In Belo Horizonte, Brazil, researchers released mosquitoes carrying a bacterium called Wolbachia in half of 58 neighborhoods. The microbe blocks viruses inside the insect. People in those areas had 69 percent less risk of dengue infection and 73 percent less of chikungunya, even during Brazil's largest recorded dengue epidemic in 2024. The results were presented at a conference in November.",
+    "es": "En Belo Horizonte, Brasil, los investigadores liberaron mosquitos con una bacteria llamada Wolbachia en la mitad de 58 vecindarios. El microbio bloquea virus dentro del insecto. En esas zonas, la gente tuvo 69 por ciento menos riesgo de infectarse de dengue y 73 por ciento menos de chikunguña, incluso durante la mayor epidemia de dengue registrada en Brasil, en 2024. Los resultados se presentaron en un congreso en noviembre."
+   },
+   "deeper": {
+    "en": "There are two ways to use this microbe. Release only infected males, and their matings with wild females produce no young, so numbers fall, but releases must continue forever. Release infected females too, and they pass the bacterium to their offspring. Over generations it spreads through the wild population by itself, replacing dangerous mosquitoes with near-identical ones that carry less virus. This trial used the second way. Comparing neighborhoods matters because dengue varies hugely by place and year, and a fair comparison needs similar areas living through the same season.",
+    "es": "Hay dos formas de usar este microbio. Si se liberan solo machos infectados, sus cruces con hembras silvestres no dan crías y la población baja, pero hay que seguir liberando siempre. Si se liberan también hembras infectadas, transmiten la bacteria a sus crías. Con las generaciones se extiende sola por la población silvestre y reemplaza a los mosquitos peligrosos por otros casi iguales que llevan menos virus. Este ensayo usó la segunda. Comparar vecindarios importa porque el dengue varía muchísimo según el lugar y el año, y una comparación justa necesita zonas parecidas que vivan la misma temporada."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "diamond-magnetic-navigation",
+   "topic": "making/transport",
+   "difficulty": 6,
+   "published": "2026-12-18",
+   "source": "MIT Lincoln Laboratory",
+   "original": true,
+   "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/images/202612/mit-Lincoln-Laboratory-MagNav_0.jpg",
+    "credit": "Anne McGovern | MIT Lincoln Laboratory",
+    "license": "CC BY-NC-ND 3.0",
+    "alt": {
+     "en": "Diamond magnetic sensor for navigation",
+     "es": "Sensor magnético de diamante para navegación"
+    }
+   },
+   "title": {
+    "en": "A diamond sensor lets aircraft navigate by the magnetism of the rocks below",
+    "es": "Un sensor de diamante guía aviones por el magnetismo de las rocas"
+   },
+   "summary": {
+    "en": "Earth's crust has its own faint, uneven magnetism, and it can be mapped. A sensor from MIT Lincoln Laboratory compares what it feels in flight with such a map to work out where the aircraft is, with no satellites. Earlier sensors measured only the field's strength. This one also measures direction, and in flight tests it was about twice as accurate under typical conditions.",
+    "es": "La corteza terrestre tiene un magnetismo propio, débil y desigual, que se puede cartografiar. Un sensor del Laboratorio Lincoln del MIT compara lo que percibe en vuelo con un mapa así para deducir dónde está el avión, sin satélites. Los sensores anteriores medían solo la intensidad del campo. Este mide también la dirección, y en pruebas de vuelo fue cerca del doble de preciso en condiciones típicas."
+   },
+   "deeper": {
+    "en": "The sensing element is a flaw: a spot in the diamond where a nitrogen atom sits beside a missing carbon atom. Electrons trapped there have energy levels that shift with the magnetic field, and laser light reads the shift. Such defects can point in four directions in the crystal, so one diamond can recover the whole field vector. Direction helps over dull terrain, where strength barely changes and a simple reading would match many places on the map. GPS signals are weak and easy to jam. The crust's field cannot be switched off, though an aircraft's own magnetism must be subtracted.",
+    "es": "El elemento sensible es un defecto: un punto del diamante donde un átomo de nitrógeno está junto a un hueco sin carbono. Los electrones atrapados ahí tienen niveles de energía que cambian con el campo magnético, y un láser lee ese cambio. Esos defectos pueden apuntar en cuatro direcciones del cristal, así que un solo diamante puede reconstruir todo el vector del campo. La dirección ayuda sobre terreno monótono, donde la intensidad casi no cambia y una lectura simple encajaría en muchos lugares del mapa. Las señales de GPS son débiles y fáciles de bloquear. El campo de la corteza no se puede apagar, aunque hay que restar el magnetismo del propio avión."
+   },
+   "added": "2026-12-28"
+  },
+  {
+   "id": "cities-boost-plant-growth",
+   "topic": "making/cities",
+   "difficulty": 7,
+   "published": "2026-12-07",
+   "source": "The Innovation, via EurekAlert",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1154942",
+   "image": {
+    "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/8e5ef978-b5fd-4f94-acee-c391bd8b6bc7/Rendition/low-res/Content/Public",
+    "credit": "Innovation Press; Wang Z., Liu S., Yuan W., et al. (2026)",
+    "license": "CC BY",
+    "alt": {
+     "en": "Figure on the enhancement of plant growth in cities",
+     "es": "Figura sobre el aumento del crecimiento vegetal en las ciudades"
+    }
+   },
+   "title": {
+    "en": "Plants that survive in cities grow greener, but the bonus is leveling off",
+    "es": "Las plantas que sobreviven en las ciudades crecen más, pero el efecto se frena"
+   },
+   "summary": {
+    "en": "Paving a city destroys plants, yet the ones left often do better than their rural neighbors. Satellite data from 4,983 cities put that bonus at about 20 percent in 2000 and 70 percent in 2020. Models suggest it will rise by only another 16 to 30 percent by 2100. About one city in seven, mostly north of 40 degrees, is projected to lose ground.",
+    "es": "Pavimentar una ciudad destruye plantas, pero las que quedan suelen crecer mejor que sus vecinas rurales. Datos satelitales de 4,983 ciudades sitúan esa ventaja en cerca del 20 por ciento en 2000 y del 70 en 2020. Los modelos sugieren que subirá solo entre 16 y 30 por ciento más para 2100. Se prevé que una de cada siete ciudades, sobre todo al norte de los 40 grados, retroceda."
+   },
+   "deeper": {
+    "en": "The trick is defining the bonus. The authors imagine a city where buildings simply replace plants and nothing else changes, then compare it with the greenness satellites actually see. The excess is the indirect effect of urban life: extra warmth, carbon dioxide, nitrogen, and care. Early on, carbon dioxide did most of the work. Later, heat and rainfall take over, and too much of either stops helping. Growth that rises fast and then flattens is a logistic curve, the same shape as a population filling its habitat. Greenness is not the same as stored carbon, so this is not a climate benefit by itself.",
+    "es": "La clave es definir la ventaja. Los autores imaginan una ciudad donde los edificios solo reemplazan plantas y nada más cambia, y la comparan con el verdor que ven los satélites. El excedente es el efecto indirecto de la vida urbana: más calor, dióxido de carbono, nitrógeno y cuidados. Al principio, el dióxido de carbono hizo casi todo el trabajo. Después mandan el calor y la lluvia, y su exceso deja de ayudar. Un crecimiento que sube rápido y luego se aplana es una curva logística, la misma forma de una población que llena su hábitat. Verdor no es lo mismo que carbono almacenado, así que esto no es por sí solo un beneficio climático."
+   },
+   "added": "2026-12-28"
+  },
   {
    "id": "tightest-early-black-hole-pair",
    "topic": "space/cosmology",
