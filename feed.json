@@ -1,6 +1,494 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "id": "welopoai-triple-star",
+   "topic": "space/stars",
+   "difficulty": 5,
+   "published": "2026-11-19",
+   "source": "Université de Montréal",
+   "original": true,
+   "url": "https://www.newswise.com/articles/astronomers-discover-remarkable-triple-star-system-just-28-light-years-from-earth",
+   "image": {
+    "url": "https://media.newswise.com/pio/articles/858850/6afe17d9e2501_IM4K-UdeM-System_Welopoai_858850.jpg",
+    "credit": "Benoit Gougeon, Université de Montréal",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Illustration of a red dwarf star with two white dwarfs, not to scale",
+     "es": "Ilustración de una enana roja con dos enanas blancas, sin escala"
+    }
+   },
+   "title": {
+    "en": "A red dwarf 28 light-years away survived a star that should have swallowed it",
+    "es": "Una enana roja a 28 años luz sobrevivió a una estrella que debió tragarla"
+   },
+   "summary": {
+    "en": "A nearby red dwarf was swinging back and forth by almost 16 kilometers per second, a thousand times more than expected. The cause is a hidden white dwarf in a close orbit, the burned-out core of a star that once outweighed the Sun by 40 percent. A second white dwarf circles much farther out. The astronomers named the trio Welopōʻai.",
+    "es": "Una enana roja cercana se mecía casi 16 kilómetros por segundo, mil veces más de lo esperado. La causa es una enana blanca oculta en una órbita cercana, el núcleo apagado de una estrella que llegó a tener 40 por ciento más masa que el Sol. Una segunda enana blanca gira mucho más lejos. Los astrónomos llamaron Welopōʻai al trío."
+   },
+   "deeper": {
+    "en": "You can weigh something you cannot see by what it does to its neighbor. As the red dwarf moves toward and away from us, its light shifts slightly in color, and the size of the swing sets the unseen partner's mass, now known to better than 1 percent. The puzzle is the past. Before it shrank, the partner would have swelled to hundreds of times its width, which usually drags a close companion into a spiral and a merger. This one is still in a wide, stable orbit. The third star's gravity may be part of the answer, and the team will look there next.",
+    "es": "Se puede pesar algo invisible por lo que le hace a su vecino. Cuando la enana roja se acerca y se aleja, su luz cambia un poco de color, y la amplitud del vaivén fija la masa de la compañera, conocida ya con un error menor al 1 por ciento. El enigma es el pasado. Antes de encogerse, la compañera se habría hinchado cientos de veces, lo que suele arrastrar a una estrella cercana hasta fusionarla. Esta sigue en una órbita amplia y estable. La gravedad de la tercera estrella quizá sea parte de la respuesta, y el equipo la estudiará ahora."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "terra-satellite-retires",
+   "topic": "space/missions",
+   "difficulty": 2,
+   "published": "2026-11-17",
+   "source": "NASA",
+   "original": true,
+   "url": "https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/",
+   "image": {
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/blogs/2026/KSC-99pp1412~orig.jpg?w=2048&h=1783&fit=clip",
+    "credit": "NASA",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Workers preparing the Terra satellite for launch in 1999",
+     "es": "Trabajadores preparan el satélite Terra para su lanzamiento en 1999"
+    }
+   },
+   "title": {
+    "en": "A satellite built to last six years watched Earth for almost 27",
+    "es": "Un satélite hecho para durar seis años observó la Tierra por casi 27"
+   },
+   "summary": {
+    "en": "NASA's Terra stopped collecting data on December 1. Launched in December 1999 with five instruments, it recorded wildfires, dust, smoke, ice, and the changing use of land for more than four times its planned life. Its parts are aging and its orbit is drifting. Engineers will use the last fuel to lower it, then switch everything off in January. The records stay free for anyone to use.",
+    "es": "El satélite Terra de la NASA dejó de recoger datos el 1 de diciembre. Lanzado en diciembre de 1999 con cinco instrumentos, registró incendios, polvo, humo, hielo y cambios en el uso del suelo por más de cuatro veces su vida prevista. Sus piezas envejecen y su órbita se desvía. Los ingenieros usarán el último combustible para bajarlo y lo apagarán en enero. Sus registros seguirán siendo gratuitos para todos."
+   },
+   "deeper": {
+    "en": "One long record is worth more than several short ones. To see a slow change, such as ice shrinking year by year, you need the same instrument looking in the same way, or you cannot tell whether the planet changed or the camera did. That is also why a drifting orbit matters. Terra crossed each place at about the same local time, so shadows and temperatures could be compared fairly. Once the crossing time slides, a cooler reading may only mean an earlier hour. Lowering the orbit is good manners: it helps the craft fall back sooner and clears a busy region of space.",
+    "es": "Un registro largo vale más que varios cortos. Para ver un cambio lento, como el hielo que mengua año tras año, hace falta el mismo instrumento mirando de la misma manera; si no, no se sabe si cambió el planeta o la cámara. Por eso también importa que la órbita se desvíe. Terra pasaba por cada lugar casi a la misma hora local, y así se podían comparar sombras y temperaturas. Si la hora se corre, una lectura más fría quizá solo indique que es más temprano. Bajar la órbita es buena educación: ayuda a que caiga antes y despeja una zona concurrida."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "bacteria-plastic-to-vitamins",
+   "topic": "life/microbes",
+   "difficulty": 5,
+   "published": "2026-12-24",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/images/202612/MIT-Plastics-Vitamins-01-press.jpg",
+    "credit": "MIT News; Getty Images",
+    "license": "CC BY-NC-ND 3.0",
+    "alt": {
+     "en": "Illustration combining plastic waste and vitamins",
+     "es": "Ilustración que combina residuos plásticos y vitaminas"
+    }
+   },
+   "title": {
+    "en": "Engineered bacteria turned broken-down plastic into vitamins and beef protein",
+    "es": "Bacterias modificadas convirtieron plástico degradado en vitaminas y proteína"
+   },
+   "summary": {
+    "en": "MIT engineers used strong acid to break common plastics into short carbon chains, then fed those to a soil bacterium. With added genes, the microbe made vitamin B2, beta-carotene, and cow proteins such as casein. The team even pressed the bacteria into bars with oats and sugar. Nobody should eat them yet: the microbe is not approved as food, and dyes and metals must be removed.",
+    "es": "Ingenieros del MIT usaron ácido fuerte para romper plásticos comunes en cadenas cortas de carbono y con ellas alimentaron a una bacteria. Con genes añadidos, el microbio produjo vitamina B2, betacaroteno y proteínas de vaca como la caseína. El equipo incluso hizo barras con las bacterias, avena y azúcar. Aún no son para comer: el microbio no está aprobado como alimento, y hay que eliminar tintes y metales."
+   },
+   "deeper": {
+    "en": "Plastic is rich in carbon and energy, but its chains are too long and too tightly packed for most microbes to bite. So the work is split. Chemistry does the rough cutting, and biology does the fine assembly. The bacterium, Acinetobacter baylyi, already eats chains with six carbons; the engineers taught it to take five and seven as well. The pieces enter the citric acid cycle, the hub where nearly all cells trade carbon, and from there can become almost anything. The cost sits in the first step, so the authors think products worth more than food may make better economic sense.",
+    "es": "El plástico es rico en carbono y energía, pero sus cadenas son demasiado largas y apretadas para casi todos los microbios. Por eso el trabajo se reparte: la química hace el corte grueso y la biología, el ensamblaje fino. La bacteria Acinetobacter baylyi ya come cadenas de seis carbonos; los ingenieros lograron que también tome de cinco y siete. Las piezas entran al ciclo del ácido cítrico, el centro donde casi todas las células intercambian carbono, y de ahí pueden volverse casi cualquier cosa. El costo está en el primer paso, y los autores creen que convendría más hacer productos de mayor valor que la comida."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "guangxi-teeth-unknown-lineage",
+   "topic": "life/evolution",
+   "difficulty": 6,
+   "published": "2026-12-02",
+   "source": "Sci.News",
+   "original": false,
+   "url": "https://www.sci.news/othersciences/anthropology/denisovans-unidentified-archaic-humans-southern-china-15232.html",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/teeth-denisovans-human-lineage-2.jpg",
+    "credit": "S. Xing et al., Nature (2026)",
+    "license": "CC BY-NC-ND 4.0",
+    "alt": {
+     "en": "Fossil human teeth from two caves in Guangxi, China",
+     "es": "Dientes humanos fósiles de dos cuevas de Guangxi, China"
+    }
+   },
+   "title": {
+    "en": "Proteins in four old teeth point to Denisovans and an unknown human line",
+    "es": "Proteínas de cuatro dientes apuntan a denisovanos y a un linaje desconocido"
+   },
+   "summary": {
+    "en": "Teeth from two caves in southern China kept traces of enamel protein long after any DNA had gone. Those from one cave carry a variant known from Denisovans. A tooth from the other cave, at least 100,800 years old, matches no known group. It seems to branch off before Neanderthals, Denisovans, and modern humans split from each other.",
+    "es": "Unos dientes de dos cuevas del sur de China conservaron rastros de proteínas del esmalte mucho después de perder el ADN. Los de una cueva tienen una variante conocida en los denisovanos. Un diente de la otra, de al menos 100,800 años, no coincide con ningún grupo conocido. Parece separarse antes de que se dividieran neandertales, denisovanos y humanos modernos."
+   },
+   "deeper": {
+    "en": "DNA falls apart quickly in warm, wet ground, which has left the tropics nearly blank on the genetic map of our relatives. Enamel is the hardest tissue in the body and locks small proteins inside. Since genes spell out proteins, a single changed amino acid is a faint echo of DNA. The echo is short, though: a few variants, against billions of letters in a genome. The strange tooth pairs one variant seen in 800,000-year-old Homo antecessor with another reported in Homo erectus. That could mean a surviving old line, or mixing between groups, and four teeth cannot decide.",
+    "es": "El ADN se deshace pronto en suelos cálidos y húmedos, y por eso los trópicos están casi en blanco en el mapa genético de nuestros parientes. El esmalte es el tejido más duro del cuerpo y encierra pequeñas proteínas. Como los genes dictan las proteínas, un solo aminoácido distinto es un eco tenue del ADN. Pero el eco es corto: unas pocas variantes frente a los miles de millones de letras de un genoma. El diente extraño une una variante vista en Homo antecessor, de hace 800,000 años, con otra reportada en Homo erectus. Puede ser un linaje antiguo que sobrevivió o una mezcla entre grupos, y cuatro dientes no bastan para decidir."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "deepest-explosive-eruption",
+   "topic": "earth/geology",
+   "difficulty": 6,
+   "published": "2026-12-09",
+   "source": "Nautilus",
+   "original": false,
+   "url": "https://nautil.us/volcanism-occurs-deeper-in-the-ocean-than-we-thought-possible-1287489/",
+   "image": {
+    "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-rocks_213675.jpg",
+    "credit": "Dr. Robert J. Stern",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Volcanic rocks collected from the Mariana Trench",
+     "es": "Rocas volcánicas recogidas en la fosa de las Marianas"
+    }
+   },
+   "title": {
+    "en": "Volcanoes exploded six kilometers down, where pressure should prevent it",
+    "es": "Hubo volcanes explosivos a seis kilómetros de profundidad, pese a la presión"
+   },
+   "summary": {
+    "en": "A robot submarine found debris from explosive eruptions more than 6,000 meters deep in the Mariana Trench, at least 500 meters below the previous record. At such depths the weight of water should keep gas in the magma, so lava ought to ooze out quietly. The researchers have not found the vents themselves, and they offer two possible explanations.",
+    "es": "Un submarino robótico halló restos de erupciones explosivas a más de 6,000 metros en la fosa de las Marianas, al menos 500 metros por debajo del récord anterior. A esa profundidad, el peso del agua debería retener el gas en el magma, y la lava tendría que salir con calma. Los investigadores no han encontrado las bocas volcánicas y proponen dos explicaciones posibles."
+   },
+   "deeper": {
+    "en": "An eruption explodes for the same reason a shaken soda does: dissolved gas comes out of solution and expands. Pressure keeps the gas dissolved, and at 6,000 meters it is about 600 times that at the surface. One idea is that this magma held unusually large amounts of water, enough to win anyway. The other concerns the plate above the trench. If it is being stretched thin, hot mantle can rise closer than expected. That would also change the picture of the trench itself, since a warmer, looser contact would let the sinking plate dive more steeply.",
+    "es": "Una erupción estalla por la misma razón que un refresco agitado: el gas disuelto se separa y se expande. La presión lo mantiene disuelto, y a 6,000 metros es unas 600 veces la de la superficie. Una idea es que este magma tenía muchísima agua, suficiente para vencerla. La otra mira a la placa que está sobre la fosa. Si se está estirando y adelgazando, el manto caliente puede subir más de lo esperado. Eso también cambiaría la imagen de la fosa, porque un contacto más caliente y flojo dejaría que la placa que se hunde bajara con más inclinación."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ultrasound-pipe-in-air",
+   "topic": "physics/everyday",
+   "difficulty": 4,
+   "published": "2026-11-26",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/invisible-ultrasound-tube-transports-liquid-through-the-air/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/11/ultrasound-tube.jpg",
+    "credit": "Veikko Somerpuro",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Water flowing through the air inside a ring of small speakers",
+     "es": "Agua que fluye por el aire dentro de un anillo de pequeños altavoces"
+    }
+   },
+   "title": {
+    "en": "Water flows through a pipe made only of sound",
+    "es": "El agua fluye por una tubería hecha solo de sonido"
+   },
+   "summary": {
+    "en": "Researchers in Helsinki used 256 small speakers to build an invisible tube in the air, about 8 centimeters long, that carries a stream of liquid without touching it. The sound is ultrasound at about 40 kilohertz, too high for people to hear. Changing how the speakers are driven bends the tube. It could one day move corrosive or sticky liquids that ruin ordinary pipes.",
+    "es": "Investigadores de Helsinki usaron 256 altavoces pequeños para formar en el aire un tubo invisible, de unos 8 centímetros, que lleva un chorro de líquido sin tocarlo. Es ultrasonido de unos 40 kilohercios, demasiado agudo para el oído humano. Al cambiar cómo se activan los altavoces, el tubo se curva. Algún día podría mover líquidos corrosivos o pegajosos que arruinan las tuberías comunes."
+   },
+   "deeper": {
+    "en": "Sound pushes. The push is tiny in daily life, but loud, focused ultrasound can hold up a drop of water. Earlier devices trapped single drops in quiet pockets between waves. A tube needs something else: a beam whose pattern stays the same along its length instead of spreading out. Such beams, named after the mathematician Bessel, are made of waves crossing at a fixed angle, and here their rings press inward from all sides like a wall. The price is power and noise. Each short tube takes about 50 watts, and the lead researcher says nearby animals would hear something like a jet engine.",
+    "es": "El sonido empuja. En la vida diaria el empuje es mínimo, pero un ultrasonido intenso y enfocado puede sostener una gota de agua. Los aparatos anteriores atrapaban gotas sueltas en zonas tranquilas entre las ondas. Un tubo necesita otra cosa: un haz cuyo patrón se mantenga a lo largo en vez de abrirse. Esos haces, que llevan el nombre del matemático Bessel, se forman con ondas que se cruzan en un ángulo fijo, y aquí sus anillos presionan hacia adentro como una pared. El precio es energía y ruido. Cada tubo corto usa unos 50 vatios, y según el investigador principal, los animales cercanos oirían algo como un motor de avión."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "why-equations-repeat",
+   "topic": "mind/philosophy",
+   "difficulty": 7,
+   "published": "2026-12-18",
+   "source": "Quanta Magazine",
+   "original": true,
+   "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "image": {
+    "url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Lede-scaled.webp",
+    "credit": "Sébastien Feraut for Quanta Magazine",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Abstract illustration of repeating patterns in nature",
+     "es": "Ilustración abstracta de patrones que se repiten en la naturaleza"
+    }
+   },
+   "title": {
+    "en": "The same equations keep turning up in unrelated corners of physics",
+    "es": "Las mismas ecuaciones aparecen una y otra vez en rincones ajenos de la física"
+   },
+   "summary": {
+    "en": "Dust jostled by air and prices on a stock exchange follow the same equation. So do a small pendulum and an electric circuit, and the theory of superconductors matches that of the Higgs field at more than a trillion times the scale. Natalie Wolchover asked philosophers and physicists why. Their answers range from plain coincidence to the way people choose their models.",
+    "es": "El polvo agitado por el aire y los precios de la bolsa siguen la misma ecuación. También un péndulo pequeño y un circuito eléctrico, y la teoría de los superconductores coincide con la del campo de Higgs a una escala más de un billón de veces distinta. Natalie Wolchover preguntó a filósofos y físicos por qué. Las respuestas van de la simple coincidencia a cómo elegimos nuestros modelos."
+   },
+   "deeper": {
+    "en": "Some of the rhymes have reasons. Gravity and electric force both weaken with the square of distance because space has three dimensions, and any influence spreading evenly must thin out over a growing sphere. Water at its critical point and certain magnets share the number 0.3264 because only dimension and symmetry matter there, and details wash out. Other matches may say more about us. We throw away detail until a problem is solvable, and there are only so many solvable equations. If you own a few molds, many different things will come out the same shape.",
+    "es": "Algunas de estas rimas tienen explicación. La gravedad y la fuerza eléctrica se debilitan con el cuadrado de la distancia porque el espacio tiene tres dimensiones, y una influencia que se reparte por igual se diluye sobre una esfera que crece. El agua en su punto crítico y ciertos imanes comparten el número 0.3264 porque ahí solo importan la dimensión y la simetría, y los detalles se borran. Otras coincidencias quizá hablen más de nosotros. Quitamos detalles hasta que el problema se puede resolver, y las ecuaciones que sabemos resolver son pocas. Con pocos moldes, muchas cosas distintas salen con la misma forma."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "lonely-solids-constant-width",
+   "topic": "math/geometry",
+   "difficulty": 8,
+   "published": "2026-12-12",
+   "source": "Tanya Khovanova's Math Blog",
+   "original": true,
+   "url": "https://blog.tanyakhovanova.com/2026/12/lonely-solids/",
+   "image": null,
+   "title": {
+    "en": "Only shapes of constant width can never trade places through a tunnel",
+    "es": "Solo los cuerpos de anchura constante no pueden atravesarse con ningún otro"
+   },
+   "summary": {
+    "en": "You can cut a tunnel through a cube big enough for a slightly larger cube to pass. Tanya Khovanova and colleagues call two solids friends if each can pass through a tunnel in the other. A sphere has no friends at all, not even another sphere. Their new theorem says the friendless convex solids are exactly those with the same width in every direction.",
+    "es": "En un cubo se puede abrir un túnel por el que pase un cubo un poco más grande. Tanya Khovanova y sus colegas llaman amigos a dos cuerpos si cada uno puede pasar por un túnel del otro. Una esfera no tiene ningún amigo, ni siquiera otra esfera. Su nuevo teorema dice que los cuerpos convexos sin amigos son exactamente los que tienen la misma anchura en todas las direcciones."
+   },
+   "deeper": {
+    "en": "Passing through a tunnel is a question about shadows. If one shadow of solid A fits strictly inside some shadow of solid B, then A can slide through B along that direction. A cube works because its shadow seen corner-on is a hexagon roomy enough to hold its square face. Constant width blocks the trick, since every shadow of such a body is equally wide whichever way you measure. The sphere is the obvious case, but there are lumpy ones too, relatives of the rounded triangle called the Reuleaux triangle. The theorem's surprise is the converse: any shape with uneven width has a friend somewhere.",
+    "es": "Pasar por un túnel es una cuestión de sombras. Si alguna sombra del cuerpo A cabe estrictamente dentro de alguna sombra del cuerpo B, A puede deslizarse a través de B en esa dirección. El cubo lo logra porque su sombra vista desde un vértice es un hexágono donde cabe su cara cuadrada. La anchura constante impide el truco, pues toda sombra de un cuerpo así mide lo mismo en cualquier dirección. La esfera es el caso obvio, pero hay otros abultados, parientes del triángulo redondeado de Reuleaux. La sorpresa del teorema es el recíproco: todo cuerpo de anchura desigual tiene un amigo en alguna parte."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dobble-projective-planes",
+   "topic": "math/puzzles",
+   "difficulty": 5,
+   "published": "2026-12-09",
+   "source": "The Aperiodical",
+   "original": true,
+   "url": "https://aperiodical.com/2026/12/mathematical-monomatching/",
+   "image": {
+    "url": "https://aperiodical.com/wp-content/uploads/2026/12/image-9.png",
+    "credit": "The Aperiodical",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Two hexagonal game cards that share one symbol",
+     "es": "Dos cartas hexagonales que comparten un símbolo"
+    }
+   },
+   "title": {
+    "en": "The card game Dobble is a piece of geometry with pictures for points",
+    "es": "El juego de cartas Dobble es geometría con dibujos en lugar de puntos"
+   },
+   "summary": {
+    "en": "In Dobble, also sold as Spot It!, every two cards share exactly one symbol. The full design has 57 cards and 57 symbols, eight to a card, though the box leaves two cards out. The same recipe works for any prime number. Matt Parker used 101 to make a deck of 10,303 cards, and a new 12-symbol version is based on 11.",
+    "es": "En Dobble, también vendido como Spot It!, dos cartas cualesquiera comparten exactamente un símbolo. El diseño completo tiene 57 cartas y 57 símbolos, ocho por carta, aunque la caja omite dos cartas. La misma receta sirve con cualquier número primo. Matt Parker usó el 101 para hacer un mazo de 10,303 cartas, y una nueva versión de 12 símbolos se basa en el 11."
+   },
+   "deeper": {
+    "en": "Read each card as a line and each symbol as a point. The rule of the game then says that any two lines meet in exactly one point, with no exceptions for parallels. A geometry like that is called a projective plane, and it can be finite. For a prime p it has p times p, plus p, plus 1 points and as many lines: 7 gives 57. Powers of primes such as 4, 8, and 9 work too. Nobody knows whether any other number does. Six is impossible, and ruling out ten took a huge computer search that ended in 1989.",
+    "es": "Piensa en cada carta como una recta y en cada símbolo como un punto. La regla del juego dice entonces que dos rectas cualesquiera se cruzan en un solo punto, sin excepción para las paralelas. Una geometría así se llama plano proyectivo, y puede ser finita. Para un primo p tiene p por p, más p, más 1 puntos, y otras tantas rectas: el 7 da 57. También sirven potencias de primos como 4, 8 y 9. Nadie sabe si funciona algún otro número. El seis es imposible, y descartar el diez exigió una enorme búsqueda por computadora que terminó en 1989."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "quantum-position-verification",
+   "topic": "tech/security",
+   "difficulty": 8,
+   "published": "2026-12-04",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/quantum-position-verification-could-help-outwit-hackers/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/12/qpv.webp",
+    "credit": "Riley Wilson/NIST",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Two researchers beside an optical fiber experiment",
+     "es": "Dos investigadores junto a un experimento de fibra óptica"
+    }
+   },
+   "title": {
+    "en": "Entangled light can prove where someone is, and distance cannot be faked",
+    "es": "La luz entrelazada puede probar dónde está alguien, sin que se pueda fingir"
+   },
+   "summary": {
+    "en": "Researchers at the US standards institute NIST placed two stations 195 meters apart and used entangled photons to confirm that a device was truly between them. Ordinary distance checks can be fooled by partners who copy and relay the signals. A quantum particle cannot be copied, so that trick fails. One check takes about two minutes, and the team wants to cut it to seconds.",
+    "es": "Investigadores del instituto de estándares NIST, en Estados Unidos, colocaron dos estaciones a 195 metros y usaron fotones entrelazados para confirmar que un aparato estaba realmente entre ellas. Las comprobaciones comunes de distancia se pueden engañar si varios cómplices copian y retransmiten las señales. Una partícula cuántica no se puede copiar, y ese truco falla. Cada verificación tarda unos dos minutos, y el equipo quiere bajarla a segundos."
+   },
+   "deeper": {
+    "en": "Nothing outruns light, so a quick reply proves you are near. The weak point is teamwork: one cheat by each station could share the challenge and answer in time. Here the challenge has two parts. Each station sends a random bit, timed to arrive together, and only their combination says how to measure a photon that has also just arrived. Whoever holds the photon needs both bits at once, and at the right moment only one place has them. The stations then test the answers against a Bell inequality, a statistical limit that no prearranged, non-quantum strategy can beat.",
+    "es": "Nada es más rápido que la luz, así que responder pronto prueba que estás cerca. El punto débil es el trabajo en equipo: un tramposo junto a cada estación podría compartir el reto y responder a tiempo. Aquí el reto tiene dos partes. Cada estación envía un bit al azar, sincronizados para llegar juntos, y solo su combinación indica cómo medir un fotón que también acaba de llegar. Quien tenga el fotón necesita ambos bits a la vez, y en ese instante solo un lugar los tiene. Luego las estaciones comparan las respuestas con una desigualdad de Bell, un límite estadístico que ninguna estrategia pactada y no cuántica puede superar."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "arabia-poisoned-points",
+   "topic": "history/prehistory",
+   "difficulty": 4,
+   "published": "2026-11-14",
+   "source": "Archaeology News",
+   "original": false,
+   "url": "https://archaeologymag.com/2026/11/125000-year-old-poisoned-points-in-arabian-desert/",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/poisoned-points-in-arabian-desert-1.jpg",
+    "credit": "KAUST / Saudi Heritage Commission",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Researchers surveying a dry lake bed in the Empty Quarter",
+     "es": "Investigadores recorren el lecho seco de un lago en el Rub al-Jali"
+    }
+   },
+   "title": {
+    "en": "Stone points by a vanished Arabian lake carry traces of arrow poison",
+    "es": "Puntas de piedra junto a un lago árabe desaparecido tienen rastros de veneno"
+   },
+   "summary": {
+    "en": "Around 125,000 years ago a lake of some 340 square kilometers lay in what is now Arabia's Empty Quarter. On its old shore archaeologists collected over 5,000 stone tools. Some points still hold chemical markers of a plant used for arrow poison, along with resin and fibers from their handles. If the dating holds, they are about twice as old as the earliest known poisoned arrowheads.",
+    "es": "Hace unos 125,000 años había un lago de unos 340 kilómetros cuadrados en lo que hoy es el desierto Rub al-Jali, en Arabia. En su antigua orilla, los arqueólogos recogieron más de 5,000 herramientas de piedra. Algunas puntas conservan marcadores químicos de una planta usada como veneno para flechas, y resina y fibras de sus mangos. Si la fecha se confirma, son el doble de antiguas que las primeras flechas envenenadas conocidas."
+   },
+   "deeper": {
+    "en": "Poison is a clue about minds. It does not kill at once, so a hunter must connect a small wound now with a dead animal later, somewhere out of sight. It also takes a recipe: find the plant, prepare it, fix it to a point, avoid poisoning yourself. That is planning and teaching, not just toolmaking. Caution is due here. The tools lay on the surface, so the lake's age gives only an upper limit for theirs, and nobody has shown how the poison was prepared or that it worked. The authors' claim is about possibility, not a settled first.",
+    "es": "El veneno dice algo sobre la mente. No mata al instante, así que el cazador debe unir una herida pequeña ahora con un animal muerto después, fuera de su vista. También exige una receta: hallar la planta, prepararla, fijarla a la punta y no envenenarse. Eso es planear y enseñar, no solo fabricar herramientas. Conviene la cautela. Las piezas estaban en la superficie, así que la edad del lago solo marca un máximo para la suya, y nadie ha mostrado cómo se preparaba el veneno ni que funcionara. Es una posibilidad, no un récord establecido."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "griffin-wreck-chain-mail",
+   "topic": "history/medieval",
+   "difficulty": 3,
+   "published": "2026-11-27",
+   "source": "Medievalists.net",
+   "original": false,
+   "url": "https://www.medievalists.net/2026/11/medieval-chain-mail-armour-discovered-in-15th-century-shipwreck/",
+   "image": {
+    "url": "https://www.medievalists.net/wp-content/uploads/2026/11/medieval26112701-scaled.jpg",
+    "credit": "Florian Huber/Griffin 2026",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Underwater view from the excavation of the Gribshunden",
+     "es": "Vista submarina de la excavación del Gribshunden"
+    }
+   },
+   "title": {
+    "en": "Fine chain mail turned up on a Danish king's ship that blew up in 1495",
+    "es": "Hallan una fina cota de malla en el barco de un rey danés que explotó en 1495"
+   },
+   "summary": {
+    "en": "Divers in the Baltic found pieces of copper-alloy chain mail on the Gribshunden, the warship of King Hans of Denmark. It burned and sank at anchor in June 1495 while the king was ashore. The mail turned up near a chest of tools for making ammunition. A full coat as fine as pieces found earlier could have held up to 150,000 rings, and those pieces show repeated repair.",
+    "es": "Buzos en el Báltico hallaron trozos de cota de malla de aleación de cobre en el Gribshunden, el barco de guerra del rey Hans de Dinamarca. Ardió y se hundió anclado en junio de 1495, mientras el rey estaba en tierra. La malla apareció cerca de un cofre de herramientas para hacer munición. Una cota completa tan fina como otras piezas ya halladas podía tener hasta 150,000 anillos, y esas piezas muestran varias reparaciones."
+   },
+   "deeper": {
+    "en": "Mail and gun tools in one spot catch a change in progress. Armor made of rings stops a blade by spreading the blow, but does little against a bullet, so within a few generations it would lose its main purpose. In 1495 both worlds shared a storeroom. The ship itself belonged to the new one: it was a floating gun platform that may have cost 8 percent of Denmark's budget in 1485. The repairs matter too. Riveted rings had to be closed one at a time by hand, so mail was far too valuable to discard and could pass through several owners before it sank.",
+    "es": "La malla y las herramientas para armas de fuego en un mismo lugar captan un cambio en marcha. Una armadura de anillos detiene el filo al repartir el golpe, pero sirve poco contra una bala, y en unas generaciones perdería su función principal. En 1495 ambos mundos compartían bodega. El barco pertenecía al nuevo: era una plataforma flotante de cañones que quizá costó el 8 por ciento del presupuesto danés de 1485. Las reparaciones también importan. Los anillos remachados se cerraban a mano uno por uno, así que la malla valía demasiado para tirarla y podía pasar por varios dueños."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "athens-bickering-belfries",
+   "topic": "arts/architecture",
+   "difficulty": 5,
+   "published": "2026-11-24",
+   "source": "The Public Domain Review",
+   "original": true,
+   "url": "https://publicdomainreview.org/essay/bickering-buildings/",
+   "image": {
+    "url": "https://pdr-assets.b-cdn.net/essays/bickering-buildings/16-040_2_s065_c-edit.jpg",
+    "credit": "ASCSA Gennadius Library, via The Public Domain Review",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Photograph of the Nikodemou bell tower in Athens, about 1900",
+     "es": "Fotografía del campanario de Nikodemou en Atenas, hacia 1900"
+    }
+   },
+   "title": {
+    "en": "In 1854 an Athens newspaper let the city's bell towers argue with each other",
+    "es": "En 1854, un diario de Atenas puso a discutir a los campanarios de la ciudad"
+   },
+   "summary": {
+    "en": "The anonymous satire has churches and a clock tower gossiping about a tall new belfry paid for with Russian support. One sneers at the idea of a minaret; another boasts that a British lord wanted to carry it off to a museum. Behind the joke was a real quarrel. Of 115 churches counted in Athens in 1833, only 30 were judged worth repairing, and half of those were soon gone.",
+    "es": "La sátira anónima muestra a iglesias y a una torre de reloj chismeando sobre un campanario nuevo y alto, levantado con apoyo ruso. Una se burla de la idea de un minarete; otra presume de que un lord británico quiso llevársela a un museo. Detrás de la broma había una disputa real. De las 115 iglesias contadas en Atenas en 1833, solo 30 se consideraron dignas de reparación, y la mitad de ellas desapareció pronto."
+   },
+   "deeper": {
+    "en": "A new country has to choose its ancestors. Greece could look to the classical temples admired by Western Europe, or to the Byzantine churches that were its living religion, and every style came with a foreign sponsor: Anglican, Catholic, or Russian. In 1854, with the Crimean War on and foreign troops soon to land, saying so openly was risky. Giving the opinions to buildings let the writer mock every side and stand behind none. Historian Nikos Magouliotis reads it as evidence that architecture was understood as speech, in which a tower's outline could sound like treason.",
+    "es": "Un país nuevo tiene que elegir a sus antepasados. Grecia podía mirar a los templos clásicos que admiraba Europa occidental o a las iglesias bizantinas de su religión viva, y cada estilo traía un patrocinador extranjero: anglicano, católico o ruso. En 1854, con la guerra de Crimea en curso y tropas extranjeras a punto de llegar, decirlo abiertamente era arriesgado. Poner las opiniones en boca de edificios permitía burlarse de todos sin defender a nadie. El historiador Nikos Magouliotis lo lee como prueba de que la arquitectura se entendía como un lenguaje, en el que el perfil de una torre podía sonar a traición."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "brain-estimates-own-uncertainty",
+   "topic": "mind/brain",
+   "difficulty": 6,
+   "published": "2026-12-21",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/images/202612/MIT-Perception-Confidence-01-press.jpg",
+    "credit": "MIT News; Getty Images",
+    "license": "CC BY-NC-ND 3.0",
+    "alt": {
+     "en": "Illustration about hearing and confidence",
+     "es": "Ilustración sobre la audición y la confianza"
+    }
+   },
+   "title": {
+    "en": "When a sound is hard to place, the brain seems to know it may be wrong",
+    "es": "Cuando un sonido es difícil de ubicar, el cerebro parece saber que puede fallar"
+   },
+   "summary": {
+    "en": "Volunteers judged where a sound came from or how high it was, then bet money on their answer. They bet more when the sound was easy and less when it was a pure tone, such as a smoke alarm's, which is hard to locate. A neural network trained to give a spread of possible answers instead of a single one showed much the same pattern of confidence.",
+    "es": "Unos voluntarios juzgaron de dónde venía un sonido o qué tan agudo era, y luego apostaron dinero a su respuesta. Apostaban más si el sonido era fácil y menos si era un tono puro, como el de una alarma de humo, difícil de ubicar. Una red neuronal entrenada para dar un abanico de respuestas posibles, en vez de una sola, mostró un patrón de confianza muy parecido."
+   },
+   "deeper": {
+    "en": "There are two ways to doubt. You can guess first and then ask how the guess felt, or you can carry the doubt inside the guess from the start, as a range that is narrow for clear signals and wide for murky ones. The second is what probability theory recommends, because a range tells you how much to trust your ears when your eyes disagree. The network was trained to do the task well, not to imitate people. Its likeness to us suggests that our confidence, quirks included, may come from good listening rather than a separate skill.",
+    "es": "Hay dos maneras de dudar. Puedes adivinar primero y luego preguntarte qué tan seguro te sentiste, o llevar la duda dentro de la respuesta desde el inicio, como un rango estrecho para señales claras y ancho para las confusas. La segunda es la que recomienda la teoría de la probabilidad, porque un rango indica cuánto confiar en el oído cuando la vista no coincide. La red se entrenó para hacer bien la tarea, no para imitar a la gente. Su parecido con nosotros sugiere que nuestra confianza, con sus rarezas, podría ser fruto de escuchar bien y no una habilidad aparte."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "himera-infant-feeding",
+   "topic": "health/body",
+   "difficulty": 4,
+   "published": "2026-11-22",
+   "source": "Archaeology News",
+   "original": false,
+   "url": "https://archaeologymag.com/2026/11/babies-at-himera-nursed-for-nearly-4-years/",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/babies-at-himera-nursed-4-year-1-1024x530.jpg",
+    "credit": "L. Reitsema et al., European Journal of Archaeology (2026)",
+    "license": "CC BY-NC-SA 4.0",
+    "alt": {
+     "en": "Excavated grave of a young child at Himera, Sicily",
+     "es": "Tumba excavada de un niño pequeño en Hímera, Sicilia"
+    }
+   },
+   "title": {
+    "en": "Bones show Greek colonists in Sicily nursed children for nearly four years",
+    "es": "Los huesos revelan que en una colonia griega se amamantaba casi cuatro años"
+   },
+   "summary": {
+    "en": "Chemistry in the bones of 58 children from Himera, a Greek city in Sicily, shows that solid food began at about three or four months and nursing ended near 3.8 years. Doctors of the later Roman era advised six months of milk alone and an earlier end. Himera also had few child deaths for its time, and the authors think long nursing may have helped.",
+    "es": "La química de los huesos de 58 niños de Hímera, una ciudad griega en Sicilia, muestra que la comida sólida empezaba hacia los tres o cuatro meses y la lactancia terminaba cerca de los 3.8 años. Los médicos de la época romana aconsejaban seis meses de solo leche y un final más temprano. Hímera tuvo además pocas muertes infantiles para su época, y los autores creen que la lactancia larga pudo ayudar."
+   },
+   "deeper": {
+    "en": "You are a step above what you eat. Bodies keep a little more of the heavy form of nitrogen than their food contains, so each link in a food chain is slightly heavier. A nursing baby is, chemically, feeding on its mother, and its bones sit about 1.7 parts per thousand above hers. As solids replace milk, the difference fades. Comparing children who died at different ages draws the curve of weaning. There is a catch: these are the children who did not survive, and their feeding may not match that of those who did. The team plans to check adult teeth, which record childhood.",
+    "es": "Estás un escalón por encima de lo que comes. El cuerpo retiene un poco más de la forma pesada del nitrógeno que la que trae el alimento, así que cada eslabón de la cadena es algo más pesado. Un bebé que mama se alimenta, químicamente, de su madre, y sus huesos quedan unas 1.7 partes por mil por encima. Cuando los sólidos reemplazan a la leche, la diferencia se borra. Comparar niños que murieron a distintas edades dibuja la curva del destete. Hay un problema: son los que no sobrevivieron, y quizá comían distinto. El equipo planea revisar dientes de adultos, que guardan registro de la infancia."
+   },
+   "added": "2026-12-29"
+  },
+  {
+   "id": "seaweed-spun-pavilion",
+   "topic": "making/structures",
+   "difficulty": 4,
+   "published": "2026-12-17",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/images/202611/mit-medialab-electrospun.jpg",
+    "credit": "David Sweeney | MIT Media Lab",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Dome covered in a thin membrane spun from seaweed fibers",
+     "es": "Domo cubierto con una membrana fina de fibras de algas"
+    }
+   },
+   "title": {
+    "en": "A robot spun a dome from seaweed that weighs two grams per square meter",
+    "es": "Un robot tejió un domo de algas que pesa dos gramos por metro cuadrado"
+   },
+   "summary": {
+    "en": "At the MIT Media Lab a robot arm spins fibers of alginate, a substance from brown algae, onto a frame of bent aluminum. The finished dome is 3.25 meters across and uses about 175 times less material than the plastic film common in light buildings. When it is no longer wanted, water dissolves the skin and the frame is used again. For now it is best suited to interiors.",
+    "es": "En el Media Lab del MIT, un brazo robótico hila fibras de alginato, una sustancia de las algas pardas, sobre un armazón de aluminio curvado. El domo mide 3.25 metros y usa unas 175 veces menos material que la película plástica común en edificios ligeros. Cuando ya no se necesita, el agua disuelve la membrana y el armazón se reutiliza. Por ahora conviene más en interiores."
+   },
+   "deeper": {
+    "en": "The spinning is done by electricity rather than force. High voltage charges the liquid as it leaves the nozzle; like charges repel, so the jet stretches into threads far thinner than a hair and flies toward the grounded frame. Very little current flows, which is why the supply draws under one watt. No drawing fixes the final shape. The fibers settle where the electric field leads them, so the designer controls conditions instead of outlines. The weakness is the virtue seen from the other side: a skin that water can dissolve is easy to recycle and useless in the rain.",
+    "es": "El hilado lo hace la electricidad, no la fuerza. Un alto voltaje carga el líquido al salir de la boquilla; las cargas iguales se repelen, así que el chorro se estira en hilos mucho más finos que un cabello y vuela hacia el armazón. Casi no circula corriente, y por eso la fuente consume menos de un vatio. Ningún plano fija la forma final. Las fibras se posan donde las lleva el campo eléctrico, y quien diseña controla condiciones en vez de contornos. La debilidad es la virtud vista desde el otro lado: una membrana que el agua disuelve es fácil de reciclar e inútil bajo la lluvia."
+   },
+   "added": "2026-12-29"
+  },
   {
    "id": "orion-newborn-exomoons",
    "topic": "space/exoplanets",
