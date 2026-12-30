@@ -1,6 +1,494 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "id": "beavers-uralic-languages",
+   "topic": "mind/language",
+   "difficulty": 6,
+   "published": "2026-12-28",
+   "source": "Archaeology News",
+   "original": false,
+   "url": "https://archaeologymag.com/2026/12/relocating-beavers-finnish-hungarian-languages/",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/relocating-beavers-finnish-languages-1.webp",
+    "credit": "Alexas Fotos",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "A beaver at the water's edge",
+     "es": "Un castor a la orilla del agua"
+    }
+   },
+   "title": {
+    "en": "Beavers leaving dry rivers may have helped carry Finnish's ancestor west",
+    "es": "Castores que huían de ríos secos quizá llevaron al oeste al ancestro del finés"
+   },
+   "summary": {
+    "en": "Finnish, Estonian, and Hungarian descend from a language probably spoken in western Siberia. Researchers in Finland suggest that a climate shift about 4,200 years ago shrank streams there, pushing beavers and the hunters who relied on them toward wetter lands. They name trade and contact with herders as causes too, and say the idea is hard to prove or rule out.",
+    "es": "El finés, el estonio y el húngaro descienden de una lengua hablada probablemente en el oeste de Siberia. Investigadores de Finlandia proponen que un cambio climático de hace unos 4,200 años redujo los arroyos y empujó a los castores, y a los cazadores que dependían de ellos, hacia tierras más húmedas. También señalan el comercio y el contacto con pastores, y admiten que la idea es difícil de probar o descartar."
+   },
+   "deeper": {
+    "en": "Nobody wrote this language down, so its speakers are known through their vocabulary. By comparing the daughter languages, linguists have rebuilt about 300 words. Bow, net, and ski are among them; farm animals are not. That sketches a people of northern forests and rivers. Borrowed words add a map of neighbors: those for bee and honey came from Indo-Iranian herders to the south. Beavers matter because their dams make ponds full of fish, birds, and game, so losing them empties a larder. Matching words to climate records is still guesswork, but it lets two weak clues test each other.",
+    "es": "Nadie escribió esta lengua, así que a sus hablantes se les conoce por su vocabulario. Al comparar las lenguas hijas, los lingüistas han reconstruido unas 300 palabras. Entre ellas están arco, red y esquí; no hay animales de granja. Eso dibuja a un pueblo de bosques y ríos del norte. Los préstamos añaden un mapa de vecinos: abeja y miel vinieron de pastores indoiranios del sur. Los castores importan porque sus diques crean estanques llenos de peces, aves y presas; sin ellos, la despensa se vacía. Unir palabras con registros del clima sigue siendo conjetura, pero permite que dos pistas débiles se pongan a prueba entre sí."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "grand-canyon-19-hour-day",
+   "topic": "earth/geology",
+   "difficulty": 7,
+   "published": "2026-12-15",
+   "source": "Eos (AGU)",
+   "original": true,
+   "url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/hakatai-shale-grand-canyon.jpg",
+    "credit": "Carl Bowman, National Park Service/Flickr",
+    "license": "CC BY 2.0",
+    "alt": {
+     "en": "Reddish layers of the Hakatai Shale in the Grand Canyon",
+     "es": "Capas rojizas de la lutita Hakatai en el Gran Cañón"
+    }
+   },
+   "title": {
+    "en": "Layers in the Grand Canyon record a time when a day lasted 19 hours",
+    "es": "Capas del Gran Cañón registran una época en que el día duraba 19 horas"
+   },
+   "summary": {
+    "en": "Pale bands in 1.25-billion-year-old mudstone in the Grand Canyon come in repeating clusters. Geologists matched them to slow wobbles in Earth's tilt and orbit, then worked out how fast the planet was turning. The day was about 19 hours long, and the Moon was about 10 percent closer. An outside expert wants to see the same signal in rocks from other continents.",
+    "es": "Las bandas claras de una roca de 1,250 millones de años en el Gran Cañón forman grupos que se repiten. Unos geólogos las relacionaron con los vaivenes lentos de la inclinación y la órbita de la Tierra, y calcularon a qué velocidad giraba. El día duraba unas 19 horas y la Luna estaba cerca de un 10 por ciento más próxima. Un experto ajeno al estudio quiere ver la misma señal en rocas de otros continentes."
+   },
+   "deeper": {
+    "en": "The Moon raises tides, and the tides act as a brake. They slow Earth's spin a little and hand that motion to the Moon, which drifts outward. So a faster Earth and a nearer Moon go together. Spin also sets how quickly the planet's axis wobbles, like a top, and the wobble shifts sunlight between seasons, which can change what settles in shallow water. Today the tilt cycle takes about 41,000 years; the best fit to these rocks gives about 17,000 and 23,000. The day was never measured directly. It is the spin that makes all the rhythms agree.",
+    "es": "La Luna levanta mareas y las mareas actúan como freno. Reducen un poco el giro de la Tierra y le pasan ese movimiento a la Luna, que se aleja. Por eso una Tierra más rápida y una Luna más cercana van juntas. El giro también fija con qué rapidez cabecea el eje del planeta, como un trompo, y ese vaivén reparte la luz solar entre las estaciones, lo que puede cambiar lo que se deposita en aguas poco profundas. Hoy el ciclo de inclinación dura unos 41,000 años; el mejor ajuste a estas rocas da unos 17,000 y 23,000. El día no se midió directamente. Es el giro que hace coincidir todos los ritmos."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "sea-level-reaches-inland-rivers",
+   "topic": "earth/oceans",
+   "difficulty": 5,
+   "published": "2026-12-11",
+   "source": "Eos (AGU)",
+   "original": true,
+   "url": "https://eos.org/articles/the-effects-of-sea-level-rise-can-travel-far-inland-study-finds",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/hudson-river-albany-new-york.jpg",
+    "credit": "Karthikc123/Wikimedia Commons",
+    "license": "Public Domain",
+    "alt": {
+     "en": "Aerial view of the Hudson River at Albany, New York",
+     "es": "Vista aérea del río Hudson en Albany, Nueva York"
+    }
+   },
+   "title": {
+    "en": "The sea's rise can be felt 200 kilometers up a river, tide gauges show",
+    "es": "El ascenso del mar se siente a 200 kilómetros río arriba, según mareógrafos"
+   },
+   "summary": {
+    "en": "Albany, New York, sits about 230 kilometers from the harbor, yet its river still rises and falls with the tide. Records from more than 300 US gauges now suggest that long-term sea level rise reaches such places too. In several inland ports the water actually dropped over the last century, because channels were dredged deeper. That may be hiding the ocean's effect.",
+    "es": "Albany, en Nueva York, está a unos 230 kilómetros del puerto, pero su río aún sube y baja con la marea. Los registros de más de 300 mareógrafos de Estados Unidos indican ahora que el ascenso del mar a largo plazo también llega a lugares así. En varios puertos interiores el agua bajó durante el último siglo, porque se dragaron canales más profundos. Eso podría ocultar el efecto del océano."
+   },
+   "deeper": {
+    "en": "A river near the coast is a slope of water with the sea as its lowest step. Raise the step and water backs up behind it, even far away. Digging a deeper channel does the opposite in the upper stretch: water runs off more easily, so the level falls. In Sacramento and Portland it fell by as much as one to two meters. The researchers separated the two by watching how short swings at the coast show up inland, then applying that link to the slow rise. These are conference results, and floods respond unevenly: a few centimeters can decide whether a levee holds.",
+    "es": "Un río cerca de la costa es una pendiente de agua cuyo último escalón es el mar. Si el escalón sube, el agua se acumula detrás, incluso lejos. Un canal más profundo hace lo contrario en el tramo alto: el agua sale con más facilidad y el nivel baja. En Sacramento y Portland bajó hasta uno o dos metros. Los investigadores separaron ambos efectos observando cómo se notan tierra adentro los cambios breves de la costa, y aplicaron esa relación al ascenso lento. Son resultados de un congreso, y las inundaciones responden de forma desigual: unos centímetros pueden decidir si un dique resiste."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "ulfberht-copy-finland",
+   "topic": "history/medieval",
+   "difficulty": 4,
+   "published": "2026-12-27",
+   "source": "Medievalists.net",
+   "original": false,
+   "url": "https://www.medievalists.net/2026/12/viking-age-sword-found-in-finland-identified-as-a-counterfeit/",
+   "image": {
+    "url": "https://www.medievalists.net/wp-content/uploads/2026/12/medieval26122711.jpg",
+    "credit": "Mikko Moilanen / University of Helsinki",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Viking Age sword studied by the University of Helsinki",
+     "es": "Espada de la era vikinga estudiada por la Universidad de Helsinki"
+    }
+   },
+   "title": {
+    "en": "A Viking Age sword in Finland carries a famous maker's name, misspelled",
+    "es": "Una espada vikinga de Finlandia lleva mal escrito el nombre de un fabricante"
+   },
+   "summary": {
+    "en": "Swords marked Ulfberht were among the most prized in Viking Age Europe. One from a grave at Pöytyä, Finland, appears to misspell the name, and its metal does not match four other Ulfberht swords: it is low in manganese and cobalt and high in nickel and zinc. University of Helsinki researchers think it is a copy, perhaps made locally.",
+    "es": "Las espadas con la marca Ulfberht estaban entre las más apreciadas de la Europa vikinga. Una hallada en una tumba de Pöytyä, Finlandia, parece tener mal escrito el nombre, y su metal no coincide con el de otras cuatro espadas Ulfberht: tiene poco manganeso y cobalto, y mucho níquel y zinc. Investigadores de la Universidad de Helsinki creen que es una copia, quizá hecha en la región."
+   },
+   "deeper": {
+    "en": "A brand is a promise that a stranger can check at a glance, and so it is worth faking. The name Ulfberht appears on about 170 swords over many decades, too long for one smith, so it probably worked more like a workshop mark. The copyist knew the letters mattered but perhaps could not read them. Iron keeps its own record, because traces of other metals pass from ore to blade, and lead isotopes hint at the source. One sword from Hattula even combined iron from two places. With only 14 swords tested, the map of who made what is just beginning.",
+    "es": "Una marca es una promesa que un desconocido puede comprobar de un vistazo, y por eso conviene falsificarla. El nombre Ulfberht aparece en unas 170 espadas a lo largo de muchas décadas, demasiado para un solo herrero, así que probablemente funcionaba como sello de taller. Quien copió sabía que las letras importaban, pero quizá no sabía leerlas. El hierro guarda su propio registro: restos de otros metales pasan del mineral a la hoja, y los isótopos de plomo dan pistas del origen. Una espada de Hattula incluso unía hierro de dos lugares. Con solo 14 espadas analizadas, el mapa de quién hizo qué apenas empieza."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "virtual-puddles-parking-lots",
+   "topic": "making/cities",
+   "difficulty": 5,
+   "published": "2026-12-06",
+   "source": "Saitama University, via EurekAlert",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1154162",
+   "image": null,
+   "title": {
+    "en": "Engineers find sinking pavement by pouring imaginary water on a 3D map",
+    "es": "Detectan pavimento hundido vertiendo agua imaginaria sobre un mapa 3D"
+   },
+   "summary": {
+    "en": "Shallow dips in a parking lot gather rain, and the rain speeds up the damage. Researchers in Japan photographed four lots by drone, built 3D models, and had software fill every hollow with virtual water until it overflowed. In two lots checked after rain, every visible puddle or stain matched a predicted one. A person needs under two minutes per site to check the results.",
+    "es": "Los hundimientos leves de un estacionamiento juntan lluvia, y la lluvia acelera el daño. Investigadores de Japón fotografiaron cuatro estacionamientos con un dron, crearon modelos 3D e hicieron que un programa llenara cada hueco con agua virtual hasta desbordarse. En dos de ellos, revisados tras la lluvia, cada charco o mancha visible coincidió con uno previsto. Una persona necesita menos de dos minutos por sitio para revisar los resultados."
+   },
+   "deeper": {
+    "en": "The trick is to ask a better question. Older methods look for spots lower than their surroundings, which fails when a dip is wide and gentle or when the whole lot slopes for drainage. Water does not care about any of that. It finds the lowest rim, and everything below that rim is the hollow. So the fill gives the edge, area, and depth in one step. In noise-free tests it caught dips only 7 millimeters deep if they were at least half a meter in radius. The depths are relative for now, and must be checked on the ground before anyone orders asphalt by them.",
+    "es": "El truco es hacer una mejor pregunta. Los métodos anteriores buscan puntos más bajos que su entorno, y fallan si el hundimiento es ancho y suave o si todo el terreno está inclinado para drenar. Al agua eso no le importa. Encuentra el borde más bajo, y todo lo que queda debajo es el hueco. Así, el llenado da el contorno, el área y la profundidad en un solo paso. En pruebas sin ruido detectó hundimientos de solo 7 milímetros si tenían al menos medio metro de radio. Por ahora las profundidades son relativas y hay que comprobarlas en el sitio antes de calcular el asfalto."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "nighthawk-bison-jump",
+   "topic": "mind/anthropology",
+   "difficulty": 3,
+   "published": "2026-11-20",
+   "source": "Rice University",
+   "original": true,
+   "url": "https://news.rice.edu/news/2026/ancient-bison-hunting-site-texas-challenges-long-held-assumptions-rice-researchers-find",
+   "image": {
+    "url": "https://news.rice.edu/sites/g/files/bxs2656/files/2026-11/fi_courtesey_of_r._rosencrance_copy.jpeg",
+    "credit": "Courtesy of R. Rosencrance, via Rice University",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Bison at Caprock Canyons State Park in Texas",
+     "es": "Bisontes en el parque estatal Caprock Canyons, en Texas"
+    }
+   },
+   "title": {
+    "en": "For 3,000 years, hunters in Texas drove bison off the same cliff",
+    "es": "Durante 3,000 años, cazadores de Texas llevaron bisontes al mismo precipicio"
+   },
+   "summary": {
+    "en": "Archaeologists long thought that driving bison over cliffs was mostly a northern practice. Bones at the Nighthawk site in the Texas Panhandle show at least seven separate hunts there across about 3,000 years. In that time spears gave way to bows, pottery arrived, and erosion moved the cliff edge back by about the length of a football field.",
+    "es": "Durante mucho tiempo se pensó que empujar bisontes por un precipicio era sobre todo una práctica del norte. Los huesos del sitio Nighthawk, en el norte de Texas, muestran al menos siete cacerías distintas a lo largo de unos 3,000 años. En ese tiempo los arcos reemplazaron a las lanzas, llegó la cerámica y la erosión movió el borde del precipicio casi el largo de un campo de futbol americano."
+   },
+   "deeper": {
+    "en": "A bison jump is less a hunt than an event. People had to find the herd, steer it, finish the wounded animals, and then cut up more meat than one family could use before it spoiled. That takes many hands, and the lead researcher suspects feasts, trade, and ceremony came with it. Seven hunts in 3,000 years also means centuries may have passed between them, though more may lie undiscovered. The site was missed for a simple reason: archaeologists rarely survey the steep slopes below cliffs. Eight more possible jumps have now been noted nearby.",
+    "es": "Un salto de bisontes es menos una cacería que un acontecimiento. Había que encontrar la manada, guiarla, rematar a los animales heridos y luego cortar más carne de la que una familia podía usar antes de que se echara a perder. Eso exige muchas manos, y el investigador principal sospecha que también había banquetes, comercio y ceremonias. Siete cacerías en 3,000 años significan además que quizá pasaron siglos entre una y otra, aunque puede haber más sin descubrir. El sitio pasó inadvertido por una razón simple: casi nunca se exploran las laderas empinadas bajo los precipicios. Ya se han señalado ocho posibles saltos más en la zona."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "thin-ribbons-conduct-better",
+   "topic": "physics/materials",
+   "difficulty": 8,
+   "published": "2026-12-03",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/semimetal-nanoribbons-become-better-electrical-conductors-as-they-get-thinner/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/12/3-12-26-nanoscale-wires.jpg",
+    "credit": "Pop Lab, Stanford University",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Microscope image of nanoscale wires of niobium phosphide",
+     "es": "Imagen de microscopio de alambres nanométricos de fosfuro de niobio"
+    }
+   },
+   "title": {
+    "en": "A material conducts electricity better the narrower its wires are cut",
+    "es": "Un material conduce mejor la electricidad cuanto más finos son sus alambres"
+   },
+   "summary": {
+    "en": "Copper wires resist current more as they shrink, a growing problem inside computer chips. Stanford researchers found the reverse in niobium phosphide: ribbons 5 nanometers thick or less became better conductors as they were cut narrower, down to a cross-section of 9 square nanometers. An outside expert calls the method a breakthrough but doubts the explanation given for it.",
+    "es": "Los cables de cobre oponen más resistencia al encogerse, un problema creciente en los chips. Investigadores de Stanford hallaron lo contrario en el fosfuro de niobio: las cintas de 5 nanómetros de grosor o menos condujeron mejor al cortarlas más angostas, hasta una sección de 9 nanómetros cuadrados. Una experta ajena al estudio considera que el método es un gran avance, pero duda de la explicación."
+   },
+   "deeper": {
+    "en": "In a thin copper wire electrons keep hitting the walls and the borders between crystals, and each hit costs energy. A topological semimetal offers another route: states along its surface where an electron's spin is tied to its direction, so it cannot easily bounce straight back. The thinner the wire, the more of the current travels on that surface. But there is a puzzle. These films are grown on a thin layer of niobium, and without that layer the effect vanishes. They are also disordered, and it is unclear how a surface state survives that. The niobium may be doing more than holding the film.",
+    "es": "En un cable fino de cobre los electrones chocan con las paredes y con los bordes entre cristales, y cada choque cuesta energía. Un semimetal topológico ofrece otra ruta: estados en su superficie donde el espín del electrón está ligado a su dirección, y así no puede rebotar fácilmente hacia atrás. Cuanto más fino el alambre, más corriente viaja por esa superficie. Pero hay un enigma. Estas películas crecen sobre una capa delgada de niobio, y sin ella el efecto desaparece. Además son desordenadas, y no está claro cómo un estado de superficie resiste eso. El niobio quizá haga más que sostener la película."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "mars-alba-mons-chlorine-gas",
+   "topic": "space/planets",
+   "difficulty": 6,
+   "published": "2026-12-01",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/martian-volcanos-may-be-dormant-not-extinct/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/11/mons-alba.jpg",
+    "credit": "ESA/DLR/FU Berlin, G. Michael; inset Fergason et al. 2018",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Color map of the Alba Mons region of Mars",
+     "es": "Mapa en color de la región de Alba Mons, en Marte"
+    }
+   },
+   "title": {
+    "en": "Gas over an old volcano hints that Mars may not be entirely cold inside",
+    "es": "Un gas sobre un viejo volcán sugiere que Marte quizá no está frío por dentro"
+   },
+   "summary": {
+    "en": "A European orbiter has detected hydrogen chloride above Alba Mons, a huge, worn volcano on Mars. Its camera also found narrow cracks with color changes around their openings. The gas is present at only a few parts per billion. The researchers think it is seeping from the crust, which could mean magma is still active below, but they say that needs confirmation.",
+    "es": "Una sonda europea detectó cloruro de hidrógeno sobre Alba Mons, un volcán enorme y desgastado de Marte. Su cámara también halló grietas estrechas con cambios de color en sus bordes. El gas aparece en apenas unas partes por mil millones. Los investigadores creen que se filtra desde la corteza, lo que podría indicar magma activo en el fondo, pero dicen que hace falta confirmarlo."
+   },
+   "deeper": {
+    "en": "Volcanoes on Earth breathe out hydrogen chloride, so finding it is suggestive. The orbiter looks for it by watching sunrise and sunset through the edge of the Martian air, where each gas removes its own colors from sunlight. Season matters: the readings came in early summer, and in winter the cracks are probably sealed with ice. One expected companion is missing. Sulfur dioxide, another volcanic gas, has never been found there, though the authors note that not every setting releases it. A planet's inner heat drives its geology, so a Mars that still leaks would be a younger world than it looks.",
+    "es": "Los volcanes de la Tierra expulsan cloruro de hidrógeno, así que hallarlo es sugerente. La sonda lo busca mirando el amanecer y el atardecer a través del borde del aire marciano, donde cada gas quita sus propios colores a la luz del Sol. La estación importa: las lecturas son de inicios del verano, y en invierno es probable que el hielo selle las grietas. Falta un acompañante esperado. El dióxido de azufre, otro gas volcánico, nunca se ha encontrado allí, aunque los autores señalan que no todos los entornos lo liberan. El calor interno mueve la geología de un planeta, así que un Marte que aún tiene fugas sería más joven de lo que parece."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "km3net-lorentz-invariance",
+   "topic": "physics/particles",
+   "difficulty": 8,
+   "published": "2026-11-27",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/underwater-neutrino-detector-sets-new-limits-on-einsteins-special-relativity/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/11/kmthreenet-artist-expression.jpg",
+    "credit": "Edward Berbee/Nikhef",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Artist's impression of the KM3NeT detector on the seabed",
+     "es": "Representación artística del detector KM3NeT en el fondo del mar"
+    }
+   },
+   "title": {
+    "en": "A telescope on the seabed tested Einstein's relativity and found no crack",
+    "es": "Un telescopio en el fondo del mar puso a prueba a Einstein y no halló fallas"
+   },
+   "summary": {
+    "en": "Off Toulon, France, about 2,450 meters down, strings of light sensors watch for neutrinos made in the atmosphere. Physicists used 18 months of data to ask whether nature has a preferred direction or speed, which special relativity forbids. They found no sign of one. The limits rival those from 12 years at a Japanese detector, with only six of 108 planned units in use.",
+    "es": "Frente a Tolón, Francia, a unos 2,450 metros de profundidad, hileras de sensores de luz esperan neutrinos creados en la atmósfera. Con 18 meses de datos, unos físicos preguntaron si la naturaleza prefiere alguna dirección o velocidad, algo que la relatividad especial prohíbe. No hallaron señales. Los límites rivalizan con 12 años de un detector japonés, con solo seis de las 108 unidades previstas."
+   },
+   "deeper": {
+    "en": "Neutrinos come in three types and switch between them as they fly. The switching works like interference between waves, so a tiny shift in one of them builds up over distance until it shows. That makes a neutrino crossing the whole Earth an extremely fine ruler. If space had a grain, the rate of switching would depend on which way the particle was heading. Why test a theory that has never failed? Because attempts to join gravity with quantum physics sometimes predict small violations. Finding none does not end the search; it removes the versions that needed a larger effect.",
+    "es": "Los neutrinos son de tres tipos y cambian de uno a otro mientras vuelan. El cambio funciona como la interferencia entre ondas, así que un desfase mínimo se acumula con la distancia hasta notarse. Por eso un neutrino que atraviesa toda la Tierra es una regla finísima. Si el espacio tuviera una veta, el ritmo del cambio dependería de hacia dónde va la partícula. ¿Para qué probar una teoría que nunca ha fallado? Porque los intentos de unir la gravedad con la física cuántica a veces predicen pequeñas violaciones. No hallar ninguna no cierra la búsqueda; elimina las versiones que exigían un efecto mayor."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "elephant-seals-bird-flu-routes",
+   "topic": "health/epidemics",
+   "difficulty": 5,
+   "published": "2026-12-02",
+   "source": "Scimex",
+   "original": false,
+   "url": "https://www.scimex.org/newsfeed/what-22-years-of-elephant-seal-tracking-can-tell-us-about-the-spread-of-bird-flu",
+   "image": {
+    "url": "https://www.scimex.org/__data/assets/image/0004/1276411/varieties/multimediaThumb.jpg",
+    "credit": "Isobel Lerpiniere",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Southern elephant seal at Macquarie Island",
+     "es": "Elefante marino del sur en la isla Macquarie"
+    }
+   },
+   "title": {
+    "en": "Tracks of 791 elephant seals suggest birds carry flu between their islands",
+    "es": "El rastro de 791 elefantes marinos apunta a las aves como portadoras de gripe"
+   },
+   "summary": {
+    "en": "H5N1 bird flu has reached four of the five main populations of southern elephant seals. To see whether the seals carry it between colonies, researchers went back to 22 years of satellite tracks from three island groups. Seals from different colonies feed in some of the same waters, yet the records show only one possible meeting. Birds remain the likelier long-distance carriers.",
+    "es": "La gripe aviar H5N1 llegó a cuatro de las cinco poblaciones principales de elefantes marinos del sur. Para saber si ellos la llevan de una colonia a otra, unos investigadores revisaron 22 años de rastreo satelital de tres grupos de islas. Los animales de distintas colonias se alimentan en algunas de las mismas aguas, pero los registros muestran un solo encuentro posible. Las aves siguen siendo las portadoras más probables a larga distancia."
+   },
+   "deeper": {
+    "en": "An infection needs more than a shared place; it needs a shared moment. Two seals may cross the same patch of ocean weeks apart and never exchange a breath. Tracks with dates can tell overlap from contact, which a map alone cannot. The study's value also lies in its age: the tags were put on to learn where seals feed, long before anyone worried about this virus. There is a gap, however. Only some seals carried tags, so meetings between the rest go unseen, and nobody knows how long a sick seal can travel while still able to infect others.",
+    "es": "Un contagio necesita más que un lugar compartido; necesita un momento compartido. Dos animales pueden cruzar la misma zona del océano con semanas de diferencia y nunca intercambiar un aliento. Los rastros con fecha distinguen la coincidencia del contacto, algo que un mapa solo no puede hacer. El estudio también vale por su antigüedad: los transmisores se pusieron para saber dónde comían, mucho antes de que preocupara este virus. Pero hay un hueco. Solo algunos llevaban transmisor, así que los encuentros entre los demás no se ven, y nadie sabe cuánto puede viajar un animal enfermo mientras aún contagia."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "ofnibus-home-movies",
+   "topic": "arts/film",
+   "difficulty": 2,
+   "published": "2026-12-27",
+   "source": "Euronews",
+   "original": true,
+   "url": "https://euronews.com/2026/12/27/lasting-memories-meet-the-french-film-fans-giving-old-home-movies-a-new-lease-of-life",
+   "image": {
+    "url": "https://images.euronews.com/articles/stories/10/00/62/49/1536x864_cmsv2_896ff5c2-5347-56d3-9046-451b8cc94011-10006249.jpg",
+    "credit": "Associated Press; Nantas and Luciano family archives",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Archivists restoring family films in Antibes, France",
+     "es": "Archivistas restauran películas familiares en Antibes, Francia"
+    }
+   },
+   "title": {
+    "en": "Archivists tour French towns to save the films in people's closets",
+    "es": "Archivistas recorren pueblos de Francia para salvar las películas de familia"
+   },
+   "summary": {
+    "en": "A group called Ofnibus goes from town to town in France, collecting old film reels and video tapes and copying them before they decay. In Antibes it saved 22 hours of footage and showed 30 minutes of it to about 50 residents. One man brought 28 cassettes and found himself as a child, playing Monopoly with his family.",
+    "es": "Un grupo llamado Ofnibus va de pueblo en pueblo por Francia, reúne viejos rollos de película y videocasetes, y los copia antes de que se deterioren. En Antibes salvó 22 horas de grabaciones y mostró 30 minutos a unos 50 vecinos. Un hombre llevó 28 casetes y se encontró a sí mismo de niño, jugando Monopoly con su familia."
+   },
+   "deeper": {
+    "en": "Official archives keep what seemed important at the time: speeches, parades, visits by the famous. Home movies keep the rest. The background of a birthday or a shop opening shows how people dressed, worked, and spoke, and what a street looked like before it was rebuilt. That is why an archivist calls such ordinary scenes valuable history. Time is short, since film shrinks and fades, magnetic tape loses its signal, and the machines that play them are disappearing. A copy also needs its story. Showing the films in the town where they were made lets someone in the audience say who that was.",
+    "es": "Los archivos oficiales guardan lo que parecía importante en su momento: discursos, desfiles, visitas de famosos. Las películas caseras guardan lo demás. El fondo de un cumpleaños o la apertura de una tienda muestran cómo se vestía, trabajaba y hablaba la gente, y cómo era una calle antes de cambiar. Por eso una archivista considera valiosas esas escenas comunes. El tiempo apremia: la película se encoge y se decolora, la cinta magnética pierde su señal y las máquinas que las leen desaparecen. Una copia también necesita su historia. Mostrar las películas en el pueblo donde se hicieron permite que alguien del público diga quién era esa persona."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "apollo-8-nuclear-test-photo",
+   "topic": "arts/photo",
+   "difficulty": 4,
+   "published": "2026-12-27",
+   "source": "PetaPixel",
+   "original": false,
+   "url": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
+   "image": {
+    "url": "https://petapixel.com/assets/uploads/2026/12/Nuclear-Explosion-From-Space-800x420.jpg",
+    "credit": "NASA",
+    "license": "Public Domain",
+    "alt": {
+     "en": "Crescent Earth from Apollo 8 with a small bright spot marked",
+     "es": "La Tierra en creciente desde el Apolo 8, con un punto brillante señalado"
+    }
+   },
+   "title": {
+    "en": "Three Apollo 8 photos appear to show a nuclear test, unnoticed since 1968",
+    "es": "Tres fotos del Apolo 8 parecen mostrar una prueba nuclear de 1968"
+   },
+   "summary": {
+    "en": "On December 27, 1968, as Apollo 8 flew home from the Moon, China tested a hydrogen bomb of about 3 megatons at Lop Nur. Nitarshan Rajkumar, using an AI model to search image archives, found three frames, taken within about 30 seconds, with a fading glow in the right place. Several experts find the match convincing, though it has not been formally reviewed.",
+    "es": "El 27 de diciembre de 1968, mientras el Apolo 8 volvía de la Luna, China probó en Lop Nur una bomba de hidrógeno de unos 3 megatones. Nitarshan Rajkumar, con un modelo de IA para buscar en archivos de imágenes, halló tres fotos tomadas en unos 30 segundos, con un brillo que se apaga en el lugar correcto. Varios expertos ven convincente la coincidencia, aunque no ha tenido una revisión formal."
+   },
+   "deeper": {
+    "en": "A bright dot in an old photo could be a reflection, a scratch, or a cloud. What makes a case is agreement between records that had nothing to do with each other. Seismometers in Kazakhstan timed the blast to the second. The spacecraft's path says which side of Earth it faced. The glow shrinks across three frames, as an explosion's would. Not everything fits at once: NASA's log puts the photos 17 minutes late and names a lens that would imply a far greater distance. Experts think the log is wrong, perhaps because the crew had swapped cameras. The records are now being checked against the picture.",
+    "es": "Un punto brillante en una foto vieja puede ser un reflejo, un rayón o una nube. Lo que sostiene el caso es la coincidencia entre registros que no tenían relación entre sí. Sismómetros en Kazajistán fijaron la hora de la explosión al segundo. La trayectoria de la nave dice qué lado de la Tierra tenía enfrente. El brillo disminuye en las tres fotos, como lo haría una explosión. No todo encaja a la primera: el registro de la NASA ubica las fotos 17 minutos tarde y nombra un lente que implicaría una distancia mucho mayor. Los expertos creen que el registro está mal, quizá porque la tripulación cambió de cámara. Ahora la foto sirve para revisar los registros."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "primroses-on-a-golf-course",
+   "topic": "life/plants",
+   "difficulty": 5,
+   "published": "2026-12-18",
+   "source": "Botany One",
+   "original": false,
+   "url": "https://www.botany.one/scientists-hit-a-hole-in-one-for-plant-conservation/",
+   "image": {
+    "url": "https://storage.ghost.io/c/2e/eb/2eeb2fa9-78ad-4718-9c6b-8b5b05545bf6/content/images/2026/12/compressed-3_2-q26-1796927047243.jpg",
+    "credit": "Mathieu Gilbert, via iNaturalist",
+    "license": "CC BY-NC 4.0",
+    "alt": {
+     "en": "Wild primroses in flower in Namur, Belgium",
+     "es": "Prímulas silvestres en flor en Namur, Bélgica"
+    }
+   },
+   "title": {
+    "en": "A Belgian golf course became a refuge that reconnects wild primroses",
+    "es": "Un campo de golf belga se volvió un refugio que reconecta prímulas silvestres"
+   },
+   "summary": {
+    "en": "Wild primroses in Belgium survive in small, scattered patches along ditches and roads, too far apart to exchange pollen. Between 2007 and 2013 scientists moved plants from several of them to five spots on a 36-hole golf course. The new groups nearly doubled the number of plants in the local network and now supply about a third of its breeding plants.",
+    "es": "Las prímulas silvestres de Bélgica sobreviven en grupos pequeños y dispersos junto a zanjas y caminos, demasiado lejos para intercambiar polen. Entre 2007 y 2013, unos científicos llevaron plantas de varios de ellos a cinco puntos de un campo de golf de 36 hoyos. Los nuevos grupos casi duplicaron las plantas de la red local y hoy aportan cerca de un tercio de las reproductoras."
+   },
+   "deeper": {
+    "en": "A primrose cannot fertilize itself, so a lonely one is a dead end. Most of its pollen travels no more than about 90 meters, and ants carry its seeds only a few meters. A field of crops between two patches is therefore a wall. The scientists treated the problem as a matter of spacing: put new groups close enough to act as stepping stones, and mix plants from different places so that rare gene variants are not lost. They estimate that a group needs at least 95 flowering adults to have a 90 percent chance of lasting. The edges of a golf course, where nobody plows, turned out to serve.",
+    "es": "Una prímula no puede fecundarse a sí misma, así que una planta sola no tiene futuro. Casi todo su polen viaja menos de unos 90 metros, y las hormigas llevan sus semillas solo unos metros. Un cultivo entre dos grupos es, por tanto, un muro. Los científicos lo trataron como un problema de distancias: poner grupos nuevos lo bastante cerca para servir de escalones, y mezclar plantas de distintos lugares para no perder variantes genéticas raras. Calculan que un grupo necesita al menos 95 adultas en flor para tener un 90 por ciento de probabilidad de durar. Los bordes de un campo de golf, donde no se ara, resultaron útiles."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "soft-robot-compound-steam",
+   "topic": "tech/robots",
+   "difficulty": 4,
+   "published": "2026-11-18",
+   "source": "UC San Diego",
+   "original": true,
+   "url": "https://today.ucsd.edu/story/the-fastest-soft-robot-ever-built-doesnt-need-electronics-to-function",
+   "image": {
+    "url": "https://today.ucsd.edu/teaser_uploads/_social/UCSD-JacobsSchool-2608-Tolley-Hexapod_speeder-07747-8MP.jpg",
+    "credit": "David Baillot/University of California San Diego",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Six-legged soft robot running on sand",
+     "es": "Robot blando de seis patas corriendo sobre arena"
+    }
+   },
+   "title": {
+    "en": "A rubbery robot with no electronics runs on an idea from steam engines",
+    "es": "Un robot blando sin electrónica corre con una idea de las máquinas de vapor"
+   },
+   "summary": {
+    "en": "Engineers at UC San Diego printed a six-legged robot in one piece from a single soft material. Compressed air alone works its legs, at up to 4.72 meters per second, over 100 times faster than their 2022 version. It crosses sand and gravel, goes down stairs, and swims. For now it must stay tied by a hose to an air compressor.",
+    "es": "Ingenieros de la Universidad de California en San Diego imprimieron un robot de seis patas en una sola pieza y con un solo material blando. El aire comprimido basta para mover sus patas, a hasta 4.72 metros por segundo, más de 100 veces más rápido que su versión de 2022. Cruza arena y grava, baja escaleras y nada. Por ahora depende de una manguera conectada a un compresor."
+   },
+   "deeper": {
+    "en": "High-pressure air makes legs move faster, but air released while still under pressure is wasted work. Steam engineers met the same problem in the 1800s and solved it by using the steam twice: a small cylinder took the first push, a larger one took what was left. This robot does that with air. Small chambers at high pressure flip its valves, and larger ones at lower pressure swing the legs. The valves are part of the soft body, so timing comes from shape instead of a chip. That suits places where electronics fail, such as strong radiation or magnetic fields.",
+    "es": "El aire a alta presión mueve las patas más rápido, pero el que se suelta aún con presión es trabajo perdido. Los ingenieros del vapor enfrentaron lo mismo en el siglo XIX y lo resolvieron usando el vapor dos veces: un cilindro pequeño recibía el primer empuje y uno mayor aprovechaba el resto. Este robot hace eso con aire. Unas cámaras pequeñas a alta presión accionan las válvulas, y otras más grandes a menor presión mueven las patas. Las válvulas son parte del cuerpo blando, así que el ritmo surge de la forma y no de un chip. Eso conviene donde la electrónica falla, como con radiación intensa o campos magnéticos fuertes."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "macmahon-squares-count",
+   "topic": "math/puzzles",
+   "difficulty": 6,
+   "published": "2026-12-07",
+   "source": "The Aperiodical",
+   "original": true,
+   "url": "https://aperiodical.com/2026/12/superdominoes-a-mathsjam-talk/",
+   "image": {
+    "url": "https://aperiodical.com/wp-content/uploads/2026/11/c1111-b4220.png",
+    "credit": "Peter Rowlett, The Aperiodical",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Eight triangular tiles joined so that touching edges match in color",
+     "es": "Ocho fichas triangulares unidas de modo que los bordes coinciden en color"
+    }
+   },
+   "title": {
+    "en": "A tile puzzle said to have one solution turned out to have 12,261",
+    "es": "Un rompecabezas con supuesta solución única resultó tener 12,261"
+   },
+   "summary": {
+    "en": "In 1921 Percy MacMahon stretched the domino into two dimensions: triangles and squares whose edges carry colors that must match. With three colors there are 24 different squares. Martin Gardner told readers in 1961 that they fit a 4 by 6 rectangle, with one color all around, in just one way. A count in 1964 found 12,261. Peter Rowlett retells the story.",
+    "es": "En 1921, Percy MacMahon llevó el dominó a dos dimensiones: triángulos y cuadrados con bordes de colores que deben coincidir. Con tres colores hay 24 cuadrados distintos. Martin Gardner dijo a sus lectores en 1961 que cabían en un rectángulo de 4 por 6, con un solo color en todo el borde, de una única manera. Un conteo de 1964 halló 12,261. Peter Rowlett cuenta la historia."
+   },
+   "deeper": {
+    "en": "Why 24? Each of four edges takes one of three colors, giving 81 painted squares, but turning a tile does not make it new. A shortcut called Burnside's lemma averages how many paintings each turn leaves unchanged: 81 for no turn, 3 for a quarter turn, 9 for a half turn, and 3 for three quarters. The sum is 96, and 96 divided by 4 is 24. Finding layouts is another matter. No formula gives their number; you try tiles, retreat from dead ends, and try again. One solution found by hand can feel unique, simply because the second takes so long to find.",
+    "es": "¿Por qué 24? Cada uno de los cuatro bordes lleva uno de tres colores, lo que da 81 cuadrados pintados, pero girar una ficha no la hace nueva. Un atajo llamado lema de Burnside promedia cuántas pinturas deja igual cada giro: 81 sin girar, 3 con un cuarto de vuelta, 9 con media vuelta y 3 con tres cuartos. La suma es 96, y 96 entre 4 es 24. Hallar los acomodos es otra cosa. Ninguna fórmula conocida da su número; se prueban fichas, se retrocede ante un callejón sin salida y se intenta de nuevo. Una solución hallada a mano puede parecer única, solo porque la segunda tarda mucho en aparecer."
+   },
+   "added": "2026-12-30"
+  },
+  {
+   "id": "1607-flood-pamphlets",
+   "topic": "arts/books",
+   "difficulty": 4,
+   "published": "2026-10-28",
+   "source": "The Public Domain Review",
+   "original": true,
+   "url": "https://publicdomainreview.org/essay/wonderful-weather/",
+   "image": {
+    "url": "https://pdr-assets.b-cdn.net/essays/wonderful-weather/02-bim_early-english-books-1475-1640_gods-warning-to-his-peop_england-appendix_1607_0000-edit-image2.jpg",
+    "credit": "Internet Archive, via The Public Domain Review",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Woodcuts of the flood from a 1607 pamphlet",
+     "es": "Grabados de la inundación en un folleto de 1607"
+    }
+   },
+   "title": {
+    "en": "After a flood in 1607, English printers sold disaster as a sermon",
+    "es": "Tras una inundación en 1607, los impresores ingleses vendieron el desastre"
+   },
+   "summary": {
+    "en": "On January 30, 1607, the sea flooded about 518 square kilometers around the Bristol Channel and killed some 2,000 people. Pamphlets soon followed. They called it a warning from God, then told of a milkmaid rescued from a bank and a man whose floating roof took him to the very town he meant to visit. Erik Crnkovich traces how piety and appetite for oddities sold together.",
+    "es": "El 30 de enero de 1607, el mar inundó unos 518 kilómetros cuadrados alrededor del canal de Bristol y mató a unas 2,000 personas. Pronto aparecieron los folletos. Lo llamaban una advertencia de Dios y luego contaban de una lechera rescatada en un montículo y de un hombre cuyo techo flotante lo llevó al pueblo que pensaba visitar. Erik Crnkovich muestra cómo la devoción y el gusto por lo raro se vendían juntos."
+   },
+   "deeper": {
+    "en": "Before newspapers, a reader had few ways to check a story from far away, so writers built trust in other ways. A 1583 pamphlet about wheat falling from the sky listed witnesses by name and trade, and the higher a witness's rank, the better. The moral lesson did a job too: it gave a respectable reason to print and buy something thrilling. The recipe is familiar. A true disaster draws readers, small human scenes keep them, and a lesson excuses the pleasure. Yet these sheets are also among our best records of the flood, which is why historians must read them twice, for the event and for the sale.",
+    "es": "Antes de los periódicos, un lector tenía pocas formas de comprobar una historia lejana, así que los autores ganaban confianza de otro modo. Un folleto de 1583 sobre trigo caído del cielo daba el nombre y el oficio de los testigos, y cuanto mayor su rango, mejor. La moraleja también cumplía una función: daba una razón respetable para imprimir y comprar algo emocionante. La receta es conocida. Un desastre real atrae lectores, las pequeñas escenas humanas los retienen y una lección disculpa el placer. Pero estas hojas también dan testimonio de la inundación, y por eso hay que leerlas dos veces: por el hecho y por la venta."
+   },
+   "added": "2026-12-30"
+  },
   {
    "id": "welopoai-triple-star",
    "topic": "space/stars",
