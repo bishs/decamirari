@@ -1,6 +1,454 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "id": "andromeda-merger-gaia-dr4",
+   "topic": "space/cosmology",
+   "difficulty": 7,
+   "published": "2026-12-08",
+   "source": "arXiv (Wu, Huang and Zhang)",
+   "original": true,
+   "url": "https://arxiv.org/abs/2612.10982",
+   "image": null,
+   "title": {
+    "en": "New star measurements raise the odds that Andromeda will merge with us",
+    "es": "Nuevas mediciones elevan la probabilidad de que Andrómeda se una a nosotros"
+   },
+   "summary": {
+    "en": "Astronomers used the Gaia telescope's newest data to track 1,713 bright stars in the Andromeda galaxy. Its sideways motion comes out at only about 19 kilometers per second, so it is heading almost straight at the Milky Way. In their model the two merge within 10 billion years in 94 percent of runs, most often about 5 billion years from now. The paper is a preprint.",
+    "es": "Unos astrónomos usaron los datos más recientes del telescopio Gaia para seguir 1,713 estrellas brillantes de la galaxia de Andrómeda. Su movimiento lateral resulta de apenas unos 19 kilómetros por segundo, así que viene casi de frente hacia la Vía Láctea. En su modelo, ambas se unen antes de 10,000 millones de años en el 94 por ciento de las simulaciones, casi siempre en unos 5,000 millones. Es un estudio preliminar."
+   },
+   "deeper": {
+    "en": "Speed toward us is easy to measure, since it shifts the color of starlight. Sideways speed is the hard part. At Andromeda's distance it shows up as a drift of a few dozen millionths of an arcsecond a year, so tiny that thousands of stars must be averaged and checked against distant quasars that do not appear to move. That small number decides the future: enough sideways motion and the galaxies swing past, too little and they fall together. Two neighbors, the Triangulum galaxy and the Large Magellanic Cloud, also tug on the path. Even in a merger, stars are so far apart that few would ever collide.",
+    "es": "La velocidad hacia nosotros es fácil de medir, porque cambia el color de la luz. La lateral es la parte difícil. A la distancia de Andrómeda aparece como una deriva de unas decenas de millonésimas de segundo de arco por año, tan pequeña que hay que promediar miles de estrellas y compararlas con cuásares lejanos que no parecen moverse. Ese número decide el futuro: con suficiente movimiento lateral las galaxias se esquivan; con poco, caen una hacia la otra. Dos vecinas, la galaxia del Triángulo y la Gran Nube de Magallanes, también tiran de la ruta. Incluso en una fusión, las estrellas están tan separadas que muy pocas chocarían."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "lightning-breaks-into-pieces",
+   "topic": "earth/weather",
+   "difficulty": 5,
+   "published": "2026-12-18",
+   "source": "Nautilus",
+   "original": false,
+   "url": "https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734",
+   "image": {
+    "url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-strikes.jpg",
+    "credit": "Ding et al., Geophysical Research Letters (2026)",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Ultraviolet images of lightning strokes",
+     "es": "Imágenes ultravioleta de descargas de un rayo"
+    }
+   },
+   "title": {
+    "en": "Seen in ultraviolet, a lightning bolt breaks into pulsing pieces",
+    "es": "Visto en ultravioleta, un rayo se parte en trozos que laten"
+   },
+   "summary": {
+    "en": "A lightning bolt looks like one unbroken line. Ultraviolet cameras caught two flashes that struck about 300 meters away, and in 14 of their 15 strokes the channel split into separate glowing sections that brightened and faded. This happened just after the main surge of current. Near the ground a bright blob also swelled and shrank, and nobody knows why.",
+    "es": "Un rayo parece una sola línea continua. Unas cámaras ultravioleta captaron dos relámpagos que cayeron a unos 300 metros, y en 14 de sus 15 descargas el canal se dividió en tramos luminosos que se encendían y apagaban. Ocurrió justo después de la principal oleada de corriente. Cerca del suelo, además, una mancha brillante crecía y se encogía, y nadie sabe por qué."
+   },
+   "deeper": {
+    "en": "What you see depends on the light you choose. Visible light shows the whole hot channel, so it hides uneven parts. Ultraviolet comes from the most energetic spots, but air absorbs it quickly, which is why a strike so close to the instruments was a stroke of luck. A flash is really several strokes running down the same path within a fraction of a second, and here the later ones pulsed longer. The researchers suspect the hot core is interacting with the sheath of electric charge around it. Two flashes cannot show how common this is, but they show the picture was too simple.",
+    "es": "Lo que ves depende de la luz que eliges. La luz visible muestra todo el canal caliente, y así oculta las partes desiguales. La ultravioleta viene de los puntos más energéticos, pero el aire la absorbe pronto, y por eso fue una suerte que cayera tan cerca de los instrumentos. Un relámpago es en realidad una serie de descargas que bajan por el mismo camino en una fracción de segundo, y aquí las últimas latieron más tiempo. Los investigadores sospechan que el núcleo caliente interactúa con la envoltura de carga eléctrica que lo rodea. Dos relámpagos no dicen qué tan común es, pero sí que la imagen era demasiado simple."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "maps-of-highways-never-built",
+   "topic": "earth/maps",
+   "difficulty": 3,
+   "published": "2026-11-05",
+   "source": "Library of Congress",
+   "original": true,
+   "url": "https://blogs.loc.gov/maps/2026/11/the-national-highways-association-and-maps-of-good-roads-not-taken/",
+   "image": {
+    "url": "https://blogs.loc.gov/maps/files/2026/11/car-in-mud.jpg",
+    "credit": "Detroit Publishing Company, Library of Congress",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "An early car stuck in deep mud",
+     "es": "Un automóvil antiguo atascado en el lodo"
+    }
+   },
+   "title": {
+    "en": "A car enthusiast mapped a US highway network decades before it existed",
+    "es": "Un entusiasta del automóvil trazó autopistas décadas antes de que existieran"
+   },
+   "summary": {
+    "en": "In 1911 most American roads were dirt. The engineer Charles Henry Davis founded a group that year to demand 50,000 miles of national highways, and it printed nearly 500 maps of roads that did not exist. Small notes warned that the routes were only tentative. The Library of Congress now holds 136 of the maps. The interstate system came in 1956, after Davis had died.",
+    "es": "En 1911 casi todos los caminos de Estados Unidos eran de tierra. El ingeniero Charles Henry Davis fundó ese año un grupo para exigir 80,000 kilómetros de carreteras nacionales, que imprimió casi 500 mapas de rutas inexistentes. Unas notas pequeñas advertían que eran provisionales. La Biblioteca del Congreso conserva 136. El sistema interestatal llegó en 1956, cuando Davis ya había muerto."
+   },
+   "deeper": {
+    "en": "We trust maps to describe what is there, which makes them good at arguing for what is not. A line drawn between two towns looks like a plan already agreed, and each town on it gains a reason to want it built. Davis also mailed some 15 million pamphlets and letters, but a pamphlet asks to be believed while a map simply shows. Yet Congress chose another path. From 1916 it gave matching funds for the states' own roads instead of building national ones. A historian of the highways later said Davis went from being ahead of his time to being past it.",
+    "es": "Confiamos en que los mapas describen lo que hay, y por eso son buenos para defender lo que no hay. Una línea entre dos pueblos parece un plan ya acordado, y cada pueblo de la ruta gana un motivo para quererla. Davis también envió unos 15 millones de folletos y cartas, pero un folleto pide que le crean, mientras que un mapa simplemente muestra. El Congreso, sin embargo, eligió otro camino. Desde 1916 aportó fondos para que los estados hicieran sus propias carreteras, en vez de construir unas nacionales. Un historiador de las autopistas dijo después que Davis pasó de adelantarse a su tiempo a quedarse atrás."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "oahu-sharks-rays-baseline",
+   "topic": "life/ocean",
+   "difficulty": 3,
+   "published": "2026-12-04",
+   "source": "University of Hawaii, via EurekAlert",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1154679",
+   "image": {
+    "url": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/340eda16-430a-40a1-b81b-1d7e27fb50c4/Rendition/thumbnail/Content/Public",
+    "credit": "HIMB Shark Research Lab",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Young tiger shark approaching a baited camera off Oahu",
+     "es": "Tiburón tigre joven se acerca a una cámara con carnada en Oahu"
+    }
+   },
+   "title": {
+    "en": "Cameras on the seafloor counted Oahu's sharks, and rays stole the show",
+    "es": "Cámaras en el fondo contaron tiburones en Oahu, y las rayas dieron la sorpresa"
+   },
+   "summary": {
+    "en": "Researchers lowered baited cameras at 283 spots around the Hawaiian island of Oahu and watched 554 hours of video. They counted 489 animals from 12 species. Nearly half were rays, and the Hawaiian brown stingray appeared most often. Many young sandbar sharks turned up on the windward coast, which suggests a nursery. It is the first island-wide count since Hawaii banned killing sharks in 2022.",
+    "es": "Unos investigadores bajaron cámaras con carnada en 283 puntos alrededor de la isla hawaiana de Oahu y vieron 554 horas de video. Contaron 489 animales de 12 especies. Casi la mitad eran rayas, y la raya parda hawaiana fue la más frecuente. En la costa de barlovento había muchos tiburones trozo jóvenes, lo que sugiere una zona de crianza. Es el primer conteo de toda la isla desde que Hawái prohibió matar tiburones en 2022."
+   },
+   "deeper": {
+    "en": "You cannot say whether a law is working unless you know where things stood when it began. That starting line is called a baseline, and here it was missing. Older numbers came mostly from programs in the last century that killed sharks by the thousands and paid little attention to rays. Paired cameras fix two problems at once: like two eyes, they judge distance, so an animal's length can be measured without catching it, and length tells young from adult. The bait draws hungry animals, so this is a comparison of places and years, not a full census. It also covers just one winter season.",
+    "es": "No se puede saber si una ley funciona sin conocer cómo estaban las cosas cuando empezó. Ese punto de partida se llama línea base, y aquí faltaba. Los números anteriores venían sobre todo de programas del siglo pasado que mataban tiburones por miles y casi no miraban las rayas. Las cámaras en pareja resuelven dos problemas: como dos ojos, calculan la distancia, y así miden al animal sin capturarlo; el largo distingue a jóvenes de adultos. La carnada atrae a los hambrientos, de modo que sirve para comparar lugares y años, no como censo completo. Además, cubre una sola temporada de invierno."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "chlorinated-alumina-surface-dipole",
+   "topic": "physics/chemistry",
+   "difficulty": 8,
+   "published": "2026-12-15",
+   "source": "University of Oklahoma",
+   "original": true,
+   "url": "https://www.ou.edu/news/articles/2026/december/ou-researchers-reshape-understanding-of-widely-used-chemical-catalyst",
+   "image": null,
+   "title": {
+    "en": "A common refinery catalyst does not work the way chemists assumed",
+    "es": "Un catalizador común en las refinerías no funciona como se creía"
+   },
+   "summary": {
+    "en": "Refineries add chlorine to aluminum oxide to help reshape gasoline molecules. The usual explanation was that chlorine makes the surface a stronger acid. A team from the University of Oklahoma and Phillips 66 found that it does not: giving up a proton costs the same energy with or without it. Instead, chlorine steadies the short-lived, charged stage in the middle of the reaction.",
+    "es": "Las refinerías añaden cloro al óxido de aluminio para ayudar a transformar las moléculas de la gasolina. La explicación habitual era que el cloro hace más ácida la superficie. Un equipo de la Universidad de Oklahoma y Phillips 66 halló que no es así: ceder un protón cuesta la misma energía con cloro o sin él. Lo que hace es estabilizar la etapa breve y cargada que ocurre a mitad de la reacción."
+   },
+   "deeper": {
+    "en": "A reaction is like crossing a mountain pass, and a catalyst lowers the pass. Its top is the transition state, an arrangement that exists only for an instant. In this reaction it carries a positive charge. The team argues that the chlorinated surface responds to that charge by shifting its own, forming a small dipole, with one end more negative, that holds the passing molecule a little more firmly. A stronger acid should also have gripped bases more tightly, and it did not, which was the telling clue. If the lesson holds elsewhere, designers should tune how a surface reacts to charge, not just how acidic it is.",
+    "es": "Una reacción es como cruzar un paso de montaña, y un catalizador baja ese paso. La cima es el estado de transición, un arreglo que existe solo un instante. En esta reacción tiene carga positiva. El equipo sostiene que la superficie con cloro responde a esa carga desplazando la suya y forma un pequeño dipolo, con un extremo más negativo, que sujeta un poco mejor a la molécula que pasa. Un ácido más fuerte también habría retenido con más fuerza a las bases, y no ocurrió; esa fue la pista clave. Si la lección vale en otros casos, convendrá ajustar cómo reacciona una superficie a la carga y no solo su acidez."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "number-2027-facts",
+   "topic": "math/numbers",
+   "difficulty": 4,
+   "published": "2026-12-30",
+   "source": "Tanya Khovanova's Math Blog",
+   "original": true,
+   "url": "https://blog.tanyakhovanova.com/2026/12/happy-2027/",
+   "image": null,
+   "title": {
+    "en": "The new year's number is prime, and its digits hide two squares",
+    "es": "El número del nuevo año es primo y sus cifras esconden dos cuadrados"
+   },
+   "summary": {
+    "en": "The number 2027 is prime, and so is 2029, which makes them twin primes. Tanya Khovanova adds stranger facts. Cut 2027 into its two-digit pieces, 20, 02, and 27, and they add up to 49, or 7 squared. Add every shorter piece, from single digits to three, and you get 289, or 17 squared. It is also 3 squared plus 13 squared plus 43 squared.",
+    "es": "El número 2027 es primo, y también lo es 2029, así que son primos gemelos. Tanya Khovanova añade datos más raros. Si cortas 2027 en trozos de dos cifras, 20, 02 y 27, suman 49, es decir, 7 al cuadrado. Si sumas todos los trozos más cortos, de una a tres cifras, obtienes 289, o 17 al cuadrado. Además, es 3 al cuadrado más 13 al cuadrado más 43 al cuadrado."
+   },
+   "deeper": {
+    "en": "Try the long sum: 2 + 0 + 2 + 7 is 11, the pairs give 49, and 202 + 27 gives 229; together they make 289. Both 7 and 17 are prime, and Khovanova says no other four-digit number does this. Is that deep? Probably not. Facts about digits depend on our habit of counting in tens, and in another base they would vanish. Being prime is different, since no way of writing 2027 can change it. The game is still good practice: you invent a property, search for numbers that have it, and learn how rare a coincidence must be before it deserves surprise.",
+    "es": "Haz la suma larga: 2 + 0 + 2 + 7 da 11, los pares dan 49, y 202 + 27 da 229; juntos son 289. Tanto 7 como 17 son primos, y Khovanova dice que ningún otro número de cuatro cifras cumple esto. ¿Es profundo? Probablemente no. Los datos sobre cifras dependen de nuestra costumbre de contar de diez en diez, y en otra base desaparecerían. Ser primo es distinto: ninguna forma de escribir 2027 lo cambia. Aun así, el juego es buen ejercicio: inventas una propiedad, buscas números que la tengan y aprendes qué tan rara debe ser una coincidencia para merecer sorpresa."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "polygons-inside-a-cube",
+   "topic": "math/geometry",
+   "difficulty": 8,
+   "published": "2026-12-16",
+   "source": "Tanya Khovanova's Math Blog",
+   "original": true,
+   "url": "https://blog.tanyakhovanova.com/2026/12/dots-on-a-cube/",
+   "image": null,
+   "title": {
+    "en": "A cube can hold a regular 12-sided polygon, but never one with 10 or 11",
+    "es": "En un cubo cabe un polígono regular de 12 lados, pero nunca de 10 ni de 11"
+   },
+   "summary": {
+    "en": "Place dots on the surface of a cube so that they form a regular polygon, not all on one face. Any number from 3 to 9 works, and so does 12, but 10, 11, and anything above 12 are impossible. That was shown in 2022. Tanya Khovanova and Ivo David have now counted the possible sizes: three for 7 dots, two for 8, and one each for 9 and 12.",
+    "es": "Pon puntos en la superficie de un cubo de modo que formen un polígono regular, sin que todos estén en una cara. Funciona cualquier número del 3 al 9, y también el 12, pero son imposibles el 10, el 11 y todo lo que pase de 12. Eso se demostró en 2022. Ahora Tanya Khovanova e Ivo David contaron los tamaños posibles: tres para 7 puntos, dos para 8, y uno para 9 y para 12."
+   },
+   "deeper": {
+    "en": "The upper limit takes one line to prove. The polygon lies in a flat plane, and that plane meets each face of the cube in a straight segment. A regular polygon never has three corners in a line, so each of the six faces gets at most two dots, and twice six is 12. To reach it, slice the cube through its center into a regular hexagon and trim the corners evenly. The odd part is the gap. Ten dots would respect the limit, yet no slice of the cube lets them fall evenly. With six or fewer dots there is room to slide, so sizes vary without end.",
+    "es": "El límite superior se prueba en una línea. El polígono está en un plano, y ese plano corta cada cara del cubo en un segmento recto. Un polígono regular nunca tiene tres vértices alineados, así que cada una de las seis caras recibe dos puntos como máximo, y dos por seis son 12. Para lograrlo, corta el cubo por su centro en un hexágono regular y recorta las esquinas por igual. Lo raro es el hueco. Diez puntos respetarían el límite, pero ningún corte del cubo permite repartirlos por igual. Con seis puntos o menos hay espacio para deslizarlos, y los tamaños varían sin fin."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "light-powered-reaction-chips",
+   "topic": "tech/hardware",
+   "difficulty": 5,
+   "published": "2026-11-19",
+   "source": "Stanford Report",
+   "original": true,
+   "url": "https://news.stanford.edu/stories/2026/11/wireless-sensors-chips-chemical-reactions",
+   "image": {
+    "url": "https://news.stanford.edu/__data/assets/image/0027/196335/20261111_song_lin_lab_jg_032.jpg",
+    "credit": "Jim Gensheimer, Stanford University",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Chips smaller than a grain of rice in a reactor block",
+     "es": "Chips más pequeños que un grano de arroz en un bloque de reacción"
+    }
+   },
+   "title": {
+    "en": "Half-millimeter chips report from inside a chemical reaction by laser",
+    "es": "Chips de medio milímetro informan con láser desde dentro de una reacción"
+   },
+   "summary": {
+    "en": "Chemists often run 96 small reactions at once but see only how each one ends. A Stanford team dropped a chip half a millimeter wide into every tube. The chips have no battery or wires: light powers them, and a tiny laser sends out the temperature twice a second. One hour yields nearly 700,000 readings, enough to see when and why a reaction stalls.",
+    "es": "Los químicos suelen hacer 96 reacciones pequeñas a la vez, pero solo ven cómo termina cada una. Un equipo de Stanford puso en cada tubo un chip de medio milímetro. No tienen batería ni cables: la luz les da energía y un láser diminuto envía la temperatura dos veces por segundo. En una hora se obtienen casi 700,000 lecturas, suficientes para ver cuándo y por qué se detiene una reacción."
+   },
+   "deeper": {
+    "en": "Heat is a good gossip. Making and breaking bonds releases or absorbs it, so a temperature curve traces how fast a reaction is going without touching the chemistry. Two reactions can end with the same yield, one slow and steady, the other quick and then dead because an impurity poisoned the catalyst. A final measurement cannot tell them apart, but the curve can. It also warns of dangerous heating while the batch is still tiny. The larger aim is data: software that plans experiments learns more from a full story than from its last page. Several authors have ties to the company that makes the chips.",
+    "es": "El calor es buen chismoso. Formar y romper enlaces lo libera o lo absorbe, así que una curva de temperatura muestra a qué ritmo va una reacción sin alterar la química. Dos reacciones pueden terminar con el mismo rendimiento: una lenta y constante, la otra rápida y luego muerta porque una impureza envenenó el catalizador. Una medición final no las distingue, pero la curva sí. También avisa de un calentamiento peligroso cuando la muestra aún es diminuta. El objetivo mayor son los datos: un programa que planea experimentos aprende más de la historia completa que de su última página. Varios autores tienen vínculos con la empresa que fabrica los chips."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "chris-curry-acorn-story",
+   "topic": "tech/retro",
+   "difficulty": 3,
+   "published": "2026-12-15",
+   "source": "Hackaday",
+   "original": true,
+   "url": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
+   "image": {
+    "url": "https://hackaday.com/wp-content/uploads/2026/12/1280px-BBC_Micro_classroom_National_Museum_of_Computing.jpg?w=800",
+    "credit": "Marcin Wichary, via Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "alt": {
+     "en": "Classroom of BBC Micro computers at the National Museum of Computing",
+     "es": "Aula con computadoras BBC Micro en el National Museum of Computing"
+    }
+   },
+   "title": {
+    "en": "The co-founder of Acorn, whose computers filled British schools, has died",
+    "es": "Muere el cofundador de Acorn, cuyas computadoras llenaron escuelas británicas"
+   },
+   "summary": {
+    "en": "Christopher Curry died on December 10 at age 80. With Hermann Hauser he started the company that became Acorn in 1978, and its BBC Micro turned into the computer many British children learned on. Before that he worked for Clive Sinclair, where he helped make a pocket calculator last on tiny batteries by switching its chip on and off very quickly.",
+    "es": "Christopher Curry murió el 10 de diciembre a los 80 años. Con Hermann Hauser creó en 1978 la empresa que sería Acorn, y su BBC Micro fue la computadora con la que aprendieron muchos niños británicos. Antes trabajó para Clive Sinclair, donde ayudó a que una calculadora de bolsillo durara con pilas diminutas al encender y apagar su chip muy rápido."
+   },
+   "deeper": {
+    "en": "The calculator trick deserves a second look. The chip needed far more power than a slim case could supply, yet it did not need it all the time. Its circuits held their state for a moment after the power went off, so short pulses were enough, and the average use fell sharply. Phones save energy with the same idea today. Acorn later designed its own processor, the ARM, first sold in a full computer in 1987. Acorn itself faded, but descendants of that design now run nearly every smartphone. A machine made for classrooms ended up shaping what is in most people's pockets.",
+    "es": "El truco de la calculadora merece otra mirada. El chip necesitaba mucha más energía de la que cabía en un estuche delgado, pero no la necesitaba todo el tiempo. Sus circuitos conservaban su estado un momento después del apagado, así que bastaban pulsos cortos y el consumo medio caía mucho. Los teléfonos ahorran energía hoy con la misma idea. Acorn diseñó después su propio procesador, el ARM, vendido por primera vez en una computadora completa en 1987. Acorn se apagó, pero los descendientes de ese diseño mueven casi todos los teléfonos inteligentes. Una empresa de computadoras para el aula terminó influyendo en lo que casi todos llevan en el bolsillo."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "egypt-politeness-strategy",
+   "topic": "history/ancient",
+   "difficulty": 5,
+   "published": "2026-12-02",
+   "source": "Archaeology News",
+   "original": false,
+   "url": "https://archaeologymag.com/2026/12/ancient-egyptians-used-politeness-as-a-strategy/",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/egyptians-politeness-strategy-1.jpg",
+    "credit": "Metropolitan Museum of Art",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Carved scene from the Old Kingdom tomb of Perneb",
+     "es": "Escena tallada de la tumba de Perneb, del Reino Antiguo"
+    }
+   },
+   "title": {
+    "en": "Workers carved in Egyptian tombs speak kindly, because owners wanted it",
+    "es": "Los obreros tallados en tumbas egipcias hablan con cortesía por encargo"
+   },
+   "summary": {
+    "en": "In Egyptian tombs from more than 4,000 years ago, short lines of speech run beside scenes of daily work. Laborers chat, offer help, and urge each other on. Egyptologist Aurore Motte argues that none of it is spontaneous: wealthy tomb owners chose the words to show how loyal workers should sound. She also sees politeness being used as a tool to get things done.",
+    "es": "En tumbas egipcias de hace más de 4,000 años, unas líneas breves de diálogo acompañan escenas de trabajo. Los obreros conversan, se ofrecen ayuda y se apuran unos a otros. La egiptóloga Aurore Motte sostiene que nada es espontáneo: los ricos dueños de las tumbas eligieron las palabras para mostrar cómo debían sonar unos trabajadores leales. También ve la cortesía como herramienta para lograr cosas."
+   },
+   "deeper": {
+    "en": "Politeness is hard to dig up. You can translate every word of an order and still miss whether it was warm, curt, or mocking, because that depends on who is speaking to whom. The new book borrows methods from the study of live conversation and tries them on letters, stories, prayers, and notes to the dead across some 2,000 years. The tomb captions show both the promise and the trap. They sound like overheard talk, and Motte compares them to a carefully chosen social media feed. So they tell us little about real laborers, but a lot about what their employers liked to imagine.",
+    "es": "La cortesía es difícil de excavar. Puedes traducir cada palabra de una orden y no saber si era cálida, seca o burlona, porque eso depende de quién le habla a quién. El nuevo libro toma métodos del estudio de la conversación viva y los prueba con cartas, relatos, oraciones y mensajes a los muertos de unos 2,000 años. Los textos de las tumbas muestran la promesa y la trampa. Suenan a charla escuchada al pasar, y Motte los compara con una cuenta de redes sociales bien seleccionada. Dicen poco sobre los obreros reales, pero mucho sobre lo que a sus patrones les gustaba imaginar."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "bayaka-music-recognition-game",
+   "topic": "arts/music",
+   "difficulty": 4,
+   "published": "2026-12-17",
+   "source": "University of Amsterdam",
+   "original": true,
+   "url": "https://www.uva.nl/en/news/2026/music-game-with-hunter-gatherer-community-in-congo-helps-uncover-the-origins-of-musicality",
+   "image": {
+    "url": "https://cdn.sanity.io/images/0ope76lk/production/5ed0ebbe35eb0f90ec99da1988c4c0bf4e2510d4-5712x4284.jpg?w=1200",
+    "credit": "University of Amsterdam",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Scene from the BaYaka community in the Republic of the Congo",
+     "es": "Escena de la comunidad bayaka en la República del Congo"
+    }
+   },
+   "title": {
+    "en": "Children in a Congo forest know a song from a fraction of a second",
+    "es": "Niños de una selva del Congo reconocen una canción en una fracción de segundo"
+   },
+   "summary": {
+    "en": "Researchers made a game for BaYaka children, whose community lives by hunting and gathering in the Republic of the Congo. When the children recognized a familiar song, they copied a dance move. They managed even with clips lasting a fraction of a second. Distorting the melody and changing the rhythm made about the same difference, which suggests that they lean on several clues at once.",
+    "es": "Unos investigadores crearon un juego para niños bayakas, cuya comunidad vive de la caza y la recolección en la República del Congo. Cuando reconocían una canción conocida, imitaban un paso de baile. Lo lograban incluso con fragmentos de una fracción de segundo. Distorsionar la melodía y cambiar el ritmo tuvo casi el mismo efecto, lo que sugiere que se apoyan en varias pistas a la vez."
+   },
+   "deeper": {
+    "en": "In a fraction of a second there is hardly time for a tune or a beat. What remains is the color of the sound, the mix of voices and instruments that makes one recording unlike another. Recognizing that means memory stores more than notes. Most studies of musical listening use students in wealthy countries, so it is hard to tell a human trait from a habit of schooling and radio. The design matters too: a dance needs no written instructions, so the task tests listening, not test-taking. One community cannot speak for everyone, and the announcement does not say how many children took part.",
+    "es": "En una fracción de segundo casi no hay tiempo para una melodía ni un compás. Lo que queda es el color del sonido, la mezcla de voces e instrumentos que distingue una grabación de otra. Reconocerlo significa que la memoria guarda más que notas. La mayoría de los estudios sobre escucha musical usan estudiantes de países ricos, y es difícil separar un rasgo humano de un hábito de la escuela y la radio. El diseño también importa: un baile no necesita instrucciones escritas, así que la prueba mide la escucha y no la habilidad para hacer exámenes. Una comunidad no habla por todas, y el anuncio no dice cuántos niños participaron."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "pay-gaps-weaken-unions",
+   "topic": "mind/economics",
+   "difficulty": 6,
+   "published": "2026-12-24",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/images/202612/MIT-InequalityLabor-01.jpg",
+    "credit": "Getty Images, via MIT News",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Two stacks of coins, one taller than the other",
+     "es": "Dos pilas de monedas, una más alta que la otra"
+    }
+   },
+   "title": {
+    "en": "When members' pay drifts apart, unions lose some of their pull",
+    "es": "Cuando los sueldos de sus miembros se separan, los sindicatos pierden fuerza"
+   },
+   "summary": {
+    "en": "After a 2011 Wisconsin law let school districts set teachers' pay one by one, salaries spread out where districts competed for staff. Within three years, union dues per teacher differed by 58 percent between the two kinds of district, largely because the teachers with the biggest raises stopped paying. In a separate test, screenwriters told about pay gaps felt less solidarity.",
+    "es": "Una ley de Wisconsin de 2011 permitió a los distritos escolares fijar el sueldo de cada docente, y las diferencias crecieron donde había competencia por contratar. En tres años, las cuotas sindicales por docente diferían un 58 por ciento entre los dos tipos de distrito, sobre todo porque dejaron de pagar quienes recibieron los mayores aumentos. En otra prueba, guionistas informados de las brechas salariales sintieron menos solidaridad."
+   },
+   "deeper": {
+    "en": "It is known that unions narrow pay gaps. This study asks about the return path: do gaps wear down unions? Simply comparing equal and unequal workplaces would not settle it, since they differ in many ways. The law helped, because it changed pay rules for everyone at once while only some districts had reason to use them. The logic is plain. A union bargains for a shared raise, and someone who can earn more alone gains less from sharing. If both effects are real, they feed each other: weaker unions allow wider gaps, which weaken unions again. The authors ask whether a large enough gap might instead spur action.",
+    "es": "Se sabe que los sindicatos reducen las brechas salariales. Este estudio pregunta por el camino inverso: ¿las brechas desgastan a los sindicatos? Comparar sin más lugares de trabajo iguales y desiguales no lo resolvería, porque difieren en muchas cosas. La ley ayudó: cambió las reglas para todos a la vez, pero solo algunos distritos tenían motivo para usarlas. La lógica es sencilla. Un sindicato negocia un aumento común, y quien puede ganar más por su cuenta obtiene menos al compartir. Si ambos efectos son reales, se alimentan: sindicatos débiles permiten brechas mayores, que los debilitan otra vez. Los autores se preguntan si una brecha muy grande podría, en cambio, impulsar la acción."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "fish-oil-from-engine-heat",
+   "topic": "making/energy",
+   "difficulty": 3,
+   "published": "2026-12-09",
+   "source": "The Maritime Executive / Norwegian SciTech News",
+   "original": true,
+   "url": "https://maritime-executive.com/article/using-waste-heat-to-turn-fish-by-products-into-valuable-marine-oil",
+   "image": {
+    "url": "https://maritime-executive.com/media/images/article/1796754284_6b184b6ca91b3.jpg",
+    "credit": "SINTEF",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Two people from the Norwegian fish oil project",
+     "es": "Dos personas del proyecto noruego de aceite de pescado"
+    }
+   },
+   "title": {
+    "en": "A fishing boat's wasted engine heat could turn scraps into fish oil",
+    "es": "El calor que desperdicia un barco pesquero podría convertir restos en aceite"
+   },
+   "summary": {
+    "en": "Fish guts and trimmings hold valuable oil, but getting it out usually means heating them to 90 degrees Celsius. In factory trials in Norway, 60 degrees worked well. That is cool enough for a ship's engine to supply from heat it now throws away, according to calculations by the research group SINTEF. No boat has the equipment yet, and the cost is still being worked out.",
+    "es": "Las vísceras y recortes del pescado tienen aceite valioso, pero extraerlo suele exigir calentarlos a 90 grados Celsius. En pruebas de fábrica en Noruega, 60 grados dieron buen resultado. Es una temperatura que el motor de un barco podría aportar con el calor que hoy desperdicia, según cálculos del grupo de investigación SINTEF. Ningún barco tiene aún el equipo, y falta calcular el costo."
+   },
+   "deeper": {
+    "en": "An engine turns only part of its fuel into motion. The rest leaves as heat, mostly in cooling water and exhaust. Such heat is plentiful but not very hot, so it is hard to use, which is why lowering the needed temperature matters more than finding more energy. After warming, the scraps go into a centrifuge, a spinning drum that separates light oil from heavier water and solids. The team also tried enzymes that loosen the tissue; they did well at first, but plain heat proved more practical at sea. Working on board has another advantage: fish oil spoils quickly, and fresh scraps give better oil.",
+    "es": "Un motor convierte solo una parte del combustible en movimiento. El resto sale como calor, sobre todo en el agua de enfriamiento y los gases de escape. Ese calor abunda, pero no es muy intenso y cuesta aprovecharlo; por eso bajar la temperatura necesaria importa más que hallar más energía. Tras calentarse, los restos pasan a una centrífuga, un tambor que gira y separa el aceite ligero del agua y los sólidos. El equipo también probó enzimas que aflojan el tejido; al inicio dieron buen resultado, pero el calor solo resultó más práctico. Trabajar a bordo tiene otra ventaja: el aceite se degrada pronto, y los restos frescos dan uno mejor."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "pullman-company-town-maps",
+   "topic": "history/industrial",
+   "difficulty": 4,
+   "published": "2026-12-11",
+   "source": "Library of Congress",
+   "original": true,
+   "url": "https://blogs.loc.gov/maps/2026/12/a-sleeper-hit/",
+   "image": {
+    "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/il/il0000/il0042/color/572100cv.jpg",
+    "credit": "Historic American Buildings Survey, Library of Congress",
+    "license": "Public Domain",
+    "alt": {
+     "en": "Administration building of the Pullman Company in Chicago",
+     "es": "Edificio administrativo de la Pullman Company en Chicago"
+    }
+   },
+   "title": {
+    "en": "Old maps show a railroad car maker building, then losing, its own town",
+    "es": "Mapas antiguos muestran a un fabricante de trenes crear y perder su pueblo"
+   },
+   "summary": {
+    "en": "George Pullman got the idea for his sleeping cars from canal boats he saw as a boy. In the 1880s he built a whole town for his workers near Chicago, and maps from 1862 to 1897 show it rising from empty land. In 1894 he cut wages but kept rents the same. The workers struck, and federal troops ended it. Soon afterward the courts made the company sell the town.",
+    "es": "George Pullman tomó la idea de sus coches cama de los barcos de canal que vio de niño. En la década de 1880 construyó un pueblo entero para sus obreros cerca de Chicago, y mapas de 1862 a 1897 lo muestran surgir de tierras vacías. En 1894 bajó los sueldos, pero no las rentas. Los obreros hicieron huelga y tropas federales le pusieron fin. Poco después, la justicia obligó a la empresa a vender el pueblo."
+   },
+   "deeper": {
+    "en": "A company town joins two bargains in one. Your employer is also your landlord, so a pay cut and an unchanged rent come from the same hand, and quitting means moving. The houses were well built, yet a reporter in 1888 already sensed deep discontent. Fire insurance maps make this visible, since they record each building's walls, use, and layout. The company's other workforce hardly appears on them. Pullman hired formerly enslaved Black men as porters, and in 1925 they organized the Brotherhood of Sleeping Car Porters under A. Philip Randolph. It became a school for the civil rights movement.",
+    "es": "Un pueblo de empresa junta dos tratos en uno. Tu patrón es también tu casero, así que el recorte de sueldo y la renta intacta vienen de la misma mano, y renunciar implica mudarse. Las casas eran buenas, pero un reportero ya percibía un hondo descontento en 1888. Los mapas de seguros contra incendios lo hacen visible, pues registran los muros, el uso y la disposición de cada edificio. Otra parte de su personal casi no aparece en ellos. Pullman contrató como mozos a hombres negros que habían sido esclavizados, y en 1925 se organizaron en un sindicato con A. Philip Randolph. Fue una escuela para el movimiento por los derechos civiles."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "y-chromosome-mammal-tree",
+   "topic": "life/genetics",
+   "difficulty": 7,
+   "published": "2026-12-15",
+   "source": "Texas A&M University, via EurekAlert",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1156154",
+   "image": null,
+   "title": {
+    "en": "The Y chromosome traces mammal family ties back 100 million years",
+    "es": "El cromosoma Y rastrea el parentesco de los mamíferos por 100 millones de años"
+   },
+   "summary": {
+    "en": "The Y chromosome is full of repeated stretches that defeat ordinary sequencing, so studies of the mammal family tree have left it out. Texas A&M scientists used longer reads to compare five old Y genes in 63 species. The tree they drew mostly agrees with earlier ones, and it places tree shrews near primates rather than with rabbits and rodents.",
+    "es": "El cromosoma Y está lleno de tramos repetidos que confunden a la secuenciación común, y por eso los estudios del árbol de los mamíferos lo dejaban fuera. Científicos de Texas A&M usaron lecturas más largas para comparar cinco genes antiguos del Y en 63 especies. El árbol coincide en general con los anteriores y ubica a las tupayas cerca de los primates, no con conejos y roedores."
+   },
+   "deeper": {
+    "en": "Most of our chromosomes come in pairs that trade pieces each generation, so different genes can tell different family histories. About 15 percent of the human genome looks closer to the gorilla's than the chimpanzee's. Most of the Y has no partner to trade with. It passes from father to son almost whole, so its genes should tell one story. One of the five did not: it had picked up sequence from its cousin on the X. The other surprise was where the signal lay. The stretches that do not code for protein were more useful, because they are freer to change and so keep a finer record of time.",
+    "es": "Casi todos nuestros cromosomas vienen en pares que intercambian trozos en cada generación, así que distintos genes pueden contar historias familiares distintas. Cerca del 15 por ciento del genoma humano se parece más al del gorila que al del chimpancé. La mayor parte del Y no tiene con quién intercambiar. Pasa de padre a hijo casi entero, y sus genes deberían contar una sola historia. Uno de los cinco no lo hizo: había tomado secuencia de su pariente en el X. La otra sorpresa fue dónde estaba la señal. Los tramos que no codifican proteínas fueron más útiles, porque cambian con más libertad y guardan un registro más fino del tiempo."
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "failure-gap-underestimate",
+   "topic": "mind/psychology",
+   "difficulty": 4,
+   "published": "2026-12-16",
+   "source": "PsyPost",
+   "original": false,
+   "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
+   "image": null,
+   "title": {
+    "en": "People think things go wrong less often than they really do",
+    "es": "La gente cree que las cosas salen mal menos de lo que ocurre en realidad"
+   },
+   "summary": {
+    "en": "Across more than 30 areas, from breakups and returned purchases to crime and medicines that do not work, about 3,000 volunteers guessed failure rates that were too low. It happened even in sports, where every win is someone's loss. The researchers also checked 2.4 million news stories, posts, and reviews, and point to one cause: people talk about success more openly than failure.",
+    "es": "En más de 30 temas, desde rupturas y compras devueltas hasta delitos y medicinas que no funcionan, unos 3,000 voluntarios calcularon tasas de fracaso demasiado bajas. Ocurrió incluso en los deportes, donde cada victoria es la derrota de alguien. Los investigadores también revisaron 2.4 millones de noticias, mensajes y reseñas, y señalan una causa: se habla más del éxito que del fracaso."
+   },
+   "deeper": {
+    "en": "We estimate how common something is by how easily examples come to mind. That works only if examples reach us fairly, and failures tend to stay quiet. The result matters because of what follows from it. If you think failing is rare, a person who fails looks careless; if you learn it is common, you start asking what is wrong with the system. In experiments with voters, teachers, and managers, seeing the true rates made people less eager to punish and more willing to fix causes. Most volunteers came from Western, educated groups, so other cultures may differ. It may also be a comfort: your own setbacks are more ordinary than they feel.",
+    "es": "Calculamos qué tan común es algo según la facilidad con que recordamos ejemplos. Eso solo sirve si los ejemplos nos llegan por igual, y los fracasos suelen quedarse callados. El resultado importa por sus consecuencias. Si crees que fallar es raro, quien falla parece descuidado; si sabes que es común, empiezas a preguntar qué anda mal en el sistema. En experimentos con votantes, docentes y gerentes, ver las tasas reales redujo las ganas de castigar y aumentó la disposición a corregir causas. La mayoría de los voluntarios eran occidentales con estudios, así que otras culturas pueden diferir. También puede ser un consuelo: tus propios tropiezos son más normales de lo que parecen."
+   },
+   "added": "2026-12-31"
+  },
   {
    "id": "beavers-uralic-languages",
    "topic": "mind/language",
