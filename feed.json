@@ -1,6 +1,470 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "id": "maya-tombs-teotihuacan-force",
+   "topic": "history/ancient",
+   "difficulty": 4,
+   "published": "2026-12-04",
+   "source": "Tulane University",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1154641",
+   "image": {
+    "url": "https://archaeologymag.com/wp-content/uploads/maya-tombs-guatemala-teotihuacan-3.jpg",
+    "credit": "Ruben Salgado Escudero",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Clay masks found in a Maya grave at Chochkitam, Guatemala",
+     "es": "Máscaras de barro halladas en una tumba maya en Chochkitam, Guatemala"
+    }
+   },
+   "title": {
+    "en": "Two untouched Maya royal tombs hint at a takeover from central Mexico",
+    "es": "Dos tumbas reales mayas intactas sugieren una conquista desde Teotihuacan"
+   },
+   "summary": {
+    "en": "Archaeologists in Guatemala found two royal Maya tombs that looters had missed, dated to about 300 to 450 CE. One held a ceramic griddle of the kind used in central Mexico, believed to be the oldest known in the Maya lowlands. At a second site, a deep shaft in a pyramid held about 100 men, women and children, along with green obsidian tied to the distant city of Teotihuacan.",
+    "es": "Unos arqueólogos hallaron en Guatemala dos tumbas reales mayas que los saqueadores habían pasado por alto, de entre los años 300 y 450. Una guardaba un comal de cerámica, que se cree el más antiguo conocido en las tierras bajas mayas. En otro sitio, un pozo profundo dentro de una pirámide contenía a unas 100 personas, entre hombres, mujeres y niños, junto con obsidiana verde vinculada a la lejana ciudad de Teotihuacan."
+   },
+   "deeper": {
+    "en": "The tombs are at La Honradez, a former dynastic capital. One was sealed beneath a tomb that had already been robbed, and it held vessels, shells and a jade pendant of the rain god. The shaft, about 30 feet deep, is at Chochkitam, where the team also counted 98 small plates. Researchers have long argued over whether Teotihuacan influenced the Maya through trade and marriage or by force. The team, led by Francisco Estrada-Belli of Tulane University, thinks these finds favor force. One test is still missing: strontium in the bones and teeth could show whether the dead were local people or foreigners.",
+    "es": "Las tumbas están en La Honradez, antigua capital de una dinastía. Una estaba sellada debajo de otra ya saqueada y contenía vasijas, conchas y un pendiente de jade del dios de la lluvia. El pozo, de unos 9 metros de profundidad, está en Chochkitam, donde el equipo contó además 98 platos pequeños. Hace tiempo que se discute si Teotihuacan influyó en los mayas mediante el comercio y los matrimonios o por la fuerza. El equipo, dirigido por Francisco Estrada-Belli, de la Universidad de Tulane, cree que estos hallazgos apuntan a la fuerza. Falta una prueba: el estroncio de huesos y dientes podría mostrar si los muertos eran locales o extranjeros."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "rutherfurd-glass-plates-online",
+   "topic": "arts/photo",
+   "difficulty": 3,
+   "published": "2026-12-19",
+   "source": "PetaPixel",
+   "original": false,
+   "url": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
+   "image": {
+    "url": "https://petapixel.com/assets/uploads/2026/12/moon-rutherford-2-800x623.jpg",
+    "credit": "Columbia University",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "A 19th-century photograph of the Moon by Lewis Morris Rutherfurd",
+     "es": "Fotografía de la Luna tomada en el siglo XIX por Lewis Morris Rutherfurd"
+    }
+   },
+   "title": {
+    "en": "Some 800 early photographs of the sky, once lost in a closet, are now online",
+    "es": "Unas 800 fotos antiguas del cielo, olvidadas en un armario, ya están en línea"
+   },
+   "summary": {
+    "en": "In the 1800s, the lawyer turned astronomer Lewis Morris Rutherfurd photographed the Moon, the Sun and star clusters from an observatory in Lower Manhattan. His glass plates went to Columbia University, ended up in a closet and were rediscovered in the 1980s. A doctoral student, Anaelle Nadia Roc, has now spent three years digitizing about 800 of them, and anyone can browse them for free.",
+    "es": "En el siglo XIX, Lewis Morris Rutherfurd, abogado convertido en astrónomo, fotografió la Luna, el Sol y cúmulos de estrellas desde un observatorio en el sur de Manhattan. Sus placas de vidrio pasaron a la Universidad de Columbia, acabaron en un armario y se redescubrieron en los años ochenta. Anaelle Nadia Roc, estudiante de doctorado, dedicó tres años a digitalizar unas 800, que ya se pueden ver gratis."
+   },
+   "deeper": {
+    "en": "Before film, astronomers coated sheets of glass with light-sensitive chemicals and exposed them at the telescope. The images are physical objects, so they can crack, flake and gather dirt. Each plate had to be cleaned, and the shorthand notes that came with them had to be deciphered. The collection includes a solar eclipse from May 11, 1860, the Pleiades star cluster in 1867 and a double image of the Moon from 1871. Old plates like these have scientific value as well as charm, because they record what the sky looked like on a given night, long before modern surveys began.",
+    "es": "Antes de la película, los astrónomos cubrían láminas de vidrio con sustancias sensibles a la luz y las exponían en el telescopio. Son objetos físicos, así que pueden agrietarse, descascararse y ensuciarse. Hubo que limpiar cada placa y descifrar las notas abreviadas que las acompañaban. La colección incluye un eclipse solar del 11 de mayo de 1860, el cúmulo de las Pléyades en 1867 y una imagen doble de la Luna de 1871. Estas placas tienen valor científico además de encanto, porque registran cómo se veía el cielo una noche determinada, mucho antes de los sondeos modernos."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "vinyl-sound-from-phone-video",
+   "topic": "making/diy",
+   "difficulty": 5,
+   "published": "2026-12-28",
+   "source": "PetaPixel",
+   "original": false,
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+   "image": {
+    "url": "https://petapixel.com/assets/uploads/2026/12/vinylrecord-photo-deposit-800x420.jpg",
+    "credit": "Depositphotos",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Close view of a vinyl record",
+     "es": "Vista cercana de un disco de vinilo"
+    }
+   },
+   "title": {
+    "en": "A phone camera recovered music from a record without touching it",
+    "es": "La cámara de un teléfono recuperó música de un disco sin tocarlo"
+   },
+   "summary": {
+    "en": "Matt Beton filmed a spinning vinyl record with an iPhone and turned the pictures back into sound. Each groove is about 0.12 millimeters apart and covered only around 10 pixels in the close-up video, yet its wiggles were enough to rebuild a recognizable tune. The quality is poor. One pass captured about 50 grooves in focus, which is roughly 90 seconds of audio.",
+    "es": "Matt Beton filmó con un iPhone un disco de vinilo mientras giraba y convirtió las imágenes de nuevo en sonido. Los surcos están a unos 0.12 milímetros entre sí y cada uno ocupaba apenas unos 10 píxeles en el video de acercamiento, pero sus ondulaciones bastaron para reconstruir una melodía reconocible. La calidad es mala. Una sola pasada captó unos 50 surcos enfocados, cerca de 90 segundos de audio."
+   },
+   "deeper": {
+    "en": "A record stores sound as shape: the groove swings from side to side in the same pattern as the original sound wave. A needle follows those swings, but a camera can measure them too. The challenge is sharpness. The video was shot in 4K at 60 frames per second, with a shutter speed of 1/8000 of a second and a bright LED to freeze the motion, and software then traced the grooves. Playing records with light is not new. Laser turntables exist, and the Library of Congress has a system called IRENE that images fragile discs. What is new here is trying it with an ordinary phone.",
+    "es": "Un disco guarda el sonido como forma: el surco oscila de lado a lado con el mismo patrón que la onda sonora original. Una aguja sigue esas oscilaciones, pero una cámara también puede medirlas. El reto es la nitidez. El video se grabó en 4K a 60 cuadros por segundo, con una velocidad de obturación de 1/8000 de segundo y una luz LED intensa para congelar el movimiento; luego un programa trazó los surcos. Leer discos con luz no es nuevo. Hay tocadiscos láser, y la Biblioteca del Congreso de Estados Unidos tiene un sistema, IRENE, que fotografía discos frágiles. La novedad es intentarlo con un teléfono común."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "babies-beat-ai-language-learning",
+   "topic": "tech/ai",
+   "difficulty": 6,
+   "published": "2026-12-07",
+   "source": "University of Sydney",
+   "original": true,
+   "url": "https://www.sydney.edu.au/news-opinion/news/2026/12/07/human-babies-are-better-than-ai-at-learning-language.html",
+   "image": null,
+   "title": {
+    "en": "AI trained on a child's share of words still falls short on meaning",
+    "es": "La IA entrenada con las palabras que oye un niño aún falla en el significado"
+   },
+   "summary": {
+    "en": "Language models read vastly more words than any child hears, about 50,000 times more by one researcher's estimate. A yearly contest called BabyLM asks teams to train a model on only about 100 million words. In the 2026 round, 44 teams took part. Their models handled grammar rules about as well as the 2023 entries, did worse on meaning, and scored close to chance on advanced reasoning.",
+    "es": "Los modelos de lenguaje leen muchísimas más palabras de las que oye un niño: unas 50,000 veces más, según calcula un investigador. Un concurso anual llamado BabyLM pide a los equipos entrenar un modelo con solo unos 100 millones de palabras. En la edición de 2026 participaron 44 equipos. Sus modelos manejaron las reglas gramaticales casi como los de 2023, pero rindieron peor en significado y quedaron cerca del azar en razonamiento avanzado."
+   },
+   "deeper": {
+    "en": "The contest tests an old question: how much of language can be learned from words alone? In 2023, some small models came near the much larger GPT-3.5 on grammar rules. The 2024 winner did well partly by going over the same text 200 times, which no child does, and when the 2025 rules capped this at 10 passes, results fell below those of 2023. Ideas borrowed from childhood, such as training on baby talk or adding pictures, brought no benefit. The better models also behaved less like people, not more. For Joshua Hartshorne, who wrote the article, it suggests that babies learn in a way that today's AI does not capture.",
+    "es": "El concurso pone a prueba una vieja pregunta: ¿cuánto del lenguaje se puede aprender solo con palabras? En 2023, algunos modelos pequeños se acercaron en reglas gramaticales a GPT-3.5, mucho más grande. El ganador de 2024 destacó en parte por repasar el mismo texto 200 veces, algo que ningún niño hace; cuando en 2025 se limitó a 10 pasadas, los resultados cayeron por debajo de los de 2023. Las ideas tomadas de la infancia, como entrenar con habla infantil o añadir imágenes, no dieron ventaja. Además, los mejores modelos se parecían menos a las personas. Para Joshua Hartshorne, quien firma el artículo, esto sugiere que los bebés aprenden de un modo que la IA actual no capta."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "bennu-magnetic-map",
+   "topic": "space/planets",
+   "difficulty": 8,
+   "published": "2026-12-11",
+   "source": "Eos",
+   "original": true,
+   "url": "https://eos.org/articles/asteroid-dust-records-a-magnetic-map-of-the-early-solar-system",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/bennu-composite-image.jpg",
+    "credit": "NASA",
+    "license": "Public Domain",
+    "alt": {
+     "en": "The asteroid Bennu",
+     "es": "El asteroide Bennu"
+    }
+   },
+   "title": {
+    "en": "Grains from asteroid Bennu kept a record of ancient magnetism",
+    "es": "Granos del asteroide Bennu guardaron un registro de magnetismo antiguo"
+   },
+   "summary": {
+    "en": "Seven small samples brought back from the asteroid Bennu still hold magnetism from the early solar system. Some recorded a weak field of about 5 microteslas. Others recorded about 100, roughly twice as strong as Earth's field today. The minerals locked in the field as they formed with the help of water. An outside expert advises caution, since such estimates can be off by a factor of five.",
+    "es": "Siete muestras pequeñas traídas del asteroide Bennu aún conservan magnetismo del sistema solar primitivo. Algunas registraron un campo débil, de unos 5 microteslas. Otras, de unos 100, cerca del doble del campo actual de la Tierra. Los minerales fijaron ese campo al formarse con ayuda del agua. Una voz experta ajena al estudio pide cautela, porque estas estimaciones pueden errar por un factor de cinco."
+   },
+   "deeper": {
+    "en": "Before the planets formed, the Sun was surrounded by a disk of gas and dust threaded by magnetic fields, which are thought to have helped steer material inward. Minerals such as magnetite and pyrrhotite can preserve a field's strength from the moment they crystallize. To read it, the team from MIT and Harvard slowly erased the magnetism of each half-centimeter sample with alternating magnetic fields rather than heat, which could have altered the minerals. Separate measurements of Bennu material gave about 14 microteslas. The spread of values may mean that the grains formed at different times or places. The results were presented at a conference.",
+    "es": "Antes de que se formaran los planetas, rodeaba al Sol un disco de gas y polvo atravesado por campos magnéticos, que al parecer ayudaron a llevar material hacia el centro. Minerales como la magnetita y la pirrotita pueden conservar la intensidad del campo del momento en que cristalizan. Para leerla, el equipo del MIT y Harvard borró poco a poco el magnetismo de cada muestra de medio centímetro con campos alternos y no con calor, que podría haber alterado los minerales. Otras mediciones de material de Bennu dieron unos 14 microteslas. La variedad de valores puede indicar que los granos se formaron en momentos o lugares distintos. Los resultados se presentaron en un congreso."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "floating-wetlands-lake-decatur",
+   "topic": "making/cities",
+   "difficulty": 3,
+   "published": "2026-12-09",
+   "source": "Eos",
+   "original": true,
+   "url": "https://eos.org/articles/artificial-islands-are-cleaning-an-illinois-lake",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/plants-artificial-floating-wetland.jpg",
+    "credit": "Erin Bauer, Rafael Tinoco, and Susan McIntyre",
+    "license": "Copyrighted",
+    "alt": {
+     "en": "Plants growing on an artificial floating wetland",
+     "es": "Plantas que crecen en un humedal flotante artificial"
+    }
+   },
+   "title": {
+    "en": "Floating gardens are being tested to clean a lake in Illinois",
+    "es": "Prueban jardines flotantes para limpiar un lago en Illinois"
+   },
+   "summary": {
+    "en": "Two small artificial islands have floated on Lake Decatur, Illinois, since June 2025. Native plants grow on them in logs of coconut fiber, with their roots hanging in the water. The roots trap sediment and take up nitrogen and phosphorus, the nutrients that feed algae. Spiders, bees, snakes, herons and fish have already moved in. How much cleaner the water gets is not reported yet.",
+    "es": "Dos pequeñas islas artificiales flotan en el lago Decatur, en Illinois, desde junio de 2025. En ellas crecen plantas nativas sobre troncos de fibra de coco, con las raíces colgando en el agua. Las raíces atrapan sedimentos y absorben nitrógeno y fósforo, los nutrientes que alimentan a las algas. Ya llegaron arañas, abejas, serpientes, garzas y peces. Todavía no se informa cuánto mejora el agua."
+   },
+   "deeper": {
+    "en": "Much of the work is done by a slimy film of microbes on the roots, which catches fine particles as water drifts past. Plants on shore do this too, but floating ones can go where the water is deep or the level changes. The larger island is only about 2 by 5 meters, so this is a trial and not a cure for a whole lake. Real conditions have tested it: a storm pushed one island out of place, and muskrats damaged one. The team planted water willow around the edges. Engineers are interested because such islands need no pumps, chemicals or land.",
+    "es": "Buena parte del trabajo lo hace una película viscosa de microbios sobre las raíces, que retiene partículas finas cuando pasa el agua. Las plantas de la orilla también lo hacen, pero las flotantes pueden ir donde el agua es profunda o cambia de nivel. La isla mayor mide apenas unos 2 por 5 metros, así que es un ensayo y no un remedio para todo el lago. Las condiciones reales la pusieron a prueba: una tormenta desplazó una isla y unas ratas almizcleras dañaron otra. El equipo plantó sauce de agua en los bordes. La idea atrae porque no requiere bombas, químicos ni terreno."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "highway-gothic-road-lettering",
+   "topic": "arts/typography",
+   "difficulty": 3,
+   "published": "2026-12-15",
+   "source": "Moss & Fog",
+   "original": true,
+   "url": "https://mossandfog.com/highway-gothic-road-sign-font/",
+   "image": {
+    "url": "https://i0.wp.com/mossandfog.com/wp-content/uploads/2026/12/interstate-5-highway-sign-1973-energy-conservation-documerica.jpg",
+    "credit": "DOCUMERICA, US National Archives",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Interstate 5 highway sign photographed in 1973",
+     "es": "Letrero de la autopista Interestatal 5 fotografiado en 1973"
+    }
+   },
+   "title": {
+    "en": "The lettering on US road signs was drawn by engineers in the 1940s",
+    "es": "Las letras viales de EE. UU. las dibujaron ingenieros en los años cuarenta"
+   },
+   "summary": {
+    "en": "The plain letters on American highway signs are known as Highway Gothic. Federal engineers drafted them during World War II and published the first official set in 1948. The government never released a font file, so the digital versions people use were rebuilt by others. A replacement called Clearview was approved in 2004, withdrawn in 2016 and allowed again in 2018 as an option.",
+    "es": "Las letras sencillas de los letreros de carretera de Estados Unidos se conocen como Highway Gothic. Ingenieros federales las esbozaron durante la Segunda Guerra Mundial y publicaron el primer juego oficial en 1948. El gobierno nunca distribuyó un archivo de la fuente, así que las versiones digitales las rehicieron otros. Una sustituta, Clearview, se aprobó en 2004, se retiró en 2016 y volvió a permitirse en 2018 como opción."
+   },
+   "deeper": {
+    "en": "The letters come in several widths, named with letters of the alphabet. The narrowest, Series A, was dropped because it was hard to read at speed. Around 1950, a California program thickened the strokes so they could hold small round reflectors, and added lowercase letters. Mixed capitals and lowercase became the national standard for freeway guide signs in 1958. Modern reflective sheeting brought a new problem: at night the white strokes glow and blur together, which is harder on older drivers. Clearview was designed to address that. The old style also lives on in print and on screens through Interstate, a typeface by Tobias Frere-Jones, and the free font Overpass.",
+    "es": "Las letras vienen en varios anchos, nombrados con letras del alfabeto. La más estrecha, la serie A, se abandonó porque costaba leerla a gran velocidad. Hacia 1950, un programa de California engrosó los trazos para que cupieran pequeños reflectores redondos y añadió minúsculas. La mezcla de mayúsculas y minúsculas pasó a ser la norma nacional de las autopistas en 1958. Los materiales reflectantes modernos trajeron otro problema: de noche los trazos blancos brillan y se funden, lo que dificulta la lectura a conductores mayores. Clearview se diseñó para resolverlo. El estilo antiguo sigue vivo en Interstate, tipografía de Tobias Frere-Jones, y en la fuente gratuita Overpass."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "viking-age-bead-maker-grave",
+   "topic": "history/medieval",
+   "difficulty": 4,
+   "published": "2026-12-30",
+   "source": "Archaeology News",
+   "original": false,
+   "url": "https://archaeologymag.com/2026/12/viking-age-grave-in-norway-bead-maker/",
+   "image": null,
+   "title": {
+    "en": "A Norwegian grave with sword and axe may have belonged to a bead maker",
+    "es": "Una tumba noruega con espada y hacha pudo ser de alguien que hacía cuentas"
+   },
+   "summary": {
+    "en": "A young adult buried in Norway around 750 CE had a sword, an axe and a small bag. Inside were four tiny cubes of colored glass, half a bead, a sliver of blue glass and 29 pieces of amber. They look like a bead maker's raw materials. A museum database had simply listed them as beads, so their meaning went unnoticed after the grave was found in 1998.",
+    "es": "Una persona adulta joven enterrada en Noruega hacia el año 750 tenía una espada, un hacha y una bolsita. Dentro había cuatro cubitos de vidrio de color, media cuenta, una astilla de vidrio azul y 29 trozos de ámbar. Parecen materias primas para hacer cuentas. La base de datos de un museo los registraba simplemente como cuentas, así que su importancia pasó inadvertida desde el hallazgo de la tumba en 1998."
+   },
+   "deeper": {
+    "en": "Glass cubes like these were made for wall mosaics, and craftspeople in Scandinavia melted them down to color beads. More than 8,200 have turned up at Ribe, a trading town in Denmark. The four from Uthaug, on the Trondheim Fjord, are the northernmost known. The grave also held a comb, a sheep and a blunt arrow of the sort used to hunt animals for fur without spoiling the pelt, so this person may have done several kinds of work. Birgit Maixner's study leaves room for doubt: no workshop has been found there, and no DNA or isotope tests have been done to show where the person came from.",
+    "es": "Estos cubos de vidrio se hacían para mosaicos de pared, y los artesanos escandinavos los fundían para dar color a las cuentas. En Ribe, una ciudad comercial de Dinamarca, han aparecido más de 8,200. Los cuatro de Uthaug, en el fiordo de Trondheim, son los más septentrionales que se conocen. La tumba tenía además un peine, una oveja y una flecha roma, de las usadas para cazar animales sin dañar la piel, así que esta persona pudo tener varios oficios. El estudio de Birgit Maixner deja dudas: no se ha hallado ningún taller allí, ni se han hecho pruebas de ADN o isótopos que indiquen de dónde venía."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "chase-painting-old-photo-ai",
+   "topic": "arts/painting",
+   "difficulty": 4,
+   "published": "2026-11-13",
+   "source": "The Art Newspaper",
+   "original": true,
+   "url": "https://www.theartnewspaper.com/2026/11/13/ai-helps-conservators-uncover-lost-details-in-william-merritt-chase-painting",
+   "image": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/3f4d4a5753800f774ddfc0bd6433a136d9a5d8fb-1664x2083.jpg?w=900",
+    "credit": "Lindsey Del Rio for Modern Art Conservation",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "A Comfortable Corner, painting by William Merritt Chase",
+     "es": "A Comfortable Corner, cuadro de William Merritt Chase"
+    }
+   },
+   "title": {
+    "en": "An old photograph helped restorers find what a painting had lost",
+    "es": "Una foto antigua ayudó a descubrir lo que un cuadro había perdido"
+   },
+   "summary": {
+    "en": "William Merritt Chase painted a woman in a deep blue kimono around 1888. Later restorers apparently trimmed the canvas, painted over parts of it and added uneven varnish. Conservators used AI to compare an early black-and-white photograph with the painting as it looks now. The differences included a missing curl of hair, faded details on a screen and a signature partly hidden under paint.",
+    "es": "William Merritt Chase pintó hacia 1888 a una mujer con un kimono azul intenso. Más tarde, otros restauradores al parecer recortaron el lienzo, repintaron partes y aplicaron barnices desiguales. Un equipo de conservación usó IA para comparar una foto antigua en blanco y negro con el estado actual del cuadro. Entre las diferencias había un rizo perdido, detalles borrosos de un biombo y una firma cubierta en parte por pintura."
+   },
+   "deeper": {
+    "en": "The software only pointed to where the two images differed. People decided what each difference meant. Suzanne Siano's team checked the candidates under magnification and ultraviolet light, which makes old varnish and newer paint glow differently, and compared them with Chase's other works. Not every mismatch was damage, since some were changes Chase made himself while painting. Siano suspects that an earlier restorer took the faint signature for part of the carpet pattern. The work, A Comfortable Corner, belongs to the Parrish Art Museum in Water Mill, New York, which is showing it until March 21, 2027.",
+    "es": "El programa solo señaló dónde diferían las dos imágenes. Las personas decidieron qué significaba cada diferencia. El equipo de Suzanne Siano revisó los casos con lupa y luz ultravioleta, que hace brillar de forma distinta el barniz viejo y la pintura más nueva, y los comparó con otras obras de Chase. No toda diferencia era un daño: algunas eran cambios que el propio Chase hizo al pintar. Siano sospecha que alguien confundió la tenue firma con el dibujo de la alfombra en una restauración anterior. La obra, A Comfortable Corner, pertenece al Parrish Art Museum de Water Mill, Nueva York, que la exhibe hasta el 21 de marzo de 2027."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "real-dice-more-bets",
+   "topic": "math/probability",
+   "difficulty": 5,
+   "published": "2026-12-15",
+   "source": "arXiv (Külpmann and Pahlke)",
+   "original": true,
+   "url": "https://arxiv.org/abs/2612.24383",
+   "image": null,
+   "title": {
+    "en": "People bet more often when a real die decides than when a computer does",
+    "es": "La gente apuesta más si decide un dado real que si decide una computadora"
+   },
+   "summary": {
+    "en": "In a lab experiment, 147 people could take a sure £1.80 or gamble on a 50 percent chance of £5. The odds and prizes were the same for everyone. Even so, the share who gambled was 7.5 percentage points higher when a physical die settled the result than when a computer did. The study is a preprint, so other experts may not have reviewed it yet.",
+    "es": "En un experimento de laboratorio, 147 personas podían aceptar £1.80 seguras o apostar por un 50 por ciento de probabilidad de ganar £5. Las probabilidades y los premios eran iguales para todos. Aun así, la proporción que apostó fue 7.5 puntos porcentuales mayor cuando un dado físico decidía el resultado que cuando lo hacía una computadora. Es un estudio preliminar, así que quizá aún no lo revisaron otros expertos."
+   },
+   "deeper": {
+    "en": "On average the gamble is worth £2.50, since half of £5 is £2.50. That beats the sure £1.80, so turning it down shows a dislike of risk. Standard theory says that only the odds and prizes should matter, and a fair die and a fair computer draw give the same odds. The gap suggests that something else counts too. The abstract does not say what, though trust in a die you can see is one natural guess. The estimate moved between 7.5 and 12.5 points depending on the analysis. It matters for research, because many experiments measure people's taste for risk with lotteries just like this one.",
+    "es": "En promedio la apuesta vale £2.50, porque esa es la mitad de £5. Supera las £1.80 seguras, así que rechazarla revela aversión al riesgo. La teoría habitual dice que solo deberían importar las probabilidades y los premios, y un dado justo y un sorteo justo por computadora dan lo mismo. La diferencia sugiere que algo más cuenta. El resumen no dice qué, aunque una conjetura natural es la confianza en un dado que se puede ver. La estimación varió entre 7.5 y 12.5 puntos según el análisis. Importa para la ciencia, porque muchos experimentos miden la actitud ante el riesgo con loterías como esta."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "network-loop-grounded-us-flights",
+   "topic": "making/transport",
+   "difficulty": 6,
+   "published": "2026-12-10",
+   "source": "Hackaday",
+   "original": true,
+   "url": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
+   "image": {
+    "url": "https://hackaday.com/wp-content/uploads/2026/12/FAAgrounded.jpg?w=800",
+    "credit": "Hackaday",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Illustration for an article on the US flight stoppage",
+     "es": "Ilustración de un artículo sobre la suspensión de vuelos en EE. UU."
+    }
+   },
+   "title": {
+    "en": "A loop in an old network may explain how US flights were grounded",
+    "es": "Un bucle en una red antigua explicaría la suspensión de vuelos en EE. UU."
+   },
+   "summary": {
+    "en": "On November 13, 2026, US air traffic control stopped departures nationwide for more than four hours. About 3,500 planes already in the air landed safely, and some 12,500 flights were canceled. One reconstruction traces it to a single box in Arkansas with an unneeded feature switched on. Data went around in a loop, multiplied and swamped old routers. Explanations conflict, and the logs are not public.",
+    "es": "El 13 de noviembre de 2026, el control aéreo de Estados Unidos detuvo los despegues en todo el país durante más de cuatro horas. Unos 3,500 aviones que ya volaban aterrizaron sin problemas y se cancelaron cerca de 12,500 vuelos. Una reconstrucción apunta a un solo equipo en Arkansas con una función innecesaria activada. Los datos entraron en un bucle, se multiplicaron y saturaron routers viejos. Las explicaciones se contradicen y los registros no son públicos."
+   },
+   "deeper": {
+    "en": "The box translated between an older kind of phone-style circuit and modern data packets. Its extra feature, called multicast, copies one message to many receivers. According to the article, that did no harm until the main fiber line failed and traffic moved to a backup copper path. Together with a second site in Amarillo, Texas, this made a ring. Each copied message could then travel around and be copied again, so traffic grew until the routers could not keep up. Engineers call this a broadcast storm. Backups are meant to add safety, but a backup path that is rarely used can also hide a fault that nobody has seen.",
+    "es": "El equipo traducía entre un tipo antiguo de circuito, parecido al telefónico, y los paquetes de datos modernos. Su función adicional, llamada multicast, copia un mensaje para muchos receptores. Según el artículo, eso no causó daño hasta que falló la línea principal de fibra y el tráfico pasó a una ruta de respaldo de cobre. Junto con otro sitio en Amarillo, Texas, se formó un anillo. Cada mensaje copiado podía dar la vuelta y copiarse otra vez, y el tráfico creció hasta rebasar a los routers. En ingeniería se le llama tormenta de difusión. Los respaldos dan seguridad, pero una ruta que casi no se usa también puede esconder una falla que nadie ha visto."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "fiber-supplements-six-weeks",
+   "topic": "health/food",
+   "difficulty": 6,
+   "published": "2026-12-01",
+   "source": "News-Medical",
+   "original": false,
+   "url": "https://www.news-medical.net/news/20261201/Fiber-supplements-may-not-work-the-way-we-thought.aspx",
+   "image": {
+    "url": "https://www.news-medical.net/images/news/ImageForNews_853179_1796163770212792.jpg",
+    "credit": "New Africa / Shutterstock",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Fiber supplement",
+     "es": "Suplemento de fibra"
+    }
+   },
+   "title": {
+    "en": "Large doses of fiber powder changed gut microbes but not heart health",
+    "es": "Grandes dosis de fibra en polvo cambiaron los microbios, no la salud del corazón"
+   },
+   "summary": {
+    "en": "In a six-week trial, 195 healthy adults added 25 to 35 grams of fiber powder to their daily diet. Two kinds that gut microbes can ferment changed which microbes lived there. A third kind, which microbes barely touch, did not. Yet signs of gut inflammation or leakiness improved with all three to some degree, and none improved blood sugar, cholesterol or blood pressure for the group as a whole.",
+    "es": "En un ensayo de seis semanas, 195 adultos sanos añadieron a su dieta diaria entre 25 y 35 gramos de fibra en polvo. Dos tipos que los microbios intestinales pueden fermentar cambiaron qué microbios vivían allí. Un tercero, que apenas aprovechan, no lo hizo. Aun así, con los tres mejoró en algún grado algún indicador de inflamación o permeabilidad del intestino, y ninguno mejoró el azúcar, el colesterol ni la presión del grupo en conjunto."
+   },
+   "deeper": {
+    "en": "The usual story is that microbes turn fiber into short-chain fatty acids, and that these bring the benefits. Here the fatty acids did rise with the two fermentable fibers, acacia gum and a resistant starch, but the rise was not clearly linked to any health gain. One measure of inflammation in stool fell by about a third with acacia gum, and just as much with the fiber that microbes barely use. The starch raised fasting insulin by 12.7 percent. There are limits: the trial was short and had no group without extra fiber. It tested isolated powders, so it says nothing against beans, grains, fruit and vegetables.",
+    "es": "La explicación habitual es que los microbios convierten la fibra en ácidos grasos de cadena corta, y que estos traen los beneficios. Aquí los ácidos sí aumentaron con las dos fibras fermentables, goma arábiga y un almidón resistente, pero sin un vínculo claro con mejoras de salud. Un indicador de inflamación en las heces bajó cerca de un tercio con la goma arábiga, e igual con la fibra que los microbios apenas usan. El almidón elevó la insulina en ayunas un 12.7 por ciento. Hay límites: el ensayo fue corto y no hubo un grupo sin fibra adicional. Probó polvos aislados, así que no dice nada en contra de frijoles, granos, frutas y verduras."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "fire-timing-everlasting-flowers",
+   "topic": "life/plants",
+   "difficulty": 5,
+   "published": "2026-12-23",
+   "source": "Botany One",
+   "original": true,
+   "url": "https://www.botany.one/the-right-time-to-burn-how-fire-shapes-brazils-everlasting-flowers/",
+   "image": {
+    "url": "https://storage.ghost.io/c/2e/eb/2eeb2fa9-78ad-4718-9c6b-8b5b05545bf6/content/images/2026/12/compressed-1_1-q95-1796586916769.jpg",
+    "credit": "Robison Araújo Silva, iNaturalist",
+    "license": "CC BY-NC 4.0",
+    "alt": {
+     "en": "Comanthera caespitosa, a Brazilian everlasting flower",
+     "es": "Comanthera caespitosa, una siempreviva de Brasil"
+    }
+   },
+   "title": {
+    "en": "In Brazil's mountain grasslands, the season of a fire decides what blooms",
+    "es": "En los pastizales de montaña de Brasil, la época del fuego decide qué florece"
+   },
+   "summary": {
+    "en": "Communities in Brazil's Espinhaço mountains gather everlasting flowers for dried crafts and burn the grassland to encourage blooms. Researchers burned test plots in May and in September, then counted flowers for 22 months. The May fire at first cut flowering, but by the following July those plots had 60 percent more species in bloom than unburned ones. The September fire favored fewer species, including some that gatherers prize.",
+    "es": "Comunidades de la sierra del Espinhaço, en Brasil, recolectan siemprevivas para artesanías y queman el pastizal para estimular la floración. Unos investigadores quemaron parcelas de prueba en mayo y en septiembre y contaron flores durante 22 meses. El fuego de mayo primero redujo la floración, pero en julio del año siguiente había un 60 por ciento más de especies en flor que en las parcelas sin quemar. El de septiembre favoreció a menos especies, entre ellas algunas muy apreciadas por quienes las recolectan."
+   },
+   "deeper": {
+    "en": "The question has a practical side. Gatherers burn after the first rains, while park managers burn earlier in the dry season to prevent severe wildfires, and each timing suits different plants. Fire did not change the plants' yearly calendar. It made the usual peaks bigger, after a pause of several months. Grasses and sedges mostly ignored it and followed the seasons. The authors suggest a patchwork: burn different areas at different times, and wait at least three years before burning the same place again. The experiment covered a single year of fires in one national park, so the effect of repeated burning is still unknown.",
+    "es": "La pregunta tiene un lado práctico. Quienes recolectan queman tras las primeras lluvias, mientras que los encargados del parque queman antes, en la estación seca, para evitar incendios graves, y cada momento conviene a plantas distintas. El fuego no cambió el calendario anual de las plantas. Hizo mayores los picos habituales, tras una pausa de varios meses. Los pastos y las juncias casi no reaccionaron y siguieron las estaciones. Los autores proponen un mosaico: quemar zonas distintas en momentos distintos y esperar al menos tres años antes de repetir. El experimento abarcó un solo año de quemas en un parque nacional, así que aún no se conoce el efecto de quemar repetidamente."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "mountain-growth-oxygen-jumps",
+   "topic": "earth/geology",
+   "difficulty": 7,
+   "published": "2026-12-22",
+   "source": "Eos",
+   "original": true,
+   "url": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/norway-mountains.jpg",
+    "credit": "Matthijs Smit",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Mountains in the Western Gneiss Region of Norway",
+     "es": "Montañas de la Región de Gneis Occidental, en Noruega"
+    }
+   },
+   "title": {
+    "en": "Earth's mountains grew in two spurts that match two rises in oxygen",
+    "es": "Las montañas crecieron en dos etapas que coinciden con dos alzas del oxígeno"
+   },
+   "summary": {
+    "en": "Rocks once pushed deep underground suggest that Earth's crust thickened in two jumps. The first, 2.7 to 2.2 billion years ago, could hold up mountains about 5 kilometers high. The second, 800 to 700 million years ago, allowed peaks as tall as the Himalayas. Both overlap with periods when oxygen rose. Mountains may have helped by shedding phosphorus, a nutrient for the microbes that make oxygen.",
+    "es": "Rocas que alguna vez fueron empujadas a gran profundidad sugieren que la corteza terrestre se engrosó en dos saltos. El primero, hace entre 2,700 y 2,200 millones de años, podía sostener montañas de unos 5 kilómetros. El segundo, hace entre 800 y 700 millones, permitió cumbres como las del Himalaya. Ambos coinciden con épocas en que subió el oxígeno. Las montañas pudieron contribuir al soltar fósforo, nutriente de los microbios que lo producen."
+   },
+   "deeper": {
+    "en": "Tall mountains need thick, stiff crust beneath them. The young Earth was hotter inside, so its crust was too soft to pile up, and most land was low or under water. As the interior cooled, colliding plates could stack, in places to about 90 kilometers. Erosion then washed phosphorus to the sea, where cyanobacteria used it and released oxygen. A second study, based on zircon crystals in sediment around Antarctica, found giant mountains 650 to 450 million years ago. Noah Planavsky of Yale, who took part in neither, finds the cooling idea plausible but questions how large the effect on life was. Matching dates do not prove a cause.",
+    "es": "Las montañas altas necesitan debajo una corteza gruesa y rígida. La Tierra joven era más caliente por dentro, así que su corteza era demasiado blanda para apilarse y casi toda la tierra era baja o estaba sumergida. Al enfriarse el interior, las placas que chocaban pudieron apilarse, en algunos lugares hasta unos 90 kilómetros. La erosión llevó fósforo al mar, donde las cianobacterias lo usaron y liberaron oxígeno. Otro estudio, con cristales de circón en sedimentos alrededor de la Antártida, halló montañas gigantes de hace entre 650 y 450 millones de años. Noah Planavsky, de Yale, ajeno a ambos, ve creíble la idea del enfriamiento, pero duda de la magnitud de su efecto en la vida. Que las fechas coincidan no prueba una causa."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "magnetic-mobius-bands",
+   "topic": "physics/materials",
+   "difficulty": 8,
+   "published": "2026-12-04",
+   "source": "Georgetown University",
+   "original": true,
+   "url": "https://www.eurekalert.org/news-releases/1154690",
+   "image": null,
+   "title": {
+    "en": "The twist in a tiny Möbius band steers the magnetism on its surface",
+    "es": "El giro de una diminuta banda de Möbius dirige el magnetismo de su superficie"
+   },
+   "summary": {
+    "en": "Physicists printed microscopic Möbius bands, loops with a half twist, and coated them with iron. The shape alone changed the magnetism. In flat stretches, neighboring atoms' magnets lined up over areas of micrometers. In tight curves, those areas broke into much smaller ones. Whether the band twisted left or right also influenced which way tiny magnetic whirlpools preferred to turn.",
+    "es": "Unos físicos imprimieron bandas de Möbius microscópicas, lazos con media vuelta, y las recubrieron de hierro. La sola forma cambió el magnetismo. En los tramos planos, los imanes de los átomos vecinos se alineaban en zonas de micrómetros. En las curvas cerradas, esas zonas se partían en otras mucho menores. Que la banda girara a la izquierda o a la derecha también influía en el sentido que preferían unos diminutos remolinos magnéticos."
+   },
+   "deeper": {
+    "en": "Magnetic materials divide into domains, regions where the atomic magnets point the same way. In a flat disk, a magnetic vortex can turn clockwise or counterclockwise at the same energy cost, so neither is favored. A Möbius band is not the same as its mirror image, and that breaks the tie. The team mapped the patterns with soft X-rays in Spain, rebuilt them in three dimensions and compared them with simulations, which showed that the direction of the starting magnetic field matters too. One hoped-for use is memory that stores data along tracks that bend through space. For now this is basic research on microscopic samples.",
+    "es": "Los materiales magnéticos se dividen en dominios, regiones donde los imanes atómicos apuntan hacia el mismo lado. En un disco plano, un vórtice magnético puede girar en un sentido o en el otro con el mismo costo de energía, así que ninguno tiene ventaja. Una banda de Möbius no es igual a su imagen en el espejo, y eso rompe el empate. El equipo cartografió los patrones con rayos X blandos en España, los reconstruyó en tres dimensiones y los comparó con simulaciones, que mostraron que también importa la dirección del campo inicial. Un uso posible son memorias que guarden datos en pistas curvadas en el espacio. Por ahora es investigación básica con muestras microscópicas."
+   },
+   "added": "2027-01-01"
+  },
+  {
+   "id": "plateau-potentials-fast-learning",
+   "topic": "mind/brain",
+   "difficulty": 8,
+   "published": "2026-12-23",
+   "source": "MIT News",
+   "original": true,
+   "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/images/202612/MIT-Brain-Plasticity-01-press.jpg",
+    "credit": "Getty Images",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Illustration of synapses and neurons",
+     "es": "Ilustración de sinapsis y neuronas"
+    }
+   },
+   "title": {
+    "en": "Long electrical surges let adult mouse neurons learn from one event",
+    "es": "Descargas largas permiten a neuronas de ratón aprender de un solo suceso"
+   },
+   "summary": {
+    "en": "Neurons in the outer brain of adult mice can rewire after a single event. The trigger is a plateau potential, a surge that lasts up to 1.5 seconds, while an ordinary nerve impulse lasts about a thousandth of a second. Connections active during the surge grew stronger at once. When researchers used light to block the surges, the mice failed to learn which new video clip brought a reward.",
+    "es": "Las neuronas de la corteza cerebral de ratones adultos pueden reconectarse tras un solo suceso. Lo desencadena un potencial de meseta, una descarga que dura hasta 1.5 segundos, mientras que un impulso nervioso común dura cerca de una milésima. Las conexiones activas durante la descarga se reforzaban de inmediato. Cuando los investigadores usaron luz para bloquear estas descargas, los ratones no aprendieron qué nuevo video traía una recompensa."
+   },
+   "deeper": {
+    "en": "The leading theory of learning says that a connection strengthens when two neurons fire within 10 to 20 milliseconds of each other, repeated about 100 times. That is hard to square with learning something after one try. A faster mechanism was known in the hippocampus, a region central to memory, but had not been seen in the neocortex, the brain's outer layer. Here the team recorded single neurons in the visual cortex while mice watched short clips. Plateaus were surprisingly common, and became more so when the rewarded clip changed. They appeared only in one layer of cells, layer 5. Whether other regions, or people, learn this way remains to be tested.",
+    "es": "La teoría dominante del aprendizaje dice que una conexión se refuerza cuando dos neuronas se activan con 10 a 20 milisegundos de diferencia, unas 100 veces. Eso no encaja bien con aprender algo al primer intento. Se conocía un mecanismo más rápido en el hipocampo, región clave de la memoria, pero no se había visto en la neocorteza, la capa externa del cerebro. Aquí el equipo registró neuronas individuales de la corteza visual mientras los ratones veían videos cortos. Las mesetas eran sorprendentemente comunes, y más aún cuando cambiaba el video premiado. Solo aparecieron en una capa de células, la 5. Falta probar si otras regiones, o las personas, aprenden así."
+   },
+   "added": "2027-01-01"
+  },
   {
    "id": "andromeda-merger-gaia-dr4",
    "topic": "space/cosmology",
