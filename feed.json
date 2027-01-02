@@ -1,6 +1,446 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "id": "shakespeare-1593-debt-lawsuit",
+   "topic": "history/earlymodern",
+   "difficulty": 3,
+   "published": "2026-12-28",
+   "source": "Smithsonian Magazine",
+   "original": false,
+   "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+   "image": {
+    "url": "https://th-thumbnailer.cdn-si-edu.com/ZKxMAPUYjv4IfQKMxoO0mZlCZa4=/1026x684/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/df/84df22f3-43fa-4cc0-b894-1df45b92b5ef/shakespeare.jpg",
+    "credit": "Stock Montage / Getty Images",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Portrait of William Shakespeare",
+     "es": "Retrato de William Shakespeare"
+    }
+   },
+   "title": {
+    "en": "A court record shows Shakespeare was sued over a £40 debt in 1593",
+    "es": "Un registro judicial muestra que demandaron a Shakespeare por £40 en 1593"
+   },
+   "summary": {
+    "en": "Historian Benjamin Breen found a 1593 lawsuit that accuses William Shakespeare of withholding £40. The actor Richard Burbage and a man named Samuel Crosse were sued with him. Breen used an AI tool that reads old legal handwriting to search for spelling variants of the name. The record is more than a year older than any other known link between Shakespeare and Burbage.",
+    "es": "El historiador Benjamin Breen halló una demanda de 1593 que acusa a William Shakespeare de retener £40. También demandaron al actor Richard Burbage y a un hombre llamado Samuel Crosse. Breen usó una herramienta de IA que lee escritura legal antigua para buscar variantes del nombre. El registro es más de un año anterior a cualquier otro vínculo conocido entre Shakespeare y Burbage."
+   },
+   "deeper": {
+    "en": "Scholars had long suspected that Shakespeare's name was hidden in these records, but there are far too many for anyone to read. The software makes mistakes, so specialists at King's College London and the Folger Shakespeare Library helped confirm the reading. The document does not say what the money was for. One idea is a bond connected to the theater. Breen's own guess is that the debt was related to the plague outbreak of the time. The date matters because little is known about Shakespeare's life from about 1585 to 1592, and his first published work, the poem Venus and Adonis, appeared in 1593.",
+    "es": "Hacía tiempo que se sospechaba que el nombre de Shakespeare estaba oculto en estos registros, pero son demasiados para leerlos todos. El programa comete errores, así que especialistas del King's College de Londres y de la Biblioteca Folger Shakespeare ayudaron a confirmar la lectura. El documento no dice para qué era el dinero. Una idea es que fuera una fianza relacionada con el teatro. Breen supone que la deuda tuvo que ver con el brote de peste de la época. La fecha importa porque se sabe poco de la vida de Shakespeare entre 1585 y 1592, y su primera obra publicada, el poema Venus y Adonis, apareció en 1593."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "gorilla-sisters-living-ladder",
+   "topic": "life/animals",
+   "difficulty": 2,
+   "published": "2026-12-03",
+   "source": "ScienceDaily (Tel Aviv University)",
+   "original": false,
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+   "image": {
+    "url": "https://www.sciencedaily.com/images/1920/western-lowland-gorilla-cooperation.webp",
+    "credit": "The Ramat Gan Safari",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Two western lowland gorillas cooperating to reach a branch",
+     "es": "Dos gorilas occidentales de llanura cooperan para alcanzar una rama"
+    }
+   },
+   "title": {
+    "en": "Two gorilla sisters made a ladder of their bodies to reach a tree",
+    "es": "Dos gorilas hermanas hicieron una escalera con sus cuerpos"
+   },
+   "summary": {
+    "en": "At a zoo in Israel, an electric barrier keeps gorillas from climbing a tree. Two half-sisters found a way around it. Lisha stood on all fours on a rock, and Amelia climbed onto her back to reach a branch about 4.5 meters up. Nobody had trained them. It was recorded three times, in 2021, 2024 and 2025.",
+    "es": "En un zoológico de Israel, una barrera eléctrica impide que los gorilas trepen a un árbol. Dos medias hermanas encontraron la manera de evitarla. Lisha se puso a cuatro patas sobre una roca y Amelia subió a su espalda para alcanzar una rama a unos 4.5 metros de altura. Nadie las había entrenado. Quedó registrado tres veces, en 2021, 2024 y 2025."
+   },
+   "deeper": {
+    "en": "Working together is easy to see but hard to explain. In the 2025 video, Lisha seemed to walk over and take her position without being pushed or guided, which suggests that she knew what was coming. But that time only Amelia ate the food afterward, so helping did not guarantee a share. The sisters are not especially close the rest of the time either. The study is based on three events and two animals, and the video cannot show whether they planned it or signaled to each other. The report appeared in the journal Primates.",
+    "es": "Cooperar es fácil de ver, pero difícil de explicar. En el video de 2025, Lisha parecía acercarse y ponerse en posición sin que la empujaran ni la guiaran, lo que sugiere que sabía lo que venía. Pero esa vez solo Amelia comió después, así que ayudar no garantizaba una parte. Las hermanas tampoco son muy cercanas el resto del tiempo. El estudio se basa en tres episodios y dos animales, y el video no permite saber si lo planearon o se hicieron señales. El informe apareció en la revista Primates."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "old-dongola-great-church",
+   "topic": "arts/architecture",
+   "difficulty": 3,
+   "published": "2026-12-15",
+   "source": "Smithsonian Magazine",
+   "original": false,
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/",
+   "image": {
+    "url": "https://th-thumbnailer.cdn-si-edu.com/5Nd2hGBsaD9yaBl1xqCBh_neNFc=/1026x684/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c2/35/c235b8cf-ddc3-41e7-95fd-0dc315b129f0/hwc-cccwaaad-7a.jpg",
+    "credit": "Adrian Chlebowski / PCMA UW",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Overhead view of the excavation at Old Dongola beside the Nile",
+     "es": "Vista aérea de la excavación de Vieja Dongola junto al Nilo"
+    }
+   },
+   "title": {
+    "en": "A medieval cathedral as tall as a six-story building emerges in Sudan",
+    "es": "En Sudán sale a la luz una catedral medieval tan alta como seis pisos"
+   },
+   "summary": {
+    "en": "Archaeologists in Sudan are digging out a huge church beside the Nile, probably built around the ninth century. They estimate that it was about 57 meters long, 47 wide and 21 high. This season they uncovered a staircase with walls about 11 meters tall, which let them reach the original floor level for the first time. Only about 2 percent of the site has been uncovered.",
+    "es": "Unos arqueólogos desentierran en Sudán una enorme iglesia junto al Nilo, construida probablemente hacia el siglo IX. Calculan que medía unos 57 metros de largo, 47 de ancho y 21 de alto. Esta temporada descubrieron una escalera con muros de unos 11 metros, que les permitió llegar por primera vez al nivel original del piso. Solo se ha descubierto cerca del 2 por ciento del sitio."
+   },
+   "deeper": {
+    "en": "The church stands at Old Dongola, capital of Makuria, a Christian kingdom that flourished between the 4th and 15th centuries. The remains were first spotted in 2021. War stopped the digging in April 2023, and it resumed in 2025. The team has also found supports that held up the curved end of the building, and a second church on an upper floor, with painted plaster and Greek inscriptions. Dig leader Artur Obłuski calls it one of the largest churches in Sudan, if not the largest. Its exact role is still uncertain, and the researchers may have to rethink what another building at the site was for.",
+    "es": "La iglesia está en Vieja Dongola, capital de Makuria, un reino cristiano que floreció entre los siglos IV y XV. Los restos se detectaron en 2021. La guerra detuvo la excavación en abril de 2023, y se reanudó en 2025. El equipo también halló contrafuertes que sostenían el extremo curvo del edificio y una segunda iglesia en un piso superior, con yeso pintado e inscripciones griegas. El director, Artur Obłuski, la describe como una de las iglesias más grandes de Sudán, si no la mayor. Su función exacta sigue sin estar clara, y quizá haya que replantear para qué servía otro edificio del sitio."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "plastic-rocket-engine-air-vortex",
+   "topic": "making/diy",
+   "difficulty": 4,
+   "published": "2026-12-16",
+   "source": "Hackaday",
+   "original": false,
+   "url": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
+   "image": {
+    "url": "https://hackaday.com/wp-content/uploads/2026/12/air_vortex_rocket_engine_jacopo_youtube.jpg?w=800",
+    "credit": "Jacopo / YouTube, via Hackaday",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "A 3D-printed rocket engine cooled by swirling air",
+     "es": "Motor de cohete impreso en 3D y enfriado por un remolino de aire"
+    }
+   },
+   "title": {
+    "en": "Swirling air keeps a 3D-printed plastic rocket engine from melting",
+    "es": "Un remolino de aire evita que se derrita un motor de cohete de plástico"
+   },
+   "summary": {
+    "en": "A rocket flame is far hotter than plastic can stand, yet a maker known as Jacopo ran a 3D-printed plastic engine for more than a few seconds. Air enters through holes near the back and spins along the walls. That spinning layer of cool air sits between the flame and the plastic, so the hot gas stays in the middle.",
+    "es": "La llama de un cohete es mucho más caliente de lo que soporta el plástico, pero un aficionado conocido como Jacopo hizo funcionar un motor de plástico impreso en 3D durante más que unos pocos segundos. El aire entra por orificios cerca de la parte trasera y gira pegado a las paredes. Esa capa de aire fresco en rotación queda entre la llama y el plástico, y el gas caliente se mantiene en el centro."
+   },
+   "deeper": {
+    "en": "Spinning helps because cool air is denser than hot gas. In a whirl, the denser air is pushed outward to the wall while the light, hot gas gathers in the center, much as a centrifuge separates materials. The injector, the part that delivers the propellants, is plastic too. It survives because the two mix only after they have left it, so nothing burns inside. Large rocket engines also protect their walls with a cooler layer, often of extra fuel. This is a hobby demonstration, and no thrust figures were given. Engines like this can burst, so it is better to watch than to copy.",
+    "es": "El giro ayuda porque el aire fresco es más denso que el gas caliente. En un remolino, el aire denso se va hacia la pared y el gas ligero y caliente se reúne en el centro, de modo parecido a como una centrífuga separa materiales. El inyector, la pieza que suministra los propelentes, también es de plástico. Resiste porque ambos se mezclan solo al salir de él, así que nada arde dentro. Los grandes motores de cohete también protegen sus paredes con una capa más fría, a menudo de combustible adicional. Es una demostración de aficionado y no se dieron cifras de empuje. Estos motores pueden estallar: mejor verlo que copiarlo."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "zombie-ant-bodies-last-months",
+   "topic": "life/microbes",
+   "difficulty": 4,
+   "published": "2026-12-28",
+   "source": "Queen Mary University of London",
+   "original": true,
+   "url": "https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/the-last-of-us-zombie-ant-fungus-corpses-really-do-last.html",
+   "image": {
+    "url": "https://www.sciencedaily.com/images/1920/last-of-us-zombie-ant-fungus-corpse.webp",
+    "credit": "Phil Hoenle",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "An ant killed by a fungus that grows out of its body",
+     "es": "Hormiga muerta por un hongo que brota de su cuerpo"
+    }
+   },
+   "title": {
+    "en": "Ants killed by a mind-altering fungus cling to leaves for 10 months",
+    "es": "Hormigas muertas por un hongo que altera su conducta duran 10 meses en las hojas"
+   },
+   "summary": {
+    "en": "A fungus in tropical forests infects ants and changes their behavior, so that they climb a plant and bite into a leaf before dying. In Borneo, researchers checked three small plots seven times over ten months. Some dead ants were still attached at the end, far longer than other infected insects and spiders. Bodies often appeared in clusters that scientists call graveyards.",
+    "es": "En los bosques tropicales, un hongo infecta a las hormigas y cambia su conducta: suben a una planta y muerden una hoja antes de morir. En Borneo, unos investigadores revisaron tres parcelas pequeñas siete veces en diez meses. Al final, algunas hormigas muertas seguían sujetas, mucho más tiempo que otros insectos y arañas infectados. Los cuerpos solían aparecer en grupos que los científicos llaman cementerios."
+   },
+   "deeper": {
+    "en": "The long grip may come from the final bite. Bodies higher off the ground lasted longest, perhaps because fewer of the fungi that live on the forest floor reach them. Two explanations for the clusters are possible: the fungus may steer ants to spots with the right warmth and humidity, or spores from one body may infect insects nearby. The result also carries a warning for anyone counting victims. Since bodies last so long, a single survey can make an infection look more common than it is. It is not yet known whether the fungus inside old bodies stays active and keeps releasing spores.",
+    "es": "La larga sujeción quizá se deba a la mordida final. Los cuerpos más altos duraron más, tal vez porque llegan a ellos menos hongos del suelo. Hay dos explicaciones posibles para los grupos: el hongo puede guiar a las hormigas a lugares con la temperatura y humedad adecuadas, o las esporas de un cuerpo pueden infectar a los insectos cercanos. El resultado también es una advertencia para quien cuente víctimas. Como los cuerpos duran tanto, una sola revisión puede hacer que la infección parezca más común de lo que es. Aún no se sabe si el hongo de los cuerpos viejos sigue activo y libera esporas."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "wind-shapes-drying-droplets",
+   "topic": "physics/everyday",
+   "difficulty": 5,
+   "published": "2026-12-09",
+   "source": "Physics (APS)",
+   "original": true,
+   "url": "https://physics.aps.org/articles/v19/s163",
+   "image": null,
+   "title": {
+    "en": "A breeze turns the ring left by a drying drop into a dune or a disk",
+    "es": "Una brisa convierte el anillo de una gota seca en una duna o un disco"
+   },
+   "summary": {
+    "en": "A drying drop of coffee leaves a dark ring because liquid flows to the edge, where it evaporates fastest, and carries particles along. Researchers used strong X-rays to watch tiny drops with silica particles dry in moving air. A breeze piled the particles on the side facing the wind. At about 2 meters per second, they formed a skin that covered almost the whole drop.",
+    "es": "Una gota de café deja un anillo oscuro al secarse porque el líquido fluye hacia el borde, donde se evapora más rápido, y arrastra partículas. Unos investigadores usaron rayos X intensos para ver cómo se secaban en aire en movimiento gotitas con sílice. La brisa amontonó las partículas del lado que daba al viento. A unos 2 metros por segundo, formaron una piel que cubría casi toda la gota."
+   },
+   "deeper": {
+    "en": "The pattern depends on a race. Particles need time to ride the flow to the edge, while the surface of the drop sinks as water leaves. In still air the particles win and make a ring. In a fast breeze the surface drops sooner and catches them, so they collect on top as a skin. At about 1 meter per second the skin covered roughly half the drop. Computer simulations and a simple model matched what the X-rays showed. Each drop held just 2 microliters. Controlling the air could help wherever a liquid full of particles is dried on purpose, such as inkjet printing or making battery electrodes.",
+    "es": "El patrón depende de una carrera. Las partículas necesitan tiempo para viajar con el flujo hasta el borde, mientras la superficie de la gota baja al irse el agua. Con el aire quieto ganan las partículas y forman un anillo. Con una brisa rápida la superficie baja antes y las atrapa, así que se acumulan arriba como una piel. A cerca de 1 metro por segundo, la piel cubría más o menos la mitad de la gota. Las simulaciones y un modelo sencillo coincidieron con los rayos X. Cada gota tenía apenas 2 microlitros. Controlar el aire podría servir donde se seca a propósito un líquido con partículas, como en la impresión de tinta o los electrodos de baterías."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "salton-sea-dust-preterm-birth",
+   "topic": "health/epidemics",
+   "difficulty": 5,
+   "published": "2026-12-10",
+   "source": "Eos",
+   "original": true,
+   "url": "https://eos.org/articles/salton-sea-dust-raises-preterm-birth-risks",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/pregnancy-health-dust-salton-sea.jpg",
+    "credit": "Ömürden Cengiz/Unsplash",
+    "license": "Unsplash License",
+    "alt": {
+     "en": "Illustrative photo about pregnancy",
+     "es": "Foto ilustrativa sobre el embarazo"
+    }
+   },
+   "title": {
+    "en": "Dust around a shrinking California lake is linked to early births",
+    "es": "El polvo de un lago que se seca en California se asocia a partos prematuros"
+   },
+   "summary": {
+    "en": "The Salton Sea in California is drying up, and the air around it holds about twice the national average of dust. Researchers compared dust levels with records of more than 126,000 pregnancies from 2005 to 2021. Each extra microgram of fine dust per cubic meter went with a 16.8 percent higher risk of spontaneous early birth. The first trimester appeared to be the most sensitive period.",
+    "es": "El mar de Salton, en California, se está secando, y el aire a su alrededor tiene cerca del doble de polvo que el promedio nacional. Unos investigadores compararon los niveles de polvo con registros de más de 126,000 embarazos entre 2005 y 2021. Cada microgramo adicional de polvo fino por metro cúbico se asoció con un riesgo 16.8 por ciento mayor de parto prematuro espontáneo. El primer trimestre pareció ser el periodo más sensible."
+   },
+   "deeper": {
+    "en": "The team estimated that about 24 percent of the region's 9,015 early births could be attributed to coarse dust. Young people, those with less schooling and those with poor access to prenatal care faced higher risks. This kind of study finds patterns but cannot prove that dust caused any single early birth, since other conditions may vary along with it. Earlier research, mostly on pollution made by people, found the last trimester to be the riskiest. An outside expert suggests the difference may come from short, intense dust storms. Public warnings before storms could help. The work was presented at a scientific meeting.",
+    "es": "El equipo calculó que cerca del 24 por ciento de los 9,015 partos prematuros de la región podría atribuirse al polvo grueso. Las personas jóvenes, con menos estudios o con poco acceso a control prenatal corrían más riesgo. Este tipo de estudio halla patrones, pero no prueba que el polvo causara un parto en particular, porque otras condiciones pueden variar a la vez. Investigaciones anteriores, sobre todo de contaminación humana, señalaban el último trimestre como el más riesgoso. Una voz externa sugiere que la diferencia puede deberse a tormentas de polvo breves e intensas. Avisar antes de ellas podría ayudar. El trabajo se presentó en un congreso científico."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "lifejacket-wave-powered-light",
+   "topic": "tech/hardware",
+   "difficulty": 5,
+   "published": "2026-12-01",
+   "source": "Physics World",
+   "original": false,
+   "url": "https://physicsworld.com/a/lifejacket-prototype-generates-its-own-distress-signal-from-wave-motion/",
+   "image": {
+    "url": "https://physicsworld.com/wp-content/uploads/2026/12/soft-device.jpg",
+    "credit": "UOW",
+    "license": "Not stated on page",
+    "alt": {
+     "en": "Soft generator made with liquid metal",
+     "es": "Generador blando hecho con metal líquido"
+    }
+   },
+   "title": {
+    "en": "A lifejacket makes its own SOS light from the rocking of the waves",
+    "es": "Un chaleco salvavidas genera su propia luz de SOS con el vaivén de las olas"
+   },
+   "summary": {
+    "en": "Engineers in Australia built a lifejacket prototype that lights an SOS lamp with no battery. Inside are small cells with two drops of liquid metal in a salty, alkaline liquid. When a wave tilts a cell, one drop touches air and the other does not, and that difference makes a voltage. Forty linked cells gave up to 2 volts at a 30-degree tilt.",
+    "es": "Unos ingenieros de Australia construyeron un prototipo de chaleco salvavidas que enciende una luz de SOS sin batería. Dentro hay celdas pequeñas con dos gotas de metal líquido en un líquido alcalino. Cuando una ola inclina la celda, una gota toca el aire y la otra no, y esa diferencia genera un voltaje. Cuarenta celdas conectadas dieron hasta 2 voltios con una inclinación de 30 grados."
+   },
+   "deeper": {
+    "en": "The metal is a mix of gallium and indium. In air it grows a thin skin of oxide, like rust, and the liquid around it, sodium hydroxide, dissolves that skin again. Forming it on one side while it vanishes on the other pushes electrons through a wire. The effect also works as a sensor: on the body, the signal stayed below 1 millivolt when sitting, reached about 6 when running and passed 30 in a fall. The team at the University of Wollongong, led by Weihua Li, says that it still needs to last longer and give more power before anyone depends on it at sea.",
+    "es": "El metal es una mezcla de galio e indio. En el aire se cubre de una fina capa de óxido, parecida a la herrumbre, y el líquido que lo rodea, hidróxido de sodio, la vuelve a disolver. Que se forme en un lado mientras desaparece en el otro empuja electrones por un cable. También funciona como sensor: en el cuerpo, la señal no llegó a 1 milivoltio al estar sentado, alcanzó unos 6 al correr y superó 30 en una caída. El equipo de la Universidad de Wollongong, dirigido por Weihua Li, dice que aún debe durar más y dar más potencia antes de que alguien dependa de él en el mar."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "economics-of-twelve-notes",
+   "topic": "arts/music",
+   "difficulty": 6,
+   "published": "2026-12-01",
+   "source": "culturaleconomics.org",
+   "original": true,
+   "url": "https://culturaleconomics.org/why-twelve-notes-the-hidden-economics-of-musical-scales/",
+   "image": {
+    "url": "https://culturaleconomics.org/wp-content/uploads/2026/12/Piano_keys_by_Hans_Braxmeier-scaled.jpg",
+    "credit": "Hans Braxmeier, Wikimedia Commons",
+    "license": "CC0",
+    "alt": {
+     "en": "Piano keys",
+     "es": "Teclas de piano"
+    }
+   },
+   "title": {
+    "en": "Twelve notes per octave may be where extra notes stop being worth it",
+    "es": "Doce notas por octava: el punto en que añadir más quizá ya no compensa"
+   },
+   "summary": {
+    "en": "Western music divides the octave into twelve notes, but the physics of sound does not demand that number. Two economists, Eamon McGinn and Sergey Alexeev, treat it as a trade-off. Each added note brings a little less musical value, while instruments and training cost more. In 623 digitized classical works from 1485 to 1963, pieces used more and more notes until about 1900, then leveled off near twelve.",
+    "es": "La música occidental divide la octava en doce notas, pero la física del sonido no exige ese número. Dos economistas, Eamon McGinn y Sergey Alexeev, lo tratan como un equilibrio. Cada nota añadida aporta un poco menos de valor musical, mientras los instrumentos y el aprendizaje cuestan más. En 623 obras clásicas digitalizadas de entre 1485 y 1963, las piezas usaron cada vez más notas hasta cerca de 1900 y luego se estabilizaron en torno a doce."
+   },
+   "deeper": {
+    "en": "Pipes, strings and keys used to be expensive, which kept scales small. Factories made them cheaper, and electronic sound makes an extra pitch almost free. Players and listeners still have to learn it, and that cost remains, so a scale can grow and then stop. The authors are careful about their evidence. The digital files they used already sort every sound into twelve notes, so the leveling off is partly built into the data and does not prove that twelve is inevitable. Many musical cultures use other divisions. The broader idea is that cheap tools widen what is possible, but shared skills and habits decide what people actually use.",
+    "es": "Los tubos, las cuerdas y las teclas eran caros, y eso mantenía pequeñas las escalas. Las fábricas los abarataron, y el sonido electrónico hace casi gratis una nota adicional. Pero músicos y oyentes aún tienen que aprenderla, y ese costo permanece, así que una escala puede crecer y luego detenerse. Los autores son cautos. Los archivos digitales que usaron ya clasifican cada sonido en doce notas, así que la estabilización está en parte incorporada en los datos y no prueba que doce sea inevitable. Muchas culturas musicales usan otras divisiones. La idea general es que las herramientas baratas amplían lo posible, pero las habilidades y costumbres compartidas deciden qué se usa."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "hot-jupiters-swallowed-rocks",
+   "topic": "space/exoplanets",
+   "difficulty": 6,
+   "published": "2026-12-08",
+   "source": "IFLScience",
+   "original": false,
+   "url": "https://www.iflscience.com/hot-jupiters-grow-by-eating-asteroids-but-they-dont-all-form-in-the-same-way-85397",
+   "image": null,
+   "title": {
+    "en": "Seven scorching giant planets show signs of having swallowed asteroids",
+    "es": "Siete planetas gigantes muy calientes parecen haber tragado asteroides"
+   },
+   "summary": {
+    "en": "Hot Jupiters are gas giants that circle closer to their stars than Mercury does to the Sun. The Webb telescope studied the air of seven of them. The chemistry fits planets that swallowed many asteroid-sized bodies of rock and ice as they grew, instead of gathering only gas. Their carbon-to-oxygen ratios are equal to the Sun's or lower, which points to that solid material.",
+    "es": "Los júpiteres calientes son gigantes gaseosos que giran más cerca de su estrella que Mercurio del Sol. El telescopio Webb estudió el aire de siete de ellos. Su química encaja con planetas que, al crecer, tragaron muchos cuerpos de roca y hielo del tamaño de asteroides, en lugar de reunir solo gas. Su proporción entre carbono y oxígeno es igual o menor que la del Sol, lo que apunta a ese material sólido."
+   },
+   "deeper": {
+    "en": "These planets probably formed farther out and moved in. Some may have drifted slowly through the disk of gas, which tends to leave an orbit lined up with the star's spin. Others may have been thrown inward by another planet or star, which often leaves a tilted orbit. The team wondered if the two routes leave different chemistry. One analysis saw a difference between the aligned and tilted planets, and the other found the uncertainties too large to tell. Seven planets is a small sample. Webb read their air from the sliver of starlight that filters through it as each planet crosses its star.",
+    "es": "Es probable que estos planetas se formaran más lejos y luego se acercaran. Algunos pudieron derivar despacio por el disco de gas, lo que suele dejar la órbita alineada con el giro de la estrella. Otros pudieron ser lanzados hacia dentro por otro planeta o estrella, lo que a menudo deja una órbita inclinada. El equipo quería saber si cada ruta deja una química distinta. Un análisis vio diferencias entre los alineados y los inclinados; el otro halló incertidumbres demasiado grandes. Siete planetas son una muestra pequeña. Webb leyó su aire en la pizca de luz estelar que lo atraviesa cuando cada planeta pasa frente a su estrella."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "trawling-north-sea-carbon",
+   "topic": "earth/oceans",
+   "difficulty": 6,
+   "published": "2026-12-23",
+   "source": "Eos",
+   "original": true,
+   "url": "https://eos.org/research-spotlights/trawling-has-complex-consequences-for-the-carbon-cycle",
+   "image": {
+    "url": "https://eos.org/wp-content/uploads/2026/12/mediterranean-demersal-trawling.jpg",
+    "credit": "Antonello.Sala, Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "alt": {
+     "en": "Fishing net towed behind a trawler",
+     "es": "Red de pesca remolcada por un barco de arrastre"
+    }
+   },
+   "title": {
+    "en": "Dragging nets over the seabed can raise or lower the carbon the sea takes in",
+    "es": "Arrastrar redes por el fondo puede subir o bajar el carbono que absorbe el mar"
+   },
+   "summary": {
+    "en": "Fishing boats that drag nets along the bottom stir up mud rich in carbon. A computer study of the North Sea found that this can push carbon dioxide either way. In shallow, well-mixed water, the stirred mud releases the gas to the air. In deeper water, it can feed tiny organisms near the surface that take the gas in. Overall, the effect on the sea's uptake is only about 1 percent.",
+    "es": "Los barcos que arrastran redes por el fondo remueven lodo rico en carbono. Un estudio por computadora del mar del Norte halló que esto puede mover el dióxido de carbono en cualquier sentido. En aguas poco profundas y bien mezcladas, el lodo libera gas al aire. En aguas más profundas, puede alimentar a organismos diminutos de la superficie que absorben el gas. En conjunto, el efecto sobre lo que absorbe el mar es de apenas 1 por ciento."
+   },
+   "deeper": {
+    "en": "The seafloor stores carbon from dead plants and animals that sank. Once it is stirred up, some of it dissolves and can return to the air. The mud can also make seawater more alkaline, which lets it hold more carbon dioxide. Which effect wins depends mainly on how deep the water is and how well it mixes. The team combined models of currents, chemistry and sea life. It looked at short-term effects and at mud spreading up and down, not sideways. The authors suggest that protecting shallow areas from trawling could bring a quick, measurable, though small, gain. Trawling's harm to life on the seabed is a separate question.",
+    "es": "El fondo marino guarda carbono de plantas y animales muertos que se hundieron. Al removerlo, una parte se disuelve y puede volver al aire. El lodo también puede hacer más alcalina el agua, lo que le permite retener más dióxido de carbono. Qué efecto gana depende sobre todo de la profundidad y de lo bien que se mezcle el agua. El equipo combinó modelos de corrientes, química y vida marina. Examinó efectos a corto plazo y cómo el lodo se mueve hacia arriba y abajo, no hacia los lados. Los autores sugieren que proteger del arrastre las zonas poco profundas daría una mejora rápida y medible, aunque pequeña. El daño a la vida del fondo es otra cuestión."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "linux-write-zeroes-bug",
+   "topic": "tech/software",
+   "difficulty": 7,
+   "published": "2026-12-20",
+   "source": "Ankit Gupta",
+   "original": true,
+   "url": "https://ankitgupta.dev/blog/nvme-write-zeroes-linux-fix",
+   "image": null,
+   "title": {
+    "en": "For five years, Linux could report erased disk space that still held old data",
+    "es": "Durante cinco años, Linux pudo dar por borrado espacio con datos viejos"
+   },
+   "summary": {
+    "en": "An engineer testing a disk reached over a network found that it could be formatted but not opened. The cause was a command that fills a region with zeros. Its length field has 16 bits, so one command can cover at most 65,536 blocks, or 32 mebibytes here. Linux sent larger requests anyway. The extra digits were dropped, a small part was erased, and the system reported success.",
+    "es": "Un ingeniero que probaba un disco conectado por red notó que podía formatearlo, pero no abrirlo. La causa era un comando que llena una zona de ceros. Su campo de longitud tiene 16 bits, así que un comando abarca como máximo 65,536 bloques, aquí 32 mebibytes. Linux enviaba igualmente solicitudes mayores. Los dígitos sobrantes se perdían, se borraba una parte pequeña y el sistema informaba de que todo había salido bien."
+   },
+   "deeper": {
+    "en": "It works like a car odometer that rolls back to zero. A request for 33 mebibytes became a request for 1, and the rest kept its old contents. A rewrite in March 2021 had removed an earlier safety limit as a side effect. Few people noticed because most disks announce a small maximum size, and Linux respects it. Linux's own network disk server announced no limit, and the kernel took that to mean almost anything was allowed. The fix calculates the ceiling from the size of the field itself and splits larger requests. It has reached several supported versions, a test now guards against a repeat, and the flaw has a public security number.",
+    "es": "Funciona como el cuentakilómetros de un auto que vuelve a cero. Una solicitud de 33 mebibytes se convertía en una de 1, y el resto conservaba su contenido. Una reescritura de marzo de 2021 había quitado sin querer un límite de seguridad. Poca gente lo notó, porque la mayoría de los discos anuncian un tamaño máximo pequeño y Linux lo respeta. El servidor de discos en red del propio Linux no anunciaba ninguno, y el núcleo entendió que casi todo estaba permitido. La corrección calcula el tope según el tamaño del campo y divide las solicitudes mayores. Ya llegó a varias versiones, una prueba evita que se repita y la falla tiene un número público de seguridad."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "hand-axe-training-brain-wiring",
+   "topic": "mind/anthropology",
+   "difficulty": 7,
+   "published": "2026-12-21",
+   "source": "StudyFinds",
+   "original": false,
+   "url": "https://studyfinds.com/making-stone-tools-helped-humans-talk/",
+   "image": null,
+   "title": {
+    "en": "Learning to chip stone axes shifted brain wiring toward the right side",
+    "es": "Aprender a tallar hachas de piedra desplazó conexiones cerebrales a la derecha"
+   },
+   "summary": {
+    "en": "Did toolmaking help language evolve? Researchers taught 21 adults to make stone hand axes for about 80 to 90 hours and scanned their brains before and after. Sixteen others had no training. One bundle of nerve fibers ending near a speech region shifted toward the right half of the brain. The authors say this does not show that language and toolmaking share an origin.",
+    "es": "¿Ayudó la fabricación de herramientas a que surgiera el lenguaje? Unos investigadores enseñaron a 21 adultos a tallar hachas de mano durante unas 80 a 90 horas y escanearon su cerebro antes y después. Otros 16 no recibieron entrenamiento. Un haz de fibras nerviosas que termina cerca de una región del habla se desplazó hacia la mitad derecha. Los autores dicen que esto no demuestra un origen común del lenguaje y las herramientas."
+   },
+   "deeper": {
+    "en": "The idea of a link is old, because both skills string small steps into a larger plan and both involve Broca's area. The trainees' axes were compared with 752 ancient ones from Boxgrove in England, about 500,000 years old. Experience in carpentry or pottery predicted better axes, while a test of learning letter patterns did not. Language, by contrast, leans mostly on the left side of the brain. There are good reasons for caution. Only 13 trainees were in some of the key comparisons, people chose to join instead of being assigned at random, and language ability was never measured. Several results are described as preliminary.",
+    "es": "La idea de un vínculo es antigua, porque ambas habilidades encadenan pasos pequeños en un plan mayor y ambas involucran el área de Broca. Las hachas se compararon con 752 antiguas de Boxgrove, en Inglaterra, de hace unos 500,000 años. Tener experiencia en carpintería o cerámica predijo mejores hachas; una prueba de patrones de letras, no. El lenguaje, en cambio, se apoya sobre todo en el lado izquierdo. Hay motivos para la cautela. Algunas comparaciones clave incluyeron solo a 13 aprendices, las personas eligieron participar en vez de ser asignadas al azar y nunca se midió la capacidad de lenguaje. Varios resultados se describen como preliminares."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "language-model-built-by-hand",
+   "topic": "tech/ai",
+   "difficulty": 8,
+   "published": "2026-12-21",
+   "source": "Vals AI",
+   "original": true,
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "image": null,
+   "title": {
+    "en": "A language model was written by hand instead of trained on text",
+    "es": "Un modelo de lenguaje se escribió a mano en lugar de entrenarse con texto"
+   },
+   "summary": {
+    "en": "AI language models normally set millions of numbers by training on huge amounts of text. In this experiment, about 200 AI agents wrote the numbers directly over 73 hours, with no training allowed. The result has 1,024 layers, and 96 percent of its numbers are zero. It compresses Wikipedia text better than common tools such as gzip, but a small trained model, GPT-2, still does much better.",
+    "es": "Los modelos de lenguaje suelen fijar millones de números al entrenarse con enormes cantidades de texto. En este experimento, unos 200 agentes de IA escribieron los números directamente durante 73 horas, sin entrenamiento. El resultado tiene 1,024 capas y el 96 por ciento de sus números son cero. Comprime texto de Wikipedia mejor que herramientas comunes como gzip, pero un modelo entrenado pequeño, GPT-2, aún lo hace mucho mejor."
+   },
+   "deeper": {
+    "en": "Predicting text and compressing it are closely related: the better you guess the next letter, the fewer bits you need to store it. This model needs 1.54 bits per character of Wikipedia, against 2.82 for gzip and 1.16 for GPT-2. It also solved every arithmetic problem in a hidden test. Much of its skill at puzzles comes from rules triggered by keywords, not general reasoning, and when it writes freely it gets stuck in loops. Author Geby Jaff steered the agents with about a dozen messages and says that training is still the better way to build a chatbot. The value is that here people can trace what many parts of the network do.",
+    "es": "Predecir texto y comprimirlo están muy relacionados: cuanto mejor se adivina la letra siguiente, menos bits hacen falta para guardarla. Este modelo necesita 1.54 bits por carácter de Wikipedia, frente a 2.82 de gzip y 1.16 de GPT-2. También resolvió todos los problemas de aritmética de una prueba oculta. Buena parte de su habilidad con acertijos viene de reglas activadas por palabras clave, no de un razonamiento general, y al escribir libremente se atasca en bucles. Geby Jaff, quien firma el trabajo, guió a los agentes con cerca de una docena de mensajes y dice que entrenar sigue siendo mejor para un chatbot. Lo valioso es que aquí se puede seguir qué hacen muchas partes de la red."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "josephson-diode-without-magnet",
+   "topic": "physics/quantum",
+   "difficulty": 8,
+   "published": "2026-12-31",
+   "source": "Quantum Zeitgeist",
+   "original": false,
+   "url": "https://quantumzeitgeist.com/quantum-interference-tianjin-university-controls-current/",
+   "image": null,
+   "title": {
+    "en": "A one-way street for superconducting current works without a magnet",
+    "es": "Una vía de un solo sentido para la corriente superconductora funciona sin imán"
+   },
+   "summary": {
+    "en": "In a superconductor, current flows with no resistance, normally just as easily in both directions. A team at Tianjin University made a junction that favors one direction, an effect called the Josephson diode, without the external magnetic field that is often used. They controlled it by electrical means alone and report an efficiency of 59 percent. Magnetic fields add noise that disturbs quantum computers.",
+    "es": "En un superconductor, la corriente fluye sin resistencia, normalmente con igual facilidad en ambos sentidos. Un equipo de la Universidad de Tianjin hizo una unión que favorece un sentido, un efecto llamado diodo de Josephson, sin el campo magnético externo que suele usarse. Lo controlaron solo por medios eléctricos e informan de una eficiencia del 59 por ciento. Los campos magnéticos añaden ruido que perturba a las computadoras cuánticas."
+   },
+   "deeper": {
+    "en": "A Josephson junction is a thin gap between two superconductors that paired electrons can cross as a single quantum wave. The current depends on how far apart in phase the waves on each side are. Here the superconducting leads have high kinetic inductance, which means that the moving pairs strongly resist changes in their motion. Sending current through such a lead shifts the phase along the junction, so waves crossing at different points interfere, as light does. That interference can make the largest current without resistance differ by direction. The team used bismuth oxyselenide and two-layer graphene. The results appeared in Physical Review Letters. Use in working quantum chips is still a goal.",
+    "es": "Una unión de Josephson es una separación fina entre dos superconductores que los electrones emparejados cruzan como una sola onda cuántica. La corriente depende de la diferencia de fase entre las ondas de cada lado. Aquí los electrodos superconductores tienen alta inductancia cinética: los pares en movimiento se resisten mucho a cambiar su marcha. Al pasar corriente por un electrodo así, la fase cambia a lo largo de la unión, y las ondas que cruzan por puntos distintos interfieren, como la luz. Esa interferencia puede hacer que la corriente máxima sin resistencia difiera según el sentido. El equipo usó oxiseleniuro de bismuto y grafeno de dos capas. Se publicó en Physical Review Letters. Su uso en chips cuánticos aún es una meta."
+   },
+   "added": "2027-01-02"
+  },
+  {
+   "id": "invariant-subspace-counterexample",
+   "topic": "math/geometry",
+   "difficulty": 9,
+   "published": "2026-12-18",
+   "source": "arXiv (Terence Tao)",
+   "original": true,
+   "url": "https://arxiv.org/abs/2612.21477",
+   "image": null,
+   "title": {
+    "en": "An operator with no hiding place settles an old question about infinite space",
+    "es": "Un operador sin refugios resuelve una vieja pregunta sobre el espacio infinito"
+   },
+   "summary": {
+    "en": "Stretch or rotate ordinary space and some line or plane usually stays within itself. Mathematicians long asked if that must also hold in Hilbert space, which has infinitely many dimensions. An AI system at Anthropic built an operation for which it fails: nothing smaller than the whole space is kept in place. Mathematician Terence Tao has now written an explanation of how the example works.",
+    "es": "Al estirar o girar el espacio ordinario, alguna recta o plano suele quedar dentro de sí mismo. Durante mucho tiempo se preguntó si eso también debe ocurrir en el espacio de Hilbert, que tiene infinitas dimensiones. Un sistema de IA de Anthropic construyó una operación en la que falla: nada menor que el espacio entero se conserva. El matemático Terence Tao escribió ahora una explicación de cómo funciona el ejemplo."
+   },
+   "deeper": {
+    "en": "A piece of space that an operation maps into itself is called an invariant subspace. With finitely many complex dimensions there is always one. Per Enflo and Charles Read found exceptions decades ago in other infinite spaces, but not in Hilbert space, the setting of quantum mechanics. Tao restates the goal: starting from any nonzero vector, repeating and combining the operation must be able to reach toward every other vector. The example is a tower of finite blocks, each larger than the last and joined by ever smaller nudges, so the property survives in the limit. Anthropic's researchers checked the argument and posted a computer-checkable version. Wider review by mathematicians is continuing.",
+    "es": "Una parte del espacio que una operación lleva a sí misma se llama subespacio invariante. Con un número finito de dimensiones complejas siempre hay alguno. Per Enflo y Charles Read hallaron excepciones hace décadas en otros espacios infinitos, pero no en el de Hilbert, escenario de la mecánica cuántica. Tao reformula la meta: desde cualquier vector no nulo, repetir y combinar la operación debe permitir acercarse a todos los demás. El ejemplo es una torre de bloques finitos, cada uno mayor que el anterior y unidos por empujones cada vez menores, de modo que la propiedad sobrevive en el límite. Investigadores de Anthropic revisaron el argumento y publicaron una versión verificable por computadora. La revisión más amplia continúa."
+   },
+   "added": "2027-01-02"
+  },
   {
    "id": "maya-tombs-teotihuacan-force",
    "topic": "history/ancient",
